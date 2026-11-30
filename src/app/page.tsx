@@ -3,6 +3,8 @@
 import { useState, useRef, useEffect } from 'react'
 import Link from 'next/link'
 import { canAsk, recordAsk, remaining, voiceAllowed, checkTesterLink, LIMIT_MSG, FREE_DAILY_LIMIT } from '@/lib/usage'
+import { loadStudy, saveStudy, CLASS_LABEL, SUBJECT_LABEL, type ClassNo, type Subject } from '@/lib/study'
+import StudyPicker from '@/components/StudyPicker'
 
 type Language = 'as' | 'hi' | 'en'
 type Message = { role: 'user' | 'ai'; text: string; imageUrl?: string }
@@ -15,10 +17,13 @@ const PLACEHOLDERS: Record<Language, string> = {
   en: 'Type your question...',
 }
 
-const GREETINGS: Record<Language, string> = {
-  as: 'নমস্কাৰ! মই Nudge, তোমাৰ পঢ়া-শুনাৰ সংগী। বিজ্ঞানৰ যিকোনো প্ৰশ্ন সোধা — অসমীয়াত বা English আখৰত লিখিব পাৰা।',
-  hi: 'नमस्ते! मैं Nudge हूँ, तुम्हारा पढ़ाई का साथी। कक्षा 10 की किताबों से कोई भी सवाल पूछो।',
-  en: "Hello! I'm Nudge, your study buddy. Ask me any question from your Class 10 books.",
+function greeting(language: Language, cls: ClassNo, subject: Subject): string {
+  const c = CLASS_LABEL[cls][language]
+  const sub = SUBJECT_LABEL[subject][language]
+  if (language === 'as')
+    return `নমস্কাৰ! মই Nudge, তোমাৰ পঢ়া-শুনাৰ সংগী। ${c}ৰ ${sub}ৰ যিকোনো প্ৰশ্ন সোধা — অসমীয়াত বা English আখৰত লিখিব পাৰা।`
+  if (language === 'hi') return `नमस्ते! मैं Nudge हूँ, तुम्हारा पढ़ाई का साथी। ${c} ${sub} से कोई भी सवाल पूछो।`
+  return `Hello! I'm Nudge, your study buddy. Ask me any question from your ${c} ${sub} book.`
 }
 
 const T = {
@@ -64,6 +69,8 @@ export default function Home() {
   const [speaking, setSpeaking] = useState(false)
   const [left, setLeft] = useState<number>(FREE_DAILY_LIMIT)
   const [micOn, setMicOn] = useState(false)
+  const [cls, setCls] = useState<ClassNo>(10)
+  const [subject, setSubject] = useState<Subject>('science')
 
   const mediaRecorderRef = useRef<MediaRecorder | null>(null)
   const audioChunksRef = useRef<Blob[]>([])
@@ -75,6 +82,9 @@ export default function Home() {
     checkTesterLink()
     setLeft(remaining())
     setMicOn(voiceAllowed())
+    const st = loadStudy()
+    setCls(st.cls)
+    setSubject(st.subject)
     try {
       const saved = localStorage.getItem('nudge_lang')
       if (saved === 'as' || saved === 'hi' || saved === 'en') setLanguage(saved)
@@ -82,11 +92,17 @@ export default function Home() {
   }, [])
 
   useEffect(() => {
-    setMessages([{ role: 'ai', text: GREETINGS[language] }])
+    setMessages([{ role: 'ai', text: greeting(language, cls, subject) }])
     try {
       localStorage.setItem('nudge_lang', language)
     } catch {}
-  }, [language])
+  }, [language, cls, subject])
+
+  const changeStudy = (c: ClassNo, s: Subject) => {
+    setCls(c)
+    setSubject(s)
+    saveStudy(c, s)
+  }
 
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: 'smooth' })
@@ -112,6 +128,8 @@ export default function Home() {
       const formData = new FormData()
       formData.append('question', text)
       formData.append('language', language)
+      formData.append('cls', String(cls))
+      formData.append('subject', subject)
       formData.append('history', JSON.stringify(newMessages.slice(-6).map((m) => ({ role: m.role, text: m.text }))))
       if (imageFile) formData.append('image', await shrinkImage(imageFile))
       const res = await fetch('/api/ask', { method: 'POST', body: formData })
@@ -216,7 +234,7 @@ export default function Home() {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-xl font-bold">Nudge 📚</h1>
-            <p className="text-green-200 text-xs">Class 10 · ASSEB (SEBA)</p>
+            <p className="text-green-200 text-xs">ASSEB (SEBA) · Class 9 & 10</p>
           </div>
           <div className="flex gap-1">
             {(['as', 'hi', 'en'] as Language[]).map((lang) => (
@@ -232,7 +250,8 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <div className="mt-3 flex gap-2 text-xs overflow-x-auto whitespace-nowrap">
+        <StudyPicker cls={cls} subject={subject} lang={language} onChange={changeStudy} />
+        <div className="mt-2 flex gap-2 text-xs overflow-x-auto whitespace-nowrap">
           <span className="px-3 py-1 rounded-full bg-white text-green-700 font-medium">{T.ask[language]}</span>
           <Link href="/book" className="px-3 py-1 rounded-full bg-green-600 hover:bg-green-500">
             {T.book[language]}
