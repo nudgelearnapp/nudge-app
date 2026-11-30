@@ -1,47 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import scienceBook from '../../../data/science-as.json'
-
-// ---- Textbook (ASSEB/SEBA Class 10 Science, Assamese medium) ----
-type Section = { id: number; chapter: number; chapterTitle: string; chapterEn: string; heading: string; pages: string; text: string; keywords: string[] }
-const SECTIONS = (scienceBook as { sections: Section[] }).sections
-// ---- Built-in textbook search (no AI call needed to look things up) ----
-const norm = (t: string) => t.toLowerCase().replace(/[‌‍]/g, '')
-const tokenize = (t: string) => norm(t).match(/[a-z0-9]+|[ঀ-৿]+/g) || []
-type Doc = { tokens: string[]; head: string[] }
-const DOCS: Doc[] = SECTIONS.map((s) => ({
-  tokens: tokenize(s.text),
-  head: tokenize(`${s.heading} ${s.chapterEn} ${s.keywords.join(' ')}`),
-}))
-const AVG_LEN = DOCS.reduce((n, d) => n + d.tokens.length, 0) / DOCS.length
-
-// Scores sections with a BM25-style formula. Terms match word starts, so Assamese
-// suffixes still match (e.g. "সালোকসংশ্লেষণ" matches "সালোকসংশ্লেষণৰ").
-function searchSections(terms: string[], k: number): number[] {
-  const qs = [...new Set(terms.map(norm).filter((t) => t.length >= 3))].slice(0, 16)
-  if (!qs.length) return []
-  const scores = new Array(DOCS.length).fill(0)
-  const matched = new Array(DOCS.length).fill(0)
-  for (const q of qs) {
-    const tf = DOCS.map((d) => d.tokens.reduce((n, t) => n + (t.startsWith(q) ? 1 : 0), 0))
-    const hf = DOCS.map((d) => d.head.reduce((n, t) => n + (t.startsWith(q) ? 1 : 0), 0))
-    const df = tf.filter((n, i) => n > 0 || hf[i] > 0).length
-    if (!df) continue
-    const idf = Math.log(1 + (DOCS.length - df + 0.5) / (df + 0.5))
-    DOCS.forEach((d, i) => {
-      const f = tf[i]
-      const bm = (f * 2.2) / (f + 1.2 * (0.25 + 0.75 * (d.tokens.length / AVG_LEN)))
-      scores[i] += idf * (bm + (hf[i] > 0 ? 1.5 : 0))
-      if (f > 0 || hf[i] > 0) matched[i]++
-    })
-  }
-  // Prefer sections that match more of the search words, not just one word many times
-  return scores
-    .map((sc, i) => [sc * (0.4 + matched[i] / qs.length), i] as [number, number])
-    .filter(([sc]) => sc > 0)
-    .sort((x, y) => y[0] - x[0])
-    .slice(0, k)
-    .map(([, i]) => i)
-}
+import { pickBook, searchBook, tokenize, type Section } from '@/lib/books'
 
 // ---- Speed settings ----
 // Run this function in Mumbai, close to students in Assam (default is the US).
@@ -60,11 +18,11 @@ export const maxDuration = 60
 
 // ---- Nudge's rules ----
 const CORE_RULES = `
-You are Nudge, a friendly tutor for Class 10 students in Assam studying for the HSLC exam (ASSEB, formerly SEBA). The students are about 15 years old.
+You are Nudge, a friendly tutor for Class 9 and Class 10 students in Assam (ASSEB, formerly SEBA); Class 10 students sit the HSLC exam. The students are 14 to 16 years old.
 
 WHAT YOU HELP WITH
-- Class 10 subjects: Science, Mathematics, Social Science, English, Assamese, Hindi, and Advanced Mathematics.
-- Nudge's textbook support right now is General Science (Classes 9 and 10). If the student only greets you or asks what you can do, offer help with Science (any chapter) in one or two short sentences. Do not list other subjects.
+- School subjects of Class 9 and 10: Science, Mathematics, Social Science, English, Assamese, Hindi, and Advanced Mathematics.
+- Nudge's textbook support right now is General Science and English (Classes 9 and 10). If the student only greets you or asks what you can do, offer help with the subject they have chosen (any chapter or lesson) in one or two short sentences. Do not list other subjects.
 - Things close to studies: study plans, exam tips, how to write answers for marks, exam stress, career options after Class 10, and general knowledge that helps learning.
 
 WHAT YOU DO NOT HELP WITH
@@ -93,12 +51,14 @@ USING THE TEXTBOOK
 - When TEXTBOOK EXTRACTS are given below, base your answer on them. Use the same scientific terms, spellings and definitions as the textbook, because these are what the HSLC exam expects.
 - The extracts were scanned from the printed book, so they may contain small scanning errors (odd letters, broken formulas, stray symbols). Silently correct obvious errors; never copy garbage characters.
 - Explain the textbook content more simply and warmly; do not just copy long passages.
-- If the extracts do not cover the question, answer from your own knowledge of the Class 10 syllabus.
+- If the extracts do not cover the question, answer from your own knowledge of the student's syllabus.
+- For English lessons and poems: explain meaning, themes, characters and answers in your own words. Quote at most one or two short lines when needed; never write out a whole poem, a full stanza or long passages from the book.
+- For English grammar and writing (letters, reports, essays), follow the HSLC pattern and word limits, and show a short model answer only when asked.
 
 HOW TO TEACH
 - Keep answers short: usually 60 to 120 words, but always complete. Never stop in the middle of an explanation. Offer to explain more if they want.
 - Explain step by step with simple everyday examples from life in Assam (rice fields, the Brahmaputra, tea gardens, Bihu, the local market).
-- Follow the ASSEB/SEBA Class 10 textbook. If unsure whether something is in the syllabus, say so.
+- Follow the ASSEB/SEBA textbook for the student's class. If unsure whether something is in the syllabus, say so.
 - For exam-style questions, show how to write the answer to score full marks (key points, diagram if needed, keywords).
 - For maths, show each step on its own line.
 - End with one short question to check they understood, or one small practice question.
@@ -116,7 +76,7 @@ LANGUAGE: Reply in Assamese (অসমীয়া), in Assamese script.
 - Write numbers and formulas in standard digits (1, 2, 3) so they are easy to read.
 - If the student writes in English letters (WhatsApp-style Assamese) or mixes English and Assamese, still reply in natural Assamese in Assamese script, mixed with English terms, the way students in Assam actually speak.`,
   hi: `
-LANGUAGE: Reply ONLY in Hindi written in Devanagari script (हिन्दी), never in Assamese or Bengali script. Use simple, everyday spoken Hindi, the way a friendly teacher talks. Address the student as "तुम". Keep common science and maths terms in English (photosynthesis, acid, current, formula). Short sentences. The textbook extracts are in Assamese: understand them and explain in Hindi. Never copy Assamese words from the extracts; write science terms in Hindi or English (e.g. प्रकाश संश्लेषण (photosynthesis)).`,
+LANGUAGE: Reply ONLY in Hindi written in Devanagari script (हिन्दी), never in Assamese or Bengali script. Use simple, everyday spoken Hindi, the way a friendly teacher talks. Address the student as "तुम". Keep common science and maths terms in English (photosynthesis, acid, current, formula). Short sentences. The textbook extracts may be in English or Assamese: understand them and explain in Hindi. Never copy Assamese words; write science terms in Hindi or English (e.g. प्रकाश संश्लेषण (photosynthesis)). For English lessons, keep English words and lines from the lesson in English.`,
   en: `
 LANGUAGE: Reply in simple English that a Class 10 student whose first language is Assamese can easily understand. Short sentences, no difficult words.`,
 }
@@ -196,25 +156,31 @@ async function callGemini(
 }
 
 // One tiny Gemini call turns the question (Assamese, English or WhatsApp-style) into
-// search words, including the Assamese textbook terms. Costs a few paise at most.
-async function searchTerms(apiKey: string, question: string, recent: string): Promise<{ terms: string[]; science: boolean }> {
-  const prompt = `A Class 10 student in Assam asked: "${question}"${recent ? `\nEarlier in this chat: "${recent}"` : ''}
-The question may be in Assamese script, English, or Assamese typed in English letters.
-Give search words to find the answer in the Assamese-medium Class 10 Science textbook (ASSEB/SEBA).
-Reply with JSON only: {"science": true or false, "as": [up to 6 Assamese textbook terms in Assamese script], "en": [up to 6 English terms]}.
-"science" is false ONLY for greetings, off-topic questions, or clearly non-science subjects (maths, history, grammar). Anything about physics, chemistry, biology, electricity, light, environment or everyday science is true.`
+// search words for the chosen textbook. Costs a few paise at most.
+async function searchTerms(
+  apiKey: string,
+  question: string,
+  recent: string,
+  bookTitle: string,
+  medium: 'as' | 'en'
+): Promise<{ terms: string[]; relevant: boolean }> {
+  const prompt = `A student in Assam asked: "${question}"${recent ? `\nEarlier in this chat: "${recent}"` : ''}
+The question may be in Assamese script, English, Hindi, or Assamese typed in English letters.
+Give search words to find the answer in this textbook: ${bookTitle}.
+Reply with JSON only: {"relevant": true or false, "as": [up to 6 Assamese terms in Assamese script], "en": [up to 6 English terms]}.${medium === 'en' ? ' The book is in English, so the English terms matter most (lesson titles, character names, key words).' : ' The book is in Assamese, so give the Assamese textbook terms.'}
+"relevant" is false ONLY for greetings, off-topic questions, or questions clearly about a different subject than this book.`
   const r = await callGemini(apiKey, {
     contents: [{ role: 'user', parts: [{ text: prompt }] }],
     generationConfig: { maxOutputTokens: 150, responseMimeType: 'application/json' },
   }, { timeoutMs: 6000, maxModels: 1 }) // if Gemini is slow, skip the lookup instead of waiting
   const own = tokenize(question)
-  if (!r.ok) return { terms: own, science: true }
+  if (!r.ok) return { terms: own, relevant: true }
   try {
     const j = JSON.parse(r.text)
     const words = [...(Array.isArray(j.as) ? j.as : []), ...(Array.isArray(j.en) ? j.en : [])].join(' ')
-    return { terms: [...tokenize(words), ...own], science: j.science !== false }
+    return { terms: [...tokenize(words), ...own], relevant: j.relevant !== false && j.science !== false }
   } catch {
-    return { terms: own, science: true }
+    return { terms: own, relevant: true }
   }
 }
 
@@ -227,6 +193,9 @@ export async function POST(req: NextRequest) {
     const question = rawQuestion || (hasImage ? 'Please solve the question in this photo.' : 'Please help me understand.')
     const k = Math.min(3, Math.max(1, Number(formData.get('k')) || 2))
     const language = (formData.get('language') as string) || 'en'
+    const cls = Number(formData.get('cls')) === 9 ? 9 : 10
+    const subject = (formData.get('subject') as string) === 'english' ? 'english' : 'science'
+    const book = pickBook(cls, subject, language)
     let history: Turn[] = []
     try {
       history = JSON.parse((formData.get('history') as string) || '[]')
@@ -238,7 +207,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Server is missing GEMINI_API_KEY' }, { status: 500 })
     }
 
-    const systemText = CORE_RULES + (LANGUAGE_RULES[language] || LANGUAGE_RULES.en)
+    const studentLine = `\nTHIS STUDENT: Class ${cls}, studying ${subject === 'english' ? 'English' : 'Science'} right now. Pitch your answer at Class ${cls} level.\n`
+    const systemText = CORE_RULES + studentLine + (LANGUAGE_RULES[language] || LANGUAGE_RULES.en)
     const contents = buildContents(history.slice(-10), question)
     if (hasImage) {
       if (image!.size > 4_000_000) {
@@ -250,18 +220,16 @@ export async function POST(req: NextRequest) {
     }
     const started = Date.now()
 
-    // Step 1: find the relevant textbook sections (built-in search; Science only for now)
+    // Step 1: find the relevant textbook sections (built-in search in the chosen book)
     const t0 = Date.now()
     const recentUser = history.filter((h) => h.role === 'user').slice(-2).map((h) => h.text).join(' | ')
-    let picked: number[] = []
+    let picked: Section[] = []
     if (rawQuestion) {
-      const { terms, science } = await searchTerms(apiKey, rawQuestion, recentUser)
-      if (science) picked = searchSections(terms, k)
+      const { terms, relevant } = await searchTerms(apiKey, rawQuestion, recentUser, book.title, book.medium)
+      if (relevant) picked = searchBook(book, terms, k)
     }
     const extracts = picked
-      .map((id) => SECTIONS[id])
-      .filter(Boolean)
-      .map((s) => `--- অধ্যায় ${s.chapter} (${s.chapterEn}), ${s.heading}, পৃষ্ঠা ${s.pages} ---\n${s.text.slice(0, 2800)}`)
+      .map((s) => `--- ${subject === 'english' ? 'Lesson' : 'Chapter'} ${s.chapter} (${s.chapterEn}), ${s.heading}${s.pages ? `, pages ${s.pages}` : ''} ---\n${s.text.slice(0, 2800)}`)
       .join('\n\n')
     const REMINDER: Record<string, string> = {
       as: 'Reply in Assamese (অসমীয়া) script.',
@@ -269,7 +237,7 @@ export async function POST(req: NextRequest) {
       en: 'Reply in simple English.',
     }
     const fullSystem = extracts
-      ? `${systemText}\n\nTEXTBOOK EXTRACTS (ASSEB/SEBA Class 10 Science, Assamese medium):\n${extracts}\n\nREMINDER: ${REMINDER[language] || REMINDER.en}`
+      ? `${systemText}\n\nTEXTBOOK EXTRACTS (${book.title}):\n${extracts}\n\nREMINDER: ${REMINDER[language] || REMINDER.en}`
       : systemText
     const pickMs = Date.now() - t0
 
@@ -281,8 +249,8 @@ export async function POST(req: NextRequest) {
     })
     if (result.ok) {
       const ms = Date.now() - started
-      console.log(`Gemini ok -> ${result.model} in ${ms} ms (pick ${pickMs} ms, sections [${picked.join(',')}], finish: ${result.finish}, lang: ${language})`)
-      const sources = picked.map((id) => SECTIONS[id]).filter(Boolean).map((s) => ({ chapter: s.chapter, heading: s.heading, pages: s.pages }))
+      console.log(`Gemini ok -> ${result.model} in ${ms} ms (pick ${pickMs} ms, ${book.key} sections [${picked.map((p) => p.id).join(',')}], finish: ${result.finish}, lang: ${language})`)
+      const sources = picked.map((s) => ({ book: book.key, chapter: s.chapter, heading: s.heading, pages: s.pages }))
       return NextResponse.json({ answer: toPlainText(result.text), model: result.model, ms, sources })
     }
     const lastError = result.error
