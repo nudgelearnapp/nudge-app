@@ -110,6 +110,8 @@ export function chapterLabel(cls: ClassNo, subject: Subject, n: number | undefin
 /** Practice data that exists for each class + subject (loaded only when chosen). */
 export async function loadBookQuestions(cls: ClassNo, subject: Subject): Promise<unknown[] | null> {
   if (cls === 10 && subject === 'science') return (await import('@/data/book-questions.json')).default.questions
+  if (cls === 9 && subject === 'science') return (await import('@/data/book-questions-9-science.json')).default.questions
+  if (cls === 9 && subject === 'english') return (await import('@/data/book-questions-9-english.json')).default.questions
   return null
 }
 
