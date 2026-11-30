@@ -38,6 +38,9 @@ type Question = {
   answerSource?: 'book' | 'nudge'
   context?: string
   figure?: string
+  // the instruction printed above a group of questions (e.g. 'Answer in 30-40 words')
+  instr?: string
+  needsFigure?: boolean
   // Stored model answers (checked in advance) — shown instantly, free, no AI call
   explain?: { as?: string; en?: string; hi?: string }
 }
@@ -122,12 +125,14 @@ function QuestionCard({
   const isBook = q.source === 'book'
   const subjectEn = SUBJECT_LABEL[subject].en
   const header = isBook
-    ? `Class ${cls} ${subjectEn} textbook, Chapter ${q.chapter}, exercise question ${q.no}`
+    ? `Class ${cls} ${subjectEn} textbook, ${subject === 'english' ? `lesson "${chapterLabel(cls, subject, q.chapter, 'en')}"` : `Chapter ${q.chapter}`}, exercise question ${q.no}`
     : `HSLC ${subjectEn} ${q.year}, Question ${q.no}${q.alt ? ' (the "Or" alternative)' : ''}${q.marks ? ` (${q.marks} ${q.marks === 1 ? 'mark' : 'marks'})` : ''}`
   const marksText = q.marks ? ` ${q.marks} ${q.marks === 1 ? 'mark' : 'marks'}` : ' marks'
   const fullQuestion =
     (q.context ? `Passage / instructions:\n${q.context}\n\n` : '') +
     (q.figure ? '[The question refers to a picture or chart printed in the paper.]\n' : '') +
+    (q.needsFigure ? '[The question refers to a figure or table printed in the textbook.]\n' : '') +
+    (q.instr ? `${q.instr}\n` : '') +
     (q.en || q.as || '') +
     (isMcq ? '\n' + q.options!.map((o) => `(${o.label}) ${o.en || o.as}`).join('\n') : '') +
     (q.keyAnswer ? `\n\n[Textbook answer key: ${q.keyAnswer}]` : '')
@@ -214,9 +219,14 @@ function QuestionCard({
       )}
       {q.figure && <img src={`/${q.figure}`} alt="" className="mb-2 w-full rounded-lg border border-gray-100" />}
 
+      {q.instr && <p className="text-[11px] text-gray-500 italic mb-1">{q.instr}</p>}
       <p className="text-sm text-gray-800 leading-relaxed whitespace-pre-wrap">
         <Rich text={q[lang] || q.en || q.as || ''} />
       </p>
+      {/* Assamese text comes from a scanned book: for questions with numbers, also show the English wording */}
+      {lang === 'as' && q.as && q.en && isBook && cls === 9 && /\d/.test(q.en) && (
+        <p className="mt-1 text-xs text-gray-400 leading-relaxed whitespace-pre-wrap">English: {q.en}</p>
+      )}
 
       {isMcq ? (
         <div className="mt-3 space-y-2">
