@@ -352,7 +352,8 @@ export default function PracticeView({ mode }: { mode: 'book' | 'papers' }) {
   )
   const loaded = useMemo(() => new Set(ALL.map((q) => q.chapter).filter((c): c is number => !!c)), [ALL])
   const chapters = useMemo(
-    () => (isBook ? Object.keys(names).map(Number) : [...loaded].filter((c) => names[c])).sort((a, b) => a - b),
+    // skill categories (90+: grammar, writing…) exist only in past papers, not in a textbook
+    () => (isBook ? Object.keys(names).map(Number).filter((c) => c < 90) : [...loaded].filter((c) => names[c])).sort((a, b) => a - b),
     [isBook, loaded, names]
   )
   // Book mode starts on chapter 1; papers start with all chapters
