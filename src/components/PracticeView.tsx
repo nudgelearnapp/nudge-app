@@ -34,6 +34,8 @@ type Question = {
   as?: string
   options?: Option[]
   keyAnswer?: string
+  // 'nudge' = answer key prepared by Nudge (being checked by teachers), not printed in the book
+  answerSource?: 'book' | 'nudge'
   context?: string
   figure?: string
   // Stored model answers (checked in advance) — shown instantly, free, no AI call
@@ -48,6 +50,7 @@ const T = {
   correct: { as: '✅ শুদ্ধ!', en: '✅ Correct!' },
   wrong: { as: '❌ শুদ্ধ নহয়। শুদ্ধ উত্তৰ', en: '❌ Not quite. The correct answer is' },
   fromBook: { as: '(কিতাপৰ উত্তৰমালা অনুসৰি)', en: '(from the textbook answer key)' },
+  fromNudge: { as: '(Nudge-ৰ উত্তৰ-চাবি অনুসৰি)', en: "(from Nudge's answer key)" },
   question: { as: 'প্ৰশ্ন', en: 'Q' },
   or: { as: 'অথবা', en: 'Or' },
   page: { as: 'পৃষ্ঠা', en: 'p.' },
@@ -150,10 +153,12 @@ function QuestionCard({
       const o = q.options!.find((x) => x.label === picked)!
       if (q.answer) {
         const right = q.options!.find((x) => x.label === q.answer)
+        const src = q.answerSource === 'nudge' ? T.fromNudge[lang] : T.fromBook[lang]
+        const why = q.explain?.[replyLang] || (subject === 'english' ? q.explain?.en : undefined)
         return setReply(
-          picked === q.answer
-            ? `${T.correct[lang]} ${T.fromBook[lang]}`
-            : `${T.wrong[lang]} (${q.answer}) ${right ? optText(right) : ''} ${T.fromBook[lang]}`
+          (picked === q.answer
+            ? `${T.correct[lang]} ${src}`
+            : `${T.wrong[lang]} (${q.answer}) ${right ? optText(right) : ''} ${src}`) + (why ? `\n\n${why}` : '')
         )
       }
       run(
@@ -173,7 +178,8 @@ function QuestionCard({
   }
 
   const explain = () => {
-    const stored = q.explain?.[replyLang]
+    // English is taught in English, so the stored English explanation serves every reply language
+    const stored = q.explain?.[replyLang] || (subject === 'english' ? q.explain?.en : undefined)
     if (stored) {
       setReply(stored)
       return
