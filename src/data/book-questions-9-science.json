@@ -1,0 +1,1710 @@
+{
+ "book": "Science Class IX (ASSEB/SEBA)",
+ "questions": [
+  {
+   "id": "s9-1-1",
+   "source": "book",
+   "chapter": 1,
+   "no": 1,
+   "en": "Convert the following temperatures to the celsius scale.\n(a) 293 K\n(b) 470 K",
+   "as": "তলৰ উষ্ণতাবিলাক ছেণ্টিপ্রেডত প্রকাশ কৰা--- টু (a) 293 K (b) 470 K"
+  },
+  {
+   "id": "s9-1-2",
+   "source": "book",
+   "chapter": 1,
+   "no": 2,
+   "en": "Convert the following temperatures to the kelvin scale.\n(a) 25°C\n(b) 373°C",
+   "as": "তলৰ উষ্ণতাবিলাক কেলভিনত প্রকাশ কৰা--- _ (a) 25°C (b) 373°C"
+  },
+  {
+   "id": "s9-1-3",
+   "source": "book",
+   "chapter": 1,
+   "no": 3,
+   "en": "Give reason for the following observations.\n(a) Naphthalene balls disappear with time without leaving any solid.\n(b) We can get the smell of perfume sitting several metres away.",
+   "as": "কাৰণ দৰ্শোৱা-_\n(a) খোলা ঠাইত নেফথেলিন বল কেইদিনমান থৈ দিলে নাইকিয়া হয়।\n(b) দূৰৰ পৰাই আতৰৰ গোন্ধ পোৱা যায়।"
+  },
+  {
+   "id": "s9-1-4",
+   "source": "book",
+   "chapter": 1,
+   "no": 4,
+   "en": "Arrange the following substances in increasing order of forces of attraction between the particles— water, sugar, oxygen.",
+   "as": "কণিকাবোৰৰ মাজৰ আকৰ্ষণ বলৰ উৰ্দ্ধক্ৰমত সজোৱা--- পানী, চেনি আৰু অক্সিজেন"
+  },
+  {
+   "id": "s9-1-5",
+   "source": "book",
+   "chapter": 1,
+   "no": 5,
+   "en": "What is the physical state of water at—\n(a) 25°C\n(b) 0°C\n(c) 100°C ?",
+   "as": "তলৰ উষ্ণতাত পানীৰ ভোতিক অৱস্থা কি?\n(a) 25°C (b) 0°C (c) 100°C"
+  },
+  {
+   "id": "s9-1-6",
+   "source": "book",
+   "chapter": 1,
+   "no": 6,
+   "en": "Give two reasons to justify—\n(a) water at room temperature is a liquid.\n(b) an iron almirah is a solid at room temperature.",
+   "as": "যুক্তি দৰ্শাই ব্যাখ্যা কৰা--\n(a) সাধাৰণ উষ্ণতাত পানী জুলীয়া।\n(b) সাধাৰণ উষ্ণতাত লোৰ আলমাৰিটো কঠিন।"
+  },
+  {
+   "id": "s9-1-7",
+   "source": "book",
+   "chapter": 1,
+   "no": 7,
+   "en": "Why is ice at 273 K more effective in cooling than water at the same temperature?",
+   "as": "273 K উষ্ণতাত থকা বৰফে একে উষ্ণতাত থকা পানীতকৈ বেচি ঠাণ্ডা কৰে কিয়?"
+  },
+  {
+   "id": "s9-1-8",
+   "source": "book",
+   "chapter": 1,
+   "no": 8,
+   "en": "What produces more severe burns, boiling water or steam?",
+   "as": "উতলা পানী আৰু পানীৰ ভাপৰ কোনটোৱে বেছিকৈ পুৰিব?"
+  },
+  {
+   "id": "s9-1-9",
+   "source": "book",
+   "chapter": 1,
+   "no": 9,
+   "en": "Name A,B,C,D,E and F in the following diagram showing change in its state",
+   "as": "অৱস্থাৰ পৰিবৰ্তন দেখুৱাই তলৰ চিত্ৰত A,B,C, D,E আৰু [ন ৰ নাম দিয়া। হাস কৰা জীৰ => CP বৃদ্ধিকৰা ঢমমমমমনমমমম দলীয় কাৰ্যকলাপ EH SY গোটা, জুলীয়া আৰু গেছীয় পদাৰ্থৰ প্ৰত্যেকৰে কণিকাবোৰৰ চলন ব্যাখ্যা কৰিবলৈ এটা আৰ্হি সজোৱা | Sa এই আৰ্হিটো কৰিবলৈ প্ৰয়োজন হ’ব ঃ এটা কাচৰ স্বচ্ছ জাৰ (Transparent jar) . এটা ৰবৰৰ ডাঙৰ বেলুন বা এডোখৰ টানি সম্প্ৰসাৰিত কৰিব পৰা (Stretchable) ৰবৰ।",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-2-1",
+   "source": "book",
+   "chapter": 2,
+   "no": 1,
+   "en": "Which separation techniques will you apply for the separation of the following?\n(a) Sodium chloride from its solution in water.\n(b) Ammonium chloride from a mixture containing sodium chloride and ammonium chloride.\n(c) Small pieces of metal in the engine oil of a car.\n(d) Different pigments from an extract of flower petals.\n(e) Butter from curd.\n(f) Oil from water.\n(g) Tea leaves from tea.\n(h) Iron pins from sand.\n(i) Wheat grains from husk. (j) Fine mud particles suspended in water."
+  },
+  {
+   "id": "s9-2-2",
+   "source": "book",
+   "chapter": 2,
+   "no": 2,
+   "en": "Write the steps you would use for making tea. Use the words solution, solvent, solute, dissolve, soluble, insoluble, filtrate and residue.",
+   "as": "একাপ চাহ বনাবলৈ প্রয়োজনীয় পদক্ষেপবোৰ (Steps) লিখা। দ্ৰৱণ, দ্ৰাৱক, BRT, দ্ৰৱীভূত,"
+  },
+  {
+   "id": "s9-2-3",
+   "source": "book",
+   "chapter": 2,
+   "no": 3,
+   "en": "Pragya tested the solubility of three different substances at different temperatures and collected the data as given below (results are given in the following table, as grams of substance dissolved in 100 grams of water to form a saturated solution). Substance Dissolved Temperature in K 283 293 313 333 353 Solubility Potassium nitrate 21 32 62 106 167 Sodium chloride 36 36 36 37 37 Potassium chloride 35 35 40 46 54 Ammonium chloride 24 37 41 55 66\n(a) What mass of potassium nitrate would be needed to produce a saturated solution of potassium nitrate in 50 grams of water at 313 K?\n(b) Pragya makes a saturated solution of potassium chloride in water at 353 K and leaves the solution to cool at room temperature. What would she observe as the solution cools? Explain.\n(c) Find the solubility of each salt at 293 K. Which salt has the highest solubility at this temperature?\n(d) What is the effect of change of temperature on the solubility of a salt?",
+   "as": "প্ৰজ্ঞাই তিনিটা বেলেগ বেলেগ পদাৰ্থৰ দ্ৰৱণীয়তা বিভিন্ন উষ্ণতাত পৰীক্ষা কৰিছিল আৰু সংগ্ৰহ কৰা তথ্যবোৰ তলৰ তালিকাত দিয়া হৈছে। (ফফলাফলবোৰ তালিকাখনত 100g পানীত সংপৃক্ত দ্রৱণ প্রস্তুতিৰ বাবে প্রয়োজনীয় দ্ৰাৱ্যৰ পৰিমাণ হিচাপত দিয়া হৈছে।) উষ্ণতা (K) 283 293 313 333 353 দ্ৰবণীয়তা পটেছিয়াম নাইট্ৰেট 21 32 62 106 | 167 ছডিয়াম ক্ল’ৰাইড 36 36 36 37 37 পটেছিয়াম ক্ল’ৰাইড 35 35 40 46 54 এম’নিয়াম ক্ল’ৰাইড 24 37 41 55 66\n(a) পটেছিয়াম নাইট্ৰেটৰ সংপৃক্ত দ্ৰৱ এটা প্রস্তুত কৰিবলৈ 313 K উষ্ণতাত 50 গ্ৰাম পানীত কিমান গ্ৰাম পটেছিয়াম নাইট্ৰেট দ্ৰৱীভূত কৰিব লাগিব?\n(b) 353 K উষ্ণতাত প্ৰরজ্ঞাই পটেছিয়াম ক্ল’ৰাইডৰ এটা সংপৃক্ত দ্ৰৱ প্রস্তুত কৰি সাধাৰণ উষ্ণতালৈ ঠাণ্ডা হ’বলৈ থৈ দিলে। দ্ৰৱটো ঠাণ্ডা হ’লৈ তেওঁ কি দেখিব? ব্যাখ্যা কৰা। (c) প্রতিটো লৱণৰে দ্ৰৱণীয়তা 293 K ত নিদ্ধাৰিণ কৰা। এই উষ্ণতাত কোনটো লৱণৰ দ্ৰৱণীয়তা আটাইতকৈ বেছি?\n(d) ROT দ্ৰৱণীয়তাৰ ওপৰত উষ্ণতাৰ প্রভাৱ ব্যাখ্যা কৰা। বিজ্ঞান"
+  },
+  {
+   "id": "s9-2-4",
+   "source": "book",
+   "chapter": 2,
+   "no": 4,
+   "en": "Explain the following giving examples.\n(a) saturated solution\n(b) pure substance\n(c) colloid\n(d) suspension",
+   "as": "উদাহৰণ দিব্যাখ্যা কৰা--\n(a) সংপৃক্ত দ্রৱ। (c) বিশুদ্ধ পদাৰ্থ৷\n(c) TRC] (c) প্রলম্বন।"
+  },
+  {
+   "id": "s9-2-5",
+   "source": "book",
+   "chapter": 2,
+   "no": 5,
+   "en": "Classify each of the following as a homogeneous or heterogeneous mixture. soda water, wood, air, soil, vinegar, filtered tea.",
+   "as": "তলৰ ROCA সমসত্ব নে অসমসত্ব শ্ৰেণীভূক্ত কৰা--- চ’'ডা পানী, কাঠ, বায়ু, মাটি, ভিনেগাৰ, চেকিলোৱা চাহ"
+  },
+  {
+   "id": "s9-2-6",
+   "source": "book",
+   "chapter": 2,
+   "no": 6,
+   "en": "How would you confirm that a colourless liquid given to you is pure water?",
+   "as": "তোমাক দিয়া বৰণহীন তৰল এটা বিশুদ্ধ পানী বুলি কিদৰে প্ৰমাণ কৰিবা?"
+  },
+  {
+   "id": "s9-2-7",
+   "source": "book",
+   "chapter": 2,
+   "no": 7,
+   "en": "Which of the following materials fall in the category of a “pure substance”?\n(a) Ice\n(b) Milk\n(c) Iron\n(d) Hydrochloric acid\n(e) Calcium oxide\n(f) Mercury\n(g) Brick\n(h) Wood\n(i) Air.",
+   "as": "তলৰ পদাৰ্থবোৰৰ ভিতৰত কোনবোৰ “বিশুদ্ধ পদাৰ্থৰ” শাৰীত পৰিব?\n(a) বৰফ। (৮০) গীখীৰ। (c) GI (0) হাইড্র'ক্লৰিক এছিদ। (6) কেলচিয়াম অক্সাইড। () পাৰা। (8৪) হইটা৷ th) কাঠ৷ () বায়ু৷"
+  },
+  {
+   "id": "s9-2-8",
+   "source": "book",
+   "chapter": 2,
+   "no": 8,
+   "en": "Identify the solutions among the following mixtures.\n(a) Soil\n(b) Sea water\n(c) Air\n(d) Coal\n(e) Soda water.",
+   "as": "তলৰ মিশ্রণবোৰৰ মাজৰ পৰা দ্ৰৱণবোৰ বাচি উলিওৱা---\n(a) মাটি।\n(b) সাগৰৰ পানী। (©) বায়ু। d কয়লা। (c) চগ্দাপানী।"
+  },
+  {
+   "id": "s9-2-9",
+   "source": "book",
+   "chapter": 2,
+   "no": 9,
+   "en": "Which of the following will show “Tyndall effect”?\n(a) Salt solution\n(b) Milk\n(c) Copper sulphate solution\n(d) Starch solution.",
+   "as": "তলৰ কোনটোৱে “টিণ্ডল প্রভাব” দেখুৱায়?\n(a) লবণৰ EI\n(b) গীখীৰ। (c) কপাৰ ছালফেটৰ দ্ৰৱণ। (0) ষ্টাৰ্চৰ দ্ৱণ (Starch Solution)"
+  },
+  {
+   "id": "s9-2-10",
+   "source": "book",
+   "chapter": 2,
+   "no": 10,
+   "en": "Classify the following into elements, compounds and mixtures.\n(a) Sodium\n(b) Soil\n(c) Sugar solution\n(d) Silver\n(e) Calcium carbonate\n(f) Tin\n(g) Silicon\n(h) Coal\n(i) Air (j) Soap (k) Methane (l) Carbon dioxide (m) Blood",
+   "as": "তলৰমদিয়াবিলাক মৌল, যৌগ আৰু মিশ্ৰণ হিচাপে শ্ৰেণীভূক্ত কৰা।\n(a) ofa (by মাটি। (c) চেনিৰ দ্ৰৱণ। d ছিলভাৰ। (6) কেলছিয়াম কাৰ্বনেট। 0) টিন (৪) ছিলিকন। আমাৰ চাৰিওকাষৰ পদাথৰ্বোৰ বিশুদ্ধনে? |\n(h) কয়লা। (1) বায়ু। 0) চাবোন। k) মিথেন। কাৰ্বন ডাইঅক্সাইড। (m) তৈেজ।"
+  },
+  {
+   "id": "s9-2-11",
+   "source": "book",
+   "chapter": 2,
+   "no": 11,
+   "en": "Which of the following are chemical changes?\n(a) Growth of a plant\n(b) Rusting of iron\n(c) Mixing of iron filings and sand\n(d) Cooking of food\n(e) Digestion of food\n(f) Freezing of water\n(g) Burning of a candle.",
+   "as": "তলৰ কোনবিলাক ৰাসায়নিক পৰিবৰ্তন?\n(a) উদ্ভিদৰ বৃদ্ধি\n(b) লোত মামৰে ধৰা। (c) লোৰ গুড়ি আৰু বালি মিহলিকৰণ। (0) খাদ্য ৰন্ধন। (6) খাদ্য হজম হোৱা।\n(f) পানী গোটমৰা। (৪) মমবাটি জ্বলোৱা। তত্ৰ ন দলীয় কাৰ্যকলাপ 4 i এটা মাটিৰ কলহ, কিছুমান শিলগুটি আৰু বালি গোটাই লোৱা৷ এইবোৰেৰে এটা ক্ষুদ্ৰ আকাৰৰ"
+  },
+  {
+   "id": "s9-3-1",
+   "source": "book",
+   "chapter": 3,
+   "no": 1,
+   "en": "A 0.24 g sample of compound of oxygen and boron was found by analysis to contain 0.096 g of boron and 0.144 g of oxygen. Calculate the percentage composition of the compound by weight.",
+   "as": "অক্সিজেন আৰু ব’ৰণে গঠিত যৌগৰ নমুনা এটাৰ 0.248 বিশ্লেষণ কৰাত 0.096g ব’ৰণ আৰু চিটি 0.1448 অক্সিজেন পোৱা গৈছিল। ভৰ হিচাপত যৌগটোৰ শতকৰা সংযুতি গণনা কৰা। হী"
+  },
+  {
+   "id": "s9-3-2",
+   "source": "book",
+   "chapter": 3,
+   "no": 2,
+   "en": "When 3.0 g of carbon is burnt in 8.00 g oxygen, 11.00 g of carbon dioxide is produced. What mass of carbon dioxide will be formed when 3.00 g of carbon is burnt in 50.00 g of oxygen? Which law of chemical combination will govern your answer?",
+   "as": "3.08 কাৰ্বন 8.00g অক্সিজেনৰে সৈতে দহন কৰাত 11.008 কাৰ্বন ডাইঅক্সাইড উৎপন্ন তু হ’ল। 3.008 কাৰ্বন 50.008 অক্সিজেনত দহন কৰিলে গঠন হোৱা কাৰ্বন ডাই অক্সাইডৰ ভৰ কিমান হ’ব? ৰাসায়নিক সংযোগৰ কোনটো বিধি তোমাৰ উত্তৰৰ ক্ষেত্রত প্ৰযোজ্য হ’ব?"
+  },
+  {
+   "id": "s9-3-3",
+   "source": "book",
+   "chapter": 3,
+   "no": 3,
+   "en": "What are polyatomic ions? Give examples.",
+   "as": "বহুপাৰমাণৱিক আয়নবোৰ কি? উদাহৰণ দিয়া।"
+  },
+  {
+   "id": "s9-3-4",
+   "source": "book",
+   "chapter": 3,
+   "no": 4,
+   "en": "Write the chemical formulae of the following.\n(a) Magnesium chloride\n(b) Calcium oxide\n(c) Copper nitrate\n(d) Aluminium chloride\n(e) Calcium carbonate.",
+   "as": "তলত দিয়াবোৰৰ ৰাসায়নিক সংকেত লিখা।\n(a) মেগনেছিয়াম ক্ল’ৰাইড\n(b) কেলছিয়াম অক্সাইড (c) কপাৰ নাইট্ৰেট (0) এলুমিনিয়াম ক্ল’ৰাইড (6) কেলছিয়াম কাৰ্ব’নেট",
+   "keyAnswer": "(a)  MgCl2; (b)  CaO; (c)  Cu (NO3)2; (d)  AlCl3; (e)  CaCO3"
+  },
+  {
+   "id": "s9-3-5",
+   "source": "book",
+   "chapter": 3,
+   "no": 5,
+   "en": "Give the names of the elements present in the following compounds.\n(a) Quick lime\n(b) Hydrogen bromide\n(c) Baking powder\n(d) Potassium sulphate.",
+   "as": "তলৰ যৌগবোৰত থকা মৌলবোৰৰ নাম দিয়া ঃ\n(a) পোৰা চূণ (Quick Lime)\n(b) হাইড্ৰ’জেন ব্ৰ’মাইড (c) বেকিং পাউডাৰ\n(d) পটেছিয়াম ছালফেট",
+   "keyAnswer": "(a)  Calcium, oxygen; (b)  Hydrogen, bromine; (c)  Sodium, hydrogen, carbon and oxygen; (d)  Potassium, sulphur and oxygen"
+  },
+  {
+   "id": "s9-3-6",
+   "source": "book",
+   "chapter": 3,
+   "no": 6,
+   "en": "Calculate the molar mass of the following substances.\n(a) Ethyne, C2H2\n(b) Sulphur molecule, S8\n(c) Phosphorus molecule, P4 (Atomic mass of phosphorus = 31)\n(d) Hydrochloric acid, HCl\n(e) Nitric acid, HNO3",
+   "as": "তলৰ পদাৰ্থবোৰৰ ম’লাৰ ভৰ গণনা কৰা\n(a) ইথাইন CH,\n(b) ছালফাৰ অণু, S, (c) ফছফৰাছ অণু, P, (ফছফৰাছৰ পাৰমাণৱিক ভৰ = 31) (0) হাইড্ৰক্ল’ৰিক এছিড, HC (c) নাইট্ৰিক এছিড, HNO,",
+   "keyAnswer": "(a)  26 g; (b)  256 g; (c)  124 g; (d)  36.5 g; (e)  63 g"
+  },
+  {
+   "id": "s9-3-7",
+   "source": "book",
+   "chapter": 3,
+   "no": 7,
+   "en": "What is the mass of—\n(a) 1 mole of nitrogen atoms?\n(b) 4 moles of aluminium atoms (Atomic mass of aluminium = 27)?\n(c) 10 moles of sodium sulphite (Na2SO3)?",
+   "as": "ভৰ কিমান —\n(a) 1 ম’ল নাইট্ৰ’জেন পৰমাণুৰ?\n(b) 4 ম’ল এলুমিনিয়াম পৰমাণু (এলুমিনিয়ামৰ পাৰমাণৱিক ভৰ = 27)ৰ?\n(c) 10 ম’ল ছ'ডিয়াম ছালফাইট (]খ8,90,)ৰ?",
+   "keyAnswer": "(a)  14 g; (b)  108 g; (c)  1260 g"
+  },
+  {
+   "id": "s9-3-8",
+   "source": "book",
+   "chapter": 3,
+   "no": 8,
+   "en": "Convert into mole.\n(a) 12 g of oxygen gas\n(b) 20 g of water\n(c) 22 g of carbon dioxide.",
+   "as": "ম’ললৈ পৰিবর্তন কৰা ¢\n(a) 12 g অক্সিজেন গেছ।\n(b) 20 g পানী। (c) 228 কাৰ্বন ডাইঅক্সাইড।",
+   "keyAnswer": "(a)  0.375 mole; (b)  1.11 mole; (c)  0.5 mole"
+  },
+  {
+   "id": "s9-3-9",
+   "source": "book",
+   "chapter": 3,
+   "no": 9,
+   "en": "What is the mass of:\n(a) 0.2 mole of oxygen atoms?\n(b) 0.5 mole of water molecules?",
+   "as": "ভৰ কিমান? (৪) 0.2 ম’ল অক্সিজেন পৰমাণুৰ?\n(b) 0.5 ম’ল পানী অণুৰ?",
+   "keyAnswer": "(a)  3.2 g; (b) 9.0 g"
+  },
+  {
+   "id": "s9-3-10",
+   "source": "book",
+   "chapter": 3,
+   "no": 10,
+   "en": "Calculate the number of molecules of sulphur (S8) present in 16 g of solid sulphur.",
+   "as": "168 গোটা ছালফাৰত থকা ছালফাৰ অণু (S,) ৰ সংখ্যা গণনা কৰা।",
+   "keyAnswer": "3.76 × 10²² molecules"
+  },
+  {
+   "id": "s9-3-11",
+   "source": "book",
+   "chapter": 3,
+   "no": 11,
+   "en": "Calculate the number of aluminium ions present in 0.051 g of aluminium oxide. (Hint: The mass of an ion is the same as that of an atom of the same element. Atomic mass of Al = 27 u)",
+   "as": "0.051g এলুমিনিয়াম অক্সাইডত থকা এলুমিনিয়াম আয়নৰ সংখ্যা গণনা কৰা। (ইংগিত £ঃ আয়ন এটাৰ ভৰ একে মৌলৰ পৰমাণু এটাৰ ভৰৰ সৈতে একে। Al ৰ পাৰমাণৱিক ভৰ = 270) বিভ্ঞান EEE দলীয় কাৰ্যকলাপ SH ৰ সংকেত লিখাৰ বাবে এটা খেল খেলা। কা উদাহৰণ : মৌল কিছুমানৰ চিহ্ন আৰু যোজ্যতাবোৰ বেলেগে বেলেগে লিখি কেইখনমান প্লে- কাৰ্ড তৈয়াৰ কৰি লোৱা৷ প্রতিজন ছাত্ৰ-ছাত্ৰীয়ে দুখনকৈ কাৰ্ড, সোঁহাতে চিহ্ন থকা এখন কাৰ্ড আৰু বাওঁহাতে যোজ্যতা থকা এখন কাৰ্ড লোৱা। চিহ্ন থকা কাৰ্ডবোৰ",
+   "keyAnswer": "6.022 × 10²⁰ ions"
+  },
+  {
+   "id": "s9-4-1",
+   "source": "book",
+   "chapter": 4,
+   "no": 1,
+   "en": "Compare the properties of electrons, protons and neutrons.",
+   "as": "ইলেকট্ৰন,প্ৰ'টন আৰু নিউট্ৰনৰ ধৰ্মসমূহ তুলনা কৰা।"
+  },
+  {
+   "id": "s9-4-2",
+   "source": "book",
+   "chapter": 4,
+   "no": 2,
+   "en": "What are the limitations of J.J. Thomson’s model of the atom?"
+  },
+  {
+   "id": "s9-4-3",
+   "source": "book",
+   "chapter": 4,
+   "no": 3,
+   "en": "What are the limitations of Rutherford’s model of the atom?"
+  },
+  {
+   "id": "s9-4-4",
+   "source": "book",
+   "chapter": 4,
+   "no": 4,
+   "en": "Describe Bohr’s model of the atom."
+  },
+  {
+   "id": "s9-4-5",
+   "source": "book",
+   "chapter": 4,
+   "no": 5,
+   "en": "Compare all the proposed models of an atom given in this chapter."
+  },
+  {
+   "id": "s9-4-6",
+   "source": "book",
+   "chapter": 4,
+   "no": 6,
+   "en": "Summarise the rules for writing of distribution of electrons in various shells for the first eighteen elements.",
+   "as": "প্রথম ওঠৰটা মৌলৰ কাৰণে বিভিন্ন শ্বেলত ইলেকট্ৰন বন্টনৰ নিয়মবোৰ সংক্ষেপে লিখা।"
+  },
+  {
+   "id": "s9-4-7",
+   "source": "book",
+   "chapter": 4,
+   "no": 7,
+   "en": "Define valency by taking examples of silicon and oxygen.",
+   "as": "ছিলিকন আৰু অক্সিজেনক উদাহৰণ হিচাপে লৈ যোজ্যতাৰ সংজ্ঞা frat"
+  },
+  {
+   "id": "s9-4-8",
+   "source": "book",
+   "chapter": 4,
+   "no": 8,
+   "en": "Explain with examples (i) Atomic number, (ii) Mass number,\n(iii) Isotopes and iv) Isobars. Give any two uses of isotopes.",
+   "as": "উদাহৰণৰে সৈতে ব্যাখ্যা কৰা-- বিভ্ঞান (1) পাৰমাণৱিক সংখ্যা (01) ভৰ সংখ্যা (Gil) সমস্থানিক আৰু (iv) সমভাৰী। সমস্থানিকৰ যিকোনো দুটা ব্যৱহাৰ লিখা।"
+  },
+  {
+   "id": "s9-4-9",
+   "source": "book",
+   "chapter": 4,
+   "no": 9,
+   "en": "Na+ has completely filled K and L shells. Explain.",
+   "as": "খঞ্জ’ত সম্পূৰ্ণৰূপে পূৰ হৈ থকা K আৰু L শ্বেল আছে। ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-4-10",
+   "source": "book",
+   "chapter": 4,
+   "no": 10,
+   "en": "If bromine atom is available in the form of, say, two isotopes 79 81 35 Br (49.7%) and 35 Br (50.3%), calculate the average atomic mass of bromine atom.",
+   "as": "যদি ব্ৰ’মিন পৰমাণু Br (49.7%) আৰু *£! Br (50.3%) সমস্থানিকৰ ৰূপত থাকে তেন্তে তাৰ গড় পাৰমাণৱিক ভৰ কিমান হ’ব গণনা কৰা।",
+   "keyAnswer": "80.006; 16  18"
+  },
+  {
+   "id": "s9-4-11",
+   "source": "book",
+   "chapter": 4,
+   "no": 11,
+   "en": "The average atomic mass of a sample of an element X is 16.2 u. 16 18 What are the percentages of isotopes 8 X and 8 X in the sample?",
+   "as": "এটা মৌল সৰ এটা নমুনাৰ গড় পাৰমাণৰিক ভৰ 16.2u | নমুনাটোত সমস্থানিক ॥* আৰু PX শতকৰা পৰিমাণ কি কি হ'ব?",
+   "keyAnswer": "8 × =90% , 8 × = 10%"
+  },
+  {
+   "id": "s9-4-12",
+   "source": "book",
+   "chapter": 4,
+   "no": 12,
+   "en": "If Z = 3, what would be the valency of the element? Also, name the element.",
+   "as": "যদি Z = 3 হয়, তেন্তে মোলটোৰ যোজ্যতা কিমান হ’ব? মোলটোৰ নাম লিখা।",
+   "keyAnswer": "Valency = 1, Name of the element is lithium,"
+  },
+  {
+   "id": "s9-4-13",
+   "source": "book",
+   "chapter": 4,
+   "no": 13,
+   "en": "Composition of the nuclei of two atomic species X and Y are given as under Protons = 6 6 Neutrons = 6 8 Give the mass numbers of X and Y. What is the relation between the two species?",
+   "as": "দুটা পৰমাণু X আৰু Y ৰ নিউক্লিয়াছৰ সংযুতি তলত দিয়া হৈছে। X Y প্ৰটিন =6 6 নিউট্ৰন =6 8 X oi Y T° সংখ্যা দিয়া। দুয়োটাৰ মাজৰ সম্পৰ্কটো কি?",
+   "keyAnswer": "Mass number of X =12, Y=14, Relationship is Isotope."
+  },
+  {
+   "id": "s9-4-14",
+   "source": "book",
+   "chapter": 4,
+   "no": 14,
+   "en": "For the following statements, write T for True and F for False.\n(a) J.J. Thomson proposed that the nucleus of an atom contains only nucleons.\n(b) A neutron is formed by an electron and a proton combining together. Therefore, it is neutral.\n(c) The mass of an electron is about times that of proton. 2000\n(d) An isotope of iodine is used for making tincture iodine, which is used as a medicine. Put tick (ü) against correct choice and cross (×) against wrong choice in questions 15, 16 and",
+   "as": "তলৰ শুদ্ধ উক্তিবোৰৰ ঠাইত T আৰু ভুলবোৰৰ ঠাইত F লিখা। (৪) জে জে থমছনে প্রস্তাৱ কৰিছিল যে পৰমাণুৰ নিউক্লিয়াছত কেৱল নিউক্লিয়ন থাকে।\n(b) ইলেকট্ৰন এটা আৰু প্ৰ'টন এটা লগ লাগি নিউট্ৰন এটা গঠন হয়। সেইবাবে ই প্ৰশম। (৫) ইলেকট্ৰন এটাৰ ভৰ AB ভৰৰ প্রায় 2000 গুণ। (0) আয়ডিনৰ এটা সমস্থানিক টিংচাৰ আয়ডিন প্রস্তুত কৰাত ব্যৱহাৰ কৰা হয়, টিংচাৰ আয়ডিন মেডিচিন হিচাপে ব্যৱহাৰ কৰা হয়। প্ৰশ্ন 15, 16, আৰু 17 ত wg বাচনিৰ বিপৰীতে টিক (*) চিন আৰু ভুল বাচনিৰ বিপৰীতে ক্ৰুচ (x) চিন দিয়া।",
+   "keyAnswer": "(a) F  (b) F  (c) T  (d) F"
+  },
+  {
+   "id": "s9-4-15",
+   "source": "book",
+   "chapter": 4,
+   "no": 15,
+   "en": "Rutherford’s alpha-particle scattering experiment was responsible for the discovery of",
+   "as": "ৰাডাৰ ফ'ৰ্ডৰ আলফা কণা বিচ্ছুৰণ পৰীক্ষাই--",
+   "options": [
+    {
+     "label": "a",
+     "en": "Atomic Nucleus"
+    },
+    {
+     "label": "b",
+     "en": "Electron"
+    },
+    {
+     "label": "c",
+     "en": "Proton"
+    },
+    {
+     "label": "d",
+     "en": "Neutron"
+    }
+   ],
+   "answer": "a",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-4-16",
+   "source": "book",
+   "chapter": 4,
+   "no": 16,
+   "en": "Isotopes of an element have",
+   "as": "মৌল এটাৰ সমস্থানিকবোৰৰ",
+   "options": [
+    {
+     "label": "a",
+     "en": "the same physical properties"
+    },
+    {
+     "label": "b",
+     "en": "different chemical properties"
+    },
+    {
+     "label": "c",
+     "en": "different number of neutrons"
+    },
+    {
+     "label": "d",
+     "en": "different atomic numbers"
+    }
+   ],
+   "answer": "c",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-4-17",
+   "source": "book",
+   "chapter": 4,
+   "no": 17,
+   "en": "Number of valence electrons in Cl⁻ ion are:",
+   "as": "CI আয়নত যোজ্যতা ইলেকট্ৰনৰ সংখ্যা",
+   "options": [
+    {
+     "label": "a",
+     "en": "16"
+    },
+    {
+     "label": "b",
+     "en": "8"
+    },
+    {
+     "label": "c",
+     "en": "17"
+    },
+    {
+     "label": "d",
+     "en": "18"
+    }
+   ],
+   "answer": "b",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-4-18",
+   "source": "book",
+   "chapter": 4,
+   "no": 18,
+   "en": "Which one of the following is a correct electronic configuration of sodium?",
+   "as": "তলৰ কোনটো ছ'ডিয়ামৰ শুদ্ধ ইলেকট্ৰনীয় বিন্যাস? (@ 2,8 (b) 821 © 21,8 @ 2,8, 1",
+   "options": [
+    {
+     "label": "a",
+     "en": "2,8"
+    },
+    {
+     "label": "b",
+     "en": "8,2,1"
+    },
+    {
+     "label": "c",
+     "en": "2,1,8"
+    },
+    {
+     "label": "d",
+     "en": "2,8,1"
+    }
+   ],
+   "answer": "d",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-4-19",
+   "source": "book",
+   "chapter": 4,
+   "no": 19,
+   "en": "Complete the following table. Atomic Mass Number Number Number Name of Number Number of of of the Atomic Neutrons Protons Electrons Species 9 - 10 - - - 16 32 - - - Sulphur - 24 - 12 - - - 2 - 1 - - - 1 0 1 0 -",
+   "as": "তলৰ তালিকাখন সম্পূৰ্ণ কৰা। পাৰমাণৱিক | ভৰ নিউট্ৰনৰ প্ৰটিনৰ | ইলেক্ট্ৰনৰ |পৰমাণু/আয়নৰ RAT সংখ্যা সংখ্যা RY সংখ্যা নাম 9 - 10 - - - 16 32 - - - REFS 24 - 12 = = 2 - 1 - _ _ 1 0 1 0 = বিজ্ঞান"
+  },
+  {
+   "id": "s9-5-1",
+   "source": "book",
+   "chapter": 5,
+   "no": 1,
+   "en": "Make a comparison and write down ways in which plant cells are different from animal cells."
+  },
+  {
+   "id": "s9-5-2",
+   "source": "book",
+   "chapter": 5,
+   "no": 2,
+   "en": "How is a prokaryotic cell different from a eukaryotic cell?"
+  },
+  {
+   "id": "s9-5-3",
+   "source": "book",
+   "chapter": 5,
+   "no": 3,
+   "en": "What would happen if the plasma membrane ruptures or breaks down?",
+   "as": "কোষৰ কোষাৱৰণখন ফাটি গ’লে কি হ’ব?"
+  },
+  {
+   "id": "s9-5-4",
+   "source": "book",
+   "chapter": 5,
+   "no": 4,
+   "en": "What would happen to the life of a cell if there was no Golgi apparatus?",
+   "as": "কোষ একোটাত যদি গলজি সংঘ নাথাকে তেন্তে কোষটোৰ জীৱনত কি প্রভাৱ পৰিব?"
+  },
+  {
+   "id": "s9-5-5",
+   "source": "book",
+   "chapter": 5,
+   "no": 5,
+   "en": "Which organelle is known as the powerhouse of the cell? Why?",
+   "as": "কোনটো কোষ অংগাণুক কোষৰ শক্তিৰ ভঁৰাল বুলি আখ্যা দিয়া হয় আৰু কিয়?"
+  },
+  {
+   "id": "s9-5-6",
+   "source": "book",
+   "chapter": 5,
+   "no": 6,
+   "en": "Where do the lipids and proteins constituting the cell membrane get synthesised?",
+   "as": "কোষাৱৰণখন গঠনৰ বাবে লাগতিয়াল লিপিড আৰু প্ৰ’টিনবিলাক ক’ত সংশোধিত হয়?"
+  },
+  {
+   "id": "s9-5-7",
+   "source": "book",
+   "chapter": 5,
+   "no": 7,
+   "en": "How does an Amoeba obtain its food?",
+   "as": "এমিবাই কি দৰে আহাৰ গ্রহণ কৰে?"
+  },
+  {
+   "id": "s9-5-8",
+   "source": "book",
+   "chapter": 5,
+   "no": 8,
+   "en": "What is osmosis?",
+   "as": "আমৃতি কি?"
+  },
+  {
+   "id": "s9-5-9",
+   "source": "book",
+   "chapter": 5,
+   "no": 9,
+   "en": "Carry out the following osmosis experiment: Take four peeled potato halves and scoos each one out to make potato cups. One of these potato cups should be made from a boiled potato. Put each potato cup in a trough containing water. Now,\n(a) Keep cup A empty\n(b) Put one teaspoon sugar in cup B\n(c) Put one teaspoon salt in cup C\n(d) Put one teaspoon sugar in the boiled potato cup D. Keep these for two hours. Then observe the four potato cups and answer the following:\n(i) Explain why water gathers in the hollowed portion of B and C.\n(ii) Why is potato A necessary for this experiment?\n(iii) Explain why water does not gather in the hollowed out portions of A and D."
+  },
+  {
+   "id": "s9-5-10",
+   "source": "book",
+   "chapter": 5,
+   "no": 10,
+   "en": "Which type of cell division is required for growth and repair of body and which type is involved in formation of gametes?"
+  },
+  {
+   "id": "s9-6-1",
+   "source": "book",
+   "chapter": 6,
+   "no": 1,
+   "en": "Define the term “tissue”."
+  },
+  {
+   "id": "s9-6-2",
+   "source": "book",
+   "chapter": 6,
+   "no": 2,
+   "en": "How many types of elements together make up the xylem tissue? Name them."
+  },
+  {
+   "id": "s9-6-3",
+   "source": "book",
+   "chapter": 6,
+   "no": 3,
+   "en": "How are simple tissues different from complex tissues in plants?"
+  },
+  {
+   "id": "s9-6-4",
+   "source": "book",
+   "chapter": 6,
+   "no": 4,
+   "en": "Differentiate between parenchyma, collenchyma and sclerenchyma on the basis of their cell wall."
+  },
+  {
+   "id": "s9-6-5",
+   "source": "book",
+   "chapter": 6,
+   "no": 5,
+   "en": "What are the functions of the stomata?"
+  },
+  {
+   "id": "s9-6-6",
+   "source": "book",
+   "chapter": 6,
+   "no": 6,
+   "en": "Diagrammatically show the difference between the three types of muscle fibres.",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-6-7",
+   "source": "book",
+   "chapter": 6,
+   "no": 7,
+   "en": "What is the specific function of the cardiac muscle?"
+  },
+  {
+   "id": "s9-6-8",
+   "source": "book",
+   "chapter": 6,
+   "no": 8,
+   "en": "Differentiate between striated, unstriated and cardiac muscles on the basis of their structure and site/location in the body."
+  },
+  {
+   "id": "s9-6-9",
+   "source": "book",
+   "chapter": 6,
+   "no": 9,
+   "en": "Draw a labelled diagram of a neuron.",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-6-10",
+   "source": "book",
+   "chapter": 6,
+   "no": 10,
+   "en": "Name the following.\n(a) Tissue that forms the inner lining of our mouth.\n(b) Tissue that connects muscle to bone in humans.\n(c) Tissue that transports food in plants.\n(d) Tissue that stores fat in our body.\n(e) Connective tissue with a fluid matrix.\n(f) Tissue present in the brain."
+  },
+  {
+   "id": "s9-6-11",
+   "source": "book",
+   "chapter": 6,
+   "no": 11,
+   "en": "Identify the type of tissue in the following: skin, bark of tree, bone, lining of kidney tubule, vascular bundle."
+  },
+  {
+   "id": "s9-6-12",
+   "source": "book",
+   "chapter": 6,
+   "no": 12,
+   "en": "Name the regions in which parenchyma tissue is present."
+  },
+  {
+   "id": "s9-6-13",
+   "source": "book",
+   "chapter": 6,
+   "no": 13,
+   "en": "What is the role of epidermis in plants?"
+  },
+  {
+   "id": "s9-6-14",
+   "source": "book",
+   "chapter": 6,
+   "no": 14,
+   "en": "How does the cork act as a protective tissue?"
+  },
+  {
+   "id": "s9-6-15",
+   "source": "book",
+   "chapter": 6,
+   "no": 15,
+   "en": "Complete the following chart:"
+  },
+  {
+   "id": "s9-7-1",
+   "source": "book",
+   "chapter": 7,
+   "no": 1,
+   "en": "What are the advantages of classifying organisms?"
+  },
+  {
+   "id": "s9-7-2",
+   "source": "book",
+   "chapter": 7,
+   "no": 2,
+   "en": "How would you choose between two characteristics to be used for developing a hierarchy in classification?"
+  },
+  {
+   "id": "s9-7-3",
+   "source": "book",
+   "chapter": 7,
+   "no": 3,
+   "en": "Explain the basis for grouping organisms into five kingdoms.",
+   "as": "জীৱ জগতৰ পঞ্চ ৰাজ্য বিভাজনৰ ভিত্তিসমূহ বৰ্ণনা কৰা।"
+  },
+  {
+   "id": "s9-7-4",
+   "source": "book",
+   "chapter": 7,
+   "no": 4,
+   "en": "What are the major divisions in the Plantae? What is the basis for these divisions?",
+   "as": "উদ্ভিদ ৰাজ্যৰ মুখ্য উপ বিভাগসমূহ কি কি? এইবিলাক কিহৰ ওপৰত ভিত্তি কৰি বিভাজন কৰা হৈছে?"
+  },
+  {
+   "id": "s9-7-5",
+   "source": "book",
+   "chapter": 7,
+   "no": 5,
+   "en": "How are the criteria for deciding divisions in plants different from the criteria for deciding the subgroups among animals?",
+   "as": "উজ্জিদ ৰাজ্যৰ শ্ৰেণীবিভাজন কৰা ভিত্তিসমূহ আৰু প্ৰাণী জগতৰ শ্ৰেণীবিভাজনৰ ভিত্তিসমূহৰ মাজৰ aren কি?"
+  },
+  {
+   "id": "s9-7-6",
+   "source": "book",
+   "chapter": 7,
+   "no": 6,
+   "en": "Explain how animals in Vertebrata are classified into further subgroups.",
+   "as": "EMS! প্ৰাণীসমূহৰ উপবিভাজন কেনেকৈ কৰা হৈছে ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-8-1",
+   "source": "book",
+   "chapter": 8,
+   "no": 1,
+   "en": "An athlete completes one round of a circular track of diameter 200 m in 40 s. What will be the distance covered and the displacement at the end of 2 minutes 20 s?",
+   "as": "এজন দৌৰবিদে 200 মিটাৰ ব্যাসৰ বৃত্তাকাৰ পথ এটাৰে 40 ছেকেণ্ড সময়ত এপাক সম্পূৰ্ণ ষট্‌ কৰিলে।2 মিনিট 20 ছেকেণ্ডৰ অন্তত তেওঁ অতিক্ৰম কৰা দূৰত্ব আৰু সৰণ কিমান হ'ব?",
+   "keyAnswer": "(a)  distance = 2200 m; displacement = 200 m."
+  },
+  {
+   "id": "s9-8-2",
+   "source": "book",
+   "chapter": 8,
+   "no": 2,
+   "en": "Joseph jogs from one end A to the other end B of a straight 300 m road in 2 minutes 30 seconds and then turns around and jogs 100 m back to point C in another 1 minute. What are Joseph’s average speeds and velocities in jogging (a) from A to B and (b) from A to C?",
+   "as": "300 মিটাৰ দৈৰ্ঘ্যৰ পোন পথ এটাৰ এটা মূৰ ৰ পৰা দৌৰি 2 মিনিট 30 ছেকেণ্ডত যোচেফ আনটো মূৰ ত উপনীত হ’ল আৰু তাৰ পৰৱৰ্তী 1 মিনিটত C বিন্দুলৈ 100m তু উভতি আহিল।\n(a) AF পৰা লৈ আৰু (৮) AF পৰা ৫'লৈ যোচেফৰ দৌৰৰ গড় দ্ৰণতি আৰু বেগ নিৰ্ণয় কৰা।",
+   "keyAnswer": "(a)  average speed = average velocity = 2.00 m s⁻¹; (b) average speed = 1.90 m s⁻¹ ; average velocity = 0.952 m s⁻¹"
+  },
+  {
+   "id": "s9-8-3",
+   "source": "book",
+   "chapter": 8,
+   "no": 3,
+   "en": "Abdul, while driving to school, computes the average speed for his trip to be 20 km h⁻¹. On his return trip along the same route, there is less traffic and the average speed is 30 km h⁻¹. What is the average speed for Abdul’s trip?",
+   "as": "REE স্কুললৈ গাড়ী চলাই যাওঁতে তাৰ গতিৰ গড় দ্ৰুতি 20 km || বুলি গণনা কৰিলে আৰু একে পথেৰে উভতি আহোতে ভিৰ কম হোৱাৰ বাবে তাৰ গড় wis 30 km | হ’ল। সম্পূৰ্ণ যাত্ৰাটোত আব্দুলৰ গড় দ্ৰুতি কিমান?",
+   "keyAnswer": "average speed = 24 km h⁻¹"
+  },
+  {
+   "id": "s9-8-4",
+   "source": "book",
+   "chapter": 8,
+   "no": 4,
+   "en": "A motorboat starting from rest on a lake accelerates in a straight line at a constant rate of 3.0 m s⁻² for 8.0 s. How far does the boat travel during this time?",
+   "as": "হদ এটাত ইঞ্জিনচালিত নাও এখন স্থিতিশীল অৱস্থাৰ পৰা 3.0 ms? স্থিৰ হাৰত সৰল ৰেখা এডালেদি 8.0 ছে.ৰ বাবে ত্বৰিত হ’ল। এই সময়ত নাওখনে কিমান দূৰ অতিক্ৰম কৰিলে?",
+   "keyAnswer": "distance travelled = 96 m"
+  },
+  {
+   "id": "s9-8-5",
+   "source": "book",
+   "chapter": 8,
+   "no": 5,
+   "en": "A driver of a car travelling at 52 km h⁻¹ applies the brakes and accelerates uniformly in the opposite direction. The car stops in 5 s. Another driver going at 3 km h⁻¹ in another car applies his brakes slowly and stops in 10 s. On the same graph paper, plot the speed versus time graphs for the two cars. Which of the two cars travelled farther after the brakes were applied?",
+   "as": "52 km }\"ত গৈ থকা গাড়ী এখনৰ চালকে বেক প্ৰয়োগ কৰিলে আৰু বিপৰীত দিশত সুষমভাৱে ত্বৰিত হ’ল। গাড়ীখন 5 ছেকেণ্ডত ৰৈ গ’ল। আন এখন গাড়ীৰ চালকে 3 km he গৈ থকা অৱস্থাত লাহে লাহে বেক প্রয়োগ কৰিলে আৰু 10 ছেকেণ্ডত ৰৈ গ’ল। একেখন লেখ-কাগজত দুয়োখন গাড়ীৰ দ্ৰুতি বনাম সময় লেখ অংকন কৰা। বেক প্রয়োগৰ পিছত কোনখন গাড়ী অধিক দূৰলৈ গ’ল?"
+  },
+  {
+   "id": "s9-8-6",
+   "source": "book",
+   "chapter": 8,
+   "no": 6,
+   "en": "Fig 8.11 shows the distance-time graph of three objects A,B and C. Study the graph and answer the following questions: (a) Which of the three is travelling the fastest?\n(b) Are all three ever at the same point on the road?\n(c) How far has C travelled when B passes A?\n(d) How far has B travelled by the time it passes C?",
+   "as": "8.11 চিত্ৰত A, ৪ আৰু C তিনিটা বস্তুৰ দূৰত্ব-সময় লেখ দেখুৱা হৈছে। লেখকেইটা অধ্যয়ন কৰি তলৰ প্রশ্নবোৰৰ উত্তৰ দিয়া ঃ re HHH EB ea AAT 8 Hr HA HHH 777777 AHHH সময় (h) চিত্ৰ ৪.71 বিভ্ঞান\n(a) তিনিটাৰ ভিতৰত আটাইতকৈ বেগী কোন? (৮) কেতিয়াবা তিনিওটাই পথৰ কোনো বিন্দুত একেলগ হৈছিলনে? (c) AT BY পিছ পেলোৱাৰ মুহূৰ্তত C কিমান দূৰলৈ গৈছিল? (0) CF পিছ পেলোৱাৰ মুহূৰ্তত B কিমান দূৰলৈ গৈছিল?",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-8-7",
+   "source": "book",
+   "chapter": 8,
+   "no": 7,
+   "en": "A ball is gently dropped from a height of 20 m. If its velocity increases uniformly at the rate of 10 m s⁻², with what velocity will it strike the ground? After what time will it strike the ground?",
+   "as": "20 মি. উচ্চতাৰ পৰা বল এটা লাহেকৈ পেলাই দিয়া হ’ল। ইয়াৰ বেগ 10 ms? সুষম হাৰত বাঢ়িলে ই কিমান বেগেৰে ভূমিত পৰিব? কিমান সময়ৰ পিছত ই ভূমিত পৰিব?",
+   "keyAnswer": "velocity = 20 m s⁻¹ ; time = 2 s"
+  },
+  {
+   "id": "s9-8-8",
+   "source": "book",
+   "chapter": 8,
+   "no": 8,
+   "en": "The speed-time graph for a car is shown is Fig. 8.12.\n(a) Find how far does the car travel in the first 4 seconds. Shade the area on the graph that represents the distance travelled by the car during the period.\n(b) Which part of the graph represents uniform motion of the car?",
+   "as": "8.12 চিত্ৰত গাড়ী এখনৰ দ্ৰণতি-সময় লেখ দেখুৱা হৈছে। 4 [[ পজ[]]][]]]]]]]][]]][]]][]]]]] ০ 2 4 6 8 10 সময় (৪) চিত্ৰ ৪.12\n(a) প্ৰথম 4 ছেকেণ্ডত গাড়ীখন কিমান দূৰলৈ যাব নিৰ্ণয় কৰা। এইখিনি সময়ত গাড়ীখনে অতিক্ৰম কৰা দূৰত্ব বুজোৱা লেখৰ অঞ্চলটোত ৰং দিয়া।\n(b) লেখৰ কোনটো অংশই গাড়ীখনৰ সুষম গতি নিৰ্দেশ কৰিছে?",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-8-9",
+   "source": "book",
+   "chapter": 8,
+   "no": 9,
+   "en": "State which of the following situations are possible and give an example for each of these:\n(a) an object with a constant acceleration but with zero velocity\n(b) an object moving with an acceleration but with uniform speed.\n(c) an object moving in a certain direction with an acceleration in the perpendicular direction.",
+   "as": "তলত দিয়া পৰিস্থিতিবোৰৰ ভিতৰত যিবোৰ সম্ভৱপৰ সেইবোৰ উল্লেখ কৰা আৰু প্রত্যেকৰে একোটাকৈ উদাহৰণ দিয়া।\n(a) স্থিৰ ত্বৰণ কিন্তু শূন্য বেগৰ বস্তু।\n(b) কোনো এক দিশত গতিশীল বস্তু এটাৰ ত্বৰণ তাৰ গতিৰ লম্ব দিশত।"
+  },
+  {
+   "id": "s9-8-10",
+   "source": "book",
+   "chapter": 8,
+   "no": 10,
+   "en": "An artificial satellite is moving in a circular orbit of radius 42250 km. Calculate its speed if it takes 24 hours to revolve around the earth. MOTION",
+   "as": "42250 km ব্যাসাৰ্ধৰ বৃত্তীয় কক্ষপথেদি কৃত্ৰিম উপগ্ৰহ এটা প্রদক্ষিণৰত হৈ আছে। যদি ই 24 ঘণ্টাত পৃথিৱীক এবাৰ প্রদক্ষিণ কৰে তেন্তে তাৰ wlio নির্ণয় কৰা। গতি 113",
+   "keyAnswer": "speed = 3.07 km s⁻¹"
+  },
+  {
+   "id": "s9-9-1",
+   "source": "book",
+   "chapter": 9,
+   "no": 1,
+   "en": "An object experiences a net zero external unbalanced force. Is it possible for the object to be travelling with a non-zero velocity? If yes, state the conditions that must be placed on the magnitude and direction of the velocity. If no, provide a reason.",
+   "as": "বস্তু এটাই কোনো বাহ্যিক অসম্তলিত বল অনুভৱ কৰা নাই। বস্তুটোৱে কিবা বেগেৰে গতি কৰি Vr থকাটো সম্ভৱনে 2 যদি সম্ভৱ, তেন্তে বেগৰ মান আৰু দিশৰ ওপৰত আৰোপ কৰিবলগীয়া চৰ্তসমূহ মূৰ উল্লেখ কৰা। যদি নহয়, কাৰণ দৰ্শেৱা।"
+  },
+  {
+   "id": "s9-9-2",
+   "source": "book",
+   "chapter": 9,
+   "no": 2,
+   "en": "When a carpet is beaten with a stick, dust comes out of it. Explain.",
+   "as": "দলিচা এখন মাৰিৰে কোবালে, ধূলিবোৰ ওলাই আহে ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-9-3",
+   "source": "book",
+   "chapter": 9,
+   "no": 3,
+   "en": "Why is it advised to tie any luggage kept on the roof of a bus with a rope?",
+   "as": "বাছৰ মুধছত ৰখা বস্তুবোৰ ৰচিৰে বান্ধি ৰাখিবলৈ কিয় কোৱা হয়?"
+  },
+  {
+   "id": "s9-9-4",
+   "source": "book",
+   "chapter": 9,
+   "no": 4,
+   "en": "A batsman hits a cricket ball which then rolls on a level ground. After covering a short distance, the ball comes to rest. The ball slows to a stop because",
+   "as": "ক্ৰিকেট খেলৰ বেট ধৰোঁতাজনে মৰা৷ বলটো মাটিৰে অলপ দূৰ বাগৰি গৈ ৰৈ যায়। বলটো ৰৈ যোৱাৰ কাৰণ হ’ল",
+   "options": [
+    {
+     "label": "a",
+     "en": "the batsman did not hit the ball hard enough."
+    },
+    {
+     "label": "b",
+     "en": "velocity is proportional to the force exerted on the ball."
+    },
+    {
+     "label": "c",
+     "en": "there is a force on the ball opposing the motion."
+    },
+    {
+     "label": "d",
+     "en": "there is no unbalanced force on the ball, so the ball would want to come to rest."
+    }
+   ],
+   "answer": "c",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-9-5",
+   "source": "book",
+   "chapter": 9,
+   "no": 5,
+   "en": "A truck starts from rest and rolls down a hill with a constant acceleration. It travels a distance of 400 m in 20 s. Find its acceleration. Find the force acting on it if its mass is 7 tonnes (Hint: 1 tonne = 1000 kg.)",
+   "as": "ৰৈ থকা অৱস্থাৰ পৰা ট্ৰাক এখন পাহাৰৰ পৰা স্থিৰ ত্বৰণেৰে নামি আহিছে। ই 20 ৪ ত 400 m দূৰত্ব অতিক্ৰম কৰিলে ইয়াৰ ত্বৰণ নিৰ্ণয় কৰা। যদি ট্ৰাকখনৰ ভৰ 7 মেট্ৰিক টন হয় তেন্তে ট্ৰাকখনৰ ওপৰত ক্ৰিয়া কৰা বলৰ মান নিৰ্ণয় কৰা। (ইংগিত 1 টন = 1000 kg)",
+   "keyAnswer": "2 m s⁻² , 14000 N"
+  },
+  {
+   "id": "s9-9-6",
+   "source": "book",
+   "chapter": 9,
+   "no": 6,
+   "en": "A stone of 1 kg is thrown with a velocity of 20 m s⁻¹ across the frozen surface of a lake and comes to rest after travelling a distance of 50 m. What is the force of friction between the stone and the ice?",
+   "as": "1kg ভৰৰ শিল এটা হিমীভূত (frozen) হদ এটাৰ পৃষ্ঠৰ ওপৰেদি 20 m $7 বেগেৰে দলিয়াই দিয়াত সি 250 m দূৰত্ব অতিক্ৰম কৰি ৰৈ গ’ল। শিলটো আৰু বৰফৰ মাজত ঘৰ্ষণ বল কিমান?",
+   "keyAnswer": "– 4N"
+  },
+  {
+   "id": "s9-9-7",
+   "source": "book",
+   "chapter": 9,
+   "no": 7,
+   "en": "A 8000 kg engine pulls a train of 5 wagons, each of 2000 kg, along a horizontal track. If the engine exerts a force of 40000 N and the track offers a friction force of 5000 N, then calculate:\n(a) the net accelerating force and\n(b) the acceleration of the train.",
+   "as": "8000 kg ভৰৰ ইঞ্জিন এটাই প্রতিটো 2000 kg ভৰৰ 5টা ডবা অনুভূমিক ৰে’ল লাইনৰ ওপৰেদি টানি নিছে। যদি ইঞ্জিনটোৱে প্রয়োগ কৰা বল 40000 বৈ আৰু ৰে’ল লাইনে জন্ম দিয়৷ ঘৰ্ষণ বল 5000 N হয়, তেন্তে তলত দিয়া ৰাশি কেইটা উলিওৱা — (ক) ত্বৰণ উৎপন্নকাৰী মুঠ বল (খ) ৰে’লগাড়ীখনৰ ত্বৰণ আৰু (গ) 1 নং ডবাই 2 নং ডবাৰ ওপৰত প্রয়োগ কৰা বল।",
+   "keyAnswer": "(a) 35000 N; (b) 1.944 m s⁻²"
+  },
+  {
+   "id": "s9-9-8",
+   "source": "book",
+   "chapter": 9,
+   "no": 8,
+   "en": "An automobile vehicle has a mass of 1500 kg. What must be the force between the vehicle and road if the vehicle is to be stopped with a negative acceleration of 1.7 m s⁻²?",
+   "as": "মটৰগাড়ী এখনৰ ভৰ 1500 kg | গাড়ীখন 1.7 m ৪2 খ৷ণাত্মক ত্বৰণেৰে ৰখাবলৈ গাড়ী আৰু ৰাস্তাৰ মাজৰ বল কিমান হ’ব লাগিব?",
+   "keyAnswer": "2550 N in a direction opposite to the motion of the vehicle"
+  },
+  {
+   "id": "s9-9-9",
+   "source": "book",
+   "chapter": 9,
+   "no": 9,
+   "en": "What is the momentum of an object of mass m, moving with a velocity v?",
+   "as": "m ভৰৰ বস্তু এটা v বেগেৰে গতি কৰিলে তাৰ ভৰবেগ হ’ব —",
+   "options": [
+    {
+     "label": "a",
+     "en": "(mv)²"
+    },
+    {
+     "label": "b",
+     "en": "mv²"
+    },
+    {
+     "label": "c",
+     "en": "½ mv²"
+    },
+    {
+     "label": "d",
+     "en": "mv"
+    }
+   ],
+   "answer": "d",
+   "answerSource": "book"
+  },
+  {
+   "id": "s9-9-10",
+   "source": "book",
+   "chapter": 9,
+   "no": 10,
+   "en": "Using a horizontal force of 200 N, we intend to move a wooden cabinet across a floor at a constant velocity. What is the friction force that will be exerted on the cabinet?",
+   "as": "200 N অনুভূমিক বল প্রয়োগ কৰি কাঠৰ বাকচ এটা মজিয়া এখনেৰে স্থিৰ বেগেৰে নিয়াৰ চেষ্টা কৰা হৈছে। মজিয়াখনে বাকচটোৰ ওপৰত প্রয়োগ কৰা ঘৰ্ষণ বলৰ মান কিমান?",
+   "keyAnswer": "200 N"
+  },
+  {
+   "id": "s9-9-11",
+   "source": "book",
+   "chapter": 9,
+   "no": 11,
+   "en": "Two objects, each of mass 1.5 kg, are moving in the same straight line but in opposite directions. The velocity of each object is 2.5 m s⁻¹ before the collision during which they stick together. What will be the velocity of the combined object after collision?",
+   "as": "1.5 kg ভৰৰ দুটা বস্তুৱে একে সৰল ৰেখাৰে কিন্তু বিপৰীত দিশত গতি কৰি আছিল। সংঘাতৰ পূৰ্বে দুয়োৰে বেগ আছিল 2.5 m s⁻¹ সংঘাতৰ পিছত বস্তু দুটা লগ লাগি যায়। সংঘাতৰ পিছত বিজ্ঞান লগ লগ বস্তুটোৰ বেগ কিমান?",
+   "keyAnswer": "0ms"
+  },
+  {
+   "id": "s9-9-12",
+   "source": "book",
+   "chapter": 9,
+   "no": 12,
+   "en": "According to the third law of motion when we push on an object, the object pushes back on us with an equal and opposite force. If the object is a massive truck parked along the roadside, it will probably not move. A student justifies this by answering that the two opposite and equal forces cancel each other. Comment on this logic and explain why the truck does not move.",
+   "as": "গতি বিষয়ক তৃতীয় সূত্ৰৰ মতে আমি যদি বস্তু এটা ঠেলোঁ তেন্তে বস্তুটোৱে আমাক সমান আৰু বিপৰীত বলেৰে পিছলৈ ঠেলিব। যদি বস্তুটো ৰাস্তাৰ কাষত ৰখাই থোৱা এখন গধূৰ ট্ৰাক হয়, তেন্তে ই লৰচৰ নকৰাৰ সম্তাৱনাই বেছি। সমান আৰু বিপৰীত বলে পৰস্পৰক সম্তলিত কৰে বুলি ছাত্ৰ এজনে যুক্তি আগবঢ়াই দি ইয়াৰ নায্যতা প্রতিপাদন কৰিছে। এই যুক্তিৰ ওপৰত তোমাৰ মতামত দিয়া আৰু ট্ৰাকখন কিয় লৰচৰ নকৰে তাৰ ব্যাখ্যা দিয়া।"
+  },
+  {
+   "id": "s9-9-13",
+   "source": "book",
+   "chapter": 9,
+   "no": 13,
+   "en": "A hockey ball of mass 200 g travelling at 10 m s⁻¹ is struck by a hockey stick so as to return it along its original path with a velocity at 5 m s⁻¹. Calculate the magnitude of change of momentum occurred in the motion of the hockey ball by the force applied by the hockey stick.",
+   "as": "200 g ভৰৰ হকী বল এটা 10 ৮1} ৪7 বেগেৰে গৈ থকা অৱস্থাত এডাল হকী মাৰিৰে (Hocky Stick) কোবোৱাত সি অহা পথেৰে --5 m s⁻¹ বেগেৰে উভটি গ’ল। হকী মাৰিয়ে প্ৰয়োগ কৰা বলৰ প্রভাৱত হকী বলটোৰ গতিৰ ভৰবেগ পৰিবৰ্তন নিৰ্ণয় কৰা।",
+   "keyAnswer": "3 kg m s⁻¹"
+  },
+  {
+   "id": "s9-9-14",
+   "source": "book",
+   "chapter": 9,
+   "no": 14,
+   "en": "A bullet of mass 10 g travelling horizontally with a velocity of 150 m s⁻¹ strikes a stationary wooden block and comes to rest in 0.03 s. Calculate the distance of penetration of the bullet into the block. Also calculate the magnitude of the force exerted by the wooden block on the bullet.",
+   "as": "10 গ্ৰাম ভৰৰ গুলী এটা অনুভূমিক দিশত 150 m s⁻¹ বেগেৰে গৈ থকা অৱস্থাত ৰৈ থকা কাঠৰ টুকুৰা এটাত খুন্দা খাই 0.03 $ তম্থিতিশীল অৱস্থাপ্ৰাপ্ত হ’ল। কাঠৰ টুকুৰাটোত গুলীটোৰ অন্তৰ্ভেদৰ দূৰত্ব নিৰ্ণয় কৰা। তদুপৰি কাঠৰ টুকুৰাটোৱে গুলীটোৰ ওপৰত প্রয়োগ কৰা বলৰ মান নিৰ্ণয় কৰা।",
+   "keyAnswer": "2.25 m; 50 N"
+  },
+  {
+   "id": "s9-9-15",
+   "source": "book",
+   "chapter": 9,
+   "no": 15,
+   "en": "An object of mass 1 kg travelling in a straight line with a velocity of 10 m s⁻¹ collides with, and sticks to, a stationary wooden block of mass 5 kg. Then they both move off together in the same straight line. Calculate the total momentum just before the impact and just after the impact. Also, calculate the velocity of the combined object.",
+   "as": "1 kg ভৰৰ বস্তু এটা সৰল ৰেখা এডালেদি 10 m s⁻¹ বেগেৰে গৈ থকা অৱস্থাত 5 kg ভৰৰ স্থিতিশীল কাঠৰ টুকুৰা এটাত খুন্দা মাৰি তাত লাগি ধৰিল। তাৰ পিছত দুয়োটাই একেডাল সৰল ৰেখাৰে গতি আৰম্ভ কৰিলে। সংঘাতৰ ঠিক আগত আৰু ঠিক পিছত মুঠ ভৰবেগ নিৰ্ণয় কৰা। লগতে সংলগ্ন বস্তুটোৰ বেগ নিৰ্ণয় কৰা।",
+   "keyAnswer": "10 kg m s⁻¹ ; 10 kg m s⁻¹ ; 5/3 m s⁻¹"
+  },
+  {
+   "id": "s9-9-16",
+   "source": "book",
+   "chapter": 9,
+   "no": 16,
+   "en": "An object of mass 100 kg is accelerated uniformly from a velocity of 5 m s⁻¹ to 8 m s⁻¹ in 6 s. Calculate the initial and final momentum of the object. Also, find the magnitude of the force exerted on the object.",
+   "as": "6৪ 100 kg ভৰৰ বস্তু এটাৰ বেগ 5 m 97 ৰ পৰা 8 m ৪7 লৈ সুষমভাৱে ত্বৰিত কৰা হ’ল। বস্তুটোৰ প্ৰাৰম্ভিক আৰু অন্তিম ভৰবেগ নিৰ্ণয় কৰা৷ তদুপৰি বস্তুটোৰ ওপৰত প্রয়োগ কৰা বলৰ মান নিৰ্ণয় কৰা।",
+   "keyAnswer": "500 kg m s⁻¹ ; 800 kg m s⁻¹ ; 50 N"
+  },
+  {
+   "id": "s9-9-17",
+   "source": "book",
+   "chapter": 9,
+   "no": 17,
+   "en": "Akhtar, Kiran and Rahul were riding in a motorcar that was moving with a high velocity on an expressway when an insect hit the windshield and got stuck on the windscreen. Akhtar and Kiran started pondering over the situation. Kiran suggested that the insect suffered a greater change in momentum as compared to the change in momentum of the motorcar (because the change in the velocity of the insect was much more than that of the motorcar). Akhtar said that since the motorcar was moving with a larger velocity, it exerted a larger force on the insect. And as a result the insect died. Rahul while putting an entirely new explanation said that both the motorcar and the insect experienced the same force and a change in their momentum. Comment on these suggestions.",
+   "as": "আখটাৰ, কিৰণ আৰু ৰাছল দ্ৰুতবেগী পথত মটৰগাড়ীৰে তীব্ৰ বেগেৰে গৈ থকা অৱস্থাত পোক এটাই গাড়ীৰ বায়ুৰোধী ঢালখনত (windshield) খুন্দা মাৰি চালখনত লাগি ধৰিল। আখটাৰ আৰু কিৰণে বিষয়টোৰ ওপৰত চিন্তা-চৰ্চা কৰিবলৈ ধৰিলে। কিৰণে যুক্তি দিলে যে গাড়ীখনৰ ভৰবেগৰ পৰিবৰ্তনতকৈ পোকটোৰ ভৰবেগৰ পৰিবৰ্তন অধিক (কাৰণ গাড়ীখনতকৈ পোকটোৰ বেগৰ পৰিবৰ্তন অধিক)। আখটাৰে ক’লে যে যিহেতু গাড়ীখন অধিক বেগেৰে গৈ আছিল, ই পোকটোৰ ওপৰত অধিক বল প্রয়োগ কৰিলে আৰু তাৰ ফলত পোকটো মৰিল। ৰাহুলে সম্পূৰ্ণ নতুন এটা ব্যাখ্যা দি ক’লে যে মটৰগাড়ী আৰু পোক দুয়োটাই একেই বল আৰু ভৰবেগৰ একেই পৰিবৰ্তন অনুভৱ কৰিছিল। এই যুক্তিসমূহৰ ওপৰত মতামত দিয়া।"
+  },
+  {
+   "id": "s9-9-18",
+   "source": "book",
+   "chapter": 9,
+   "no": 18,
+   "en": "How much momentum will a dumb-bell of mass 10 kg transfer to the floor if it falls from a height of 80 cm? Take its downward acceleration to be 10 m s⁻². Additional Exercises A1. The following is the distance-time table of an object in motion: Time in seconds Distance in metres 0 0 1 1 2 8 3 27 4 64 5 125 6 216 7 343\n(a) What conclusion can you draw about the acceleration? Is it constant, increasing, decreasing, or zero?\n(b) What do you infer about the forces acting on the object? A2. Two persons manage to push a motorcar of mass 1200 kg at a uniform velocity along a level road. The same motorcar can be pushed by three persons to produce an acceleration of 0.2 m s⁻². With what force does each person push the motorcar? (Assume that all persons push the motorcar with the same muscular effort.) A3. A hammer of mass 500 g, moving at 50 m s⁻¹, strikes a nail. The nail stops the hammer in a very short time of 0.01 s. What is the force of the nail on the hammer? A4. A motorcar of mass 1200 kg is moving along a straight line with a uniform velocity of 90 km/h. Its velocity is slowed down to 18 km/h in 4 s by an unbalanced external force. Calculate the acceleration and change in momentum. Also calculate the magnitude of the force required.",
+   "as": "1012 ভৰৰ ডাম্‌বেল (dumb-bell) এটা 80 m উচ্চতাৰ পৰা মাটিত পৰিলে মাটিলৈ স্থানান্তৰ হোৱা ভৰবেগৰ মান কিমান হ’ব? নিম্নাভিমুখী ত্বৰণ 10 m s2 ধৰিবা। বল আৰু গতিবিষয়ক সূত্ৰসমূহ [",
+   "keyAnswer": "40 kg m s⁻¹"
+  },
+  {
+   "id": "s9-10-1",
+   "source": "book",
+   "chapter": 10,
+   "no": 1,
+   "en": "How does the force of gravitation between two objects change when the distance between them is reduced to half ?"
+  },
+  {
+   "id": "s9-10-2",
+   "source": "book",
+   "chapter": 10,
+   "no": 2,
+   "en": "Gravitational force acts on all objects in proportion to their masses. Why then, a heavy object does not fall faster than a light object?"
+  },
+  {
+   "id": "s9-10-3",
+   "source": "book",
+   "chapter": 10,
+   "no": 3,
+   "en": "What is the magnitude of the gravitational force between the earth and a 1 kg object on its surface? (Mass of the earth is 6 × 10²⁴ kg and radius of the earth is 6.4 × 10⁶ m.)",
+   "as": "পৃথিৱী আৰু ইয়াৰ পৃষ্ঠত থকা 1 kg ভৰৰ বস্তু এটাৰ মাজৰ মহাকৰ্ষণিক বলৰ মান কিমান? (পৃথিৱীৰ ভৰ 6 *10*% kg আৰু পৃথিৱীৰ ব্যাসাৰ্ধ 6.4 > 10° m)",
+   "keyAnswer": "9.8 N"
+  },
+  {
+   "id": "s9-10-4",
+   "source": "book",
+   "chapter": 10,
+   "no": 4,
+   "en": "The earth and the moon are attracted to each other by gravitational force. Does the earth attract the moon with a force that is greater or smaller or the same as the force with which the moon attracts the earth? Why?",
+   "as": "মহাকৰ্ষণিক বলৰ দ্বাৰা পৃথিৱী আৰু চন্দ্ৰ পৰস্পৰে আকৰ্ষিত হয়। চন্দ্ৰই পৃথিৱীক যি বলেৰে আকৰ্ষণ কৰে তাৰ তুলনাত পৃথিৱীয়ে চন্দ্ৰৰ ওপৰত প্রয়োগ কৰা আকৰ্ষণী বল সমান নে কম নে বেছি? কিয়?"
+  },
+  {
+   "id": "s9-10-5",
+   "source": "book",
+   "chapter": 10,
+   "no": 5,
+   "en": "If the moon attracts the earth, why does the earth not move towards the moon?",
+   "as": "চন্দ্ৰই পৃথিৱীক আকৰ্ষণ কৰি থকা স্বত্বেও পৃথিৱীখন চন্দ্ৰৰ দিশত ধাৱমান নহয় কিয়? মহাকষৰ্ণ"
+  },
+  {
+   "id": "s9-10-6",
+   "source": "book",
+   "chapter": 10,
+   "no": 6,
+   "en": "What happens to the force between two objects, if\n(i) the mass of one object is doubled?\n(ii) the distance between the objects is doubled and tripled?\n(iii) the masses of both objects are doubled?",
+   "as": "দুটা বস্তুৰ মাজৰ বলৰ কি পৰিবৰ্তন হ’ব, যদি ——\n(i) এটা বস্তুৰ ভৰ দুণ্ডণ কৰা হয়?\n(ii) বস্তু দুটাৰ মাজৰ দূৰত্ব দুগুণ আৰু তিনিগুণ কৰা হয়?\n(iii) দুয়োটা বস্তুৰ ভৰ দুগুণ কৰা হয়?"
+  },
+  {
+   "id": "s9-10-7",
+   "source": "book",
+   "chapter": 10,
+   "no": 7,
+   "en": "What is the importance of universal law of gravitation?",
+   "as": "মহাকৰ্ষণৰ বিশ্বজনীন সূত্ৰৰ গুৰুত্ব কিমান?"
+  },
+  {
+   "id": "s9-10-8",
+   "source": "book",
+   "chapter": 10,
+   "no": 8,
+   "en": "What is the acceleration of free fall?",
+   "as": "মুক্ত অধোগমনৰ ত্বৰণ কিমান?"
+  },
+  {
+   "id": "s9-10-9",
+   "source": "book",
+   "chapter": 10,
+   "no": 9,
+   "en": "What do we call the gravitational force between the earth and an object?",
+   "as": "পৃথিৱী আৰু বস্তু এটাৰ মাজৰ মহাকৰ্ষাণিক বলক আমি কি বুলি কওঁ?"
+  },
+  {
+   "id": "s9-10-10",
+   "source": "book",
+   "chapter": 10,
+   "no": 10,
+   "en": "Amit buys few grams of gold at the poles as per the instruction of one of his friends. He hands over the same when he meets him at the equator. Will the friend agree with the weight of gold bought? If not, why? [Hint: The value of g is greater at the poles than at the equator.]",
+   "as": "অমিতে তেওঁৰ বন্ধু এজনৰ পৰামৰ্শ অনুসৰি মেৰু অঞ্চলত (FIA সোণ কিনিলে। বিষুৱ অঞ্চলত তেওঁৰে ভেটাভেটি হলত সোণখিনি তেওঁলৈ হস্তান্তৰ কৰিলে। বন্ধুজনে ক্ৰয় কৰা সোণখিনিৰ ওজনটো মানি ল’বনে? যদি নলয়, তেন্তে কিয়? [ইংগিত ঃ বিষুব অঞ্চলতকৈ মেৰু অঞ্চলত ঠৰ মান বেছি।]"
+  },
+  {
+   "id": "s9-10-11",
+   "source": "book",
+   "chapter": 10,
+   "no": 11,
+   "en": "Why will a sheet of paper fall slower than one that is crumpled into a ball?",
+   "as": "কাগজ মোহাৰি তৈয়াৰ কৰা বল এটাতকৈ কাগজখিলা লাহে লাহে পৰাৰ কাৰণ কি?"
+  },
+  {
+   "id": "s9-10-12",
+   "source": "book",
+   "chapter": 10,
+   "no": 12,
+   "en": "Gravitational force on the surface of the moon is only as strong as gravitational force on the earth. What is the weight in newtons of a 10 kg object on the moon and on the earth?",
+   "as": "seis মহাকৰ্ষণিক বল ভূপৃষ্ঠৰ মহাকৰ্ষণিক বলৰ অংশ। 10 kg ভৰৰ বস্তু এটাৰ চন্দ্ৰপৃষ্ঠত আৰু ভূপৃষ্ঠত নিউটন এককত ওজন কিমান হ’ব?",
+   "keyAnswer": "Weight on earth is 98 N and on moon is 16.3 N."
+  },
+  {
+   "id": "s9-10-13",
+   "source": "book",
+   "chapter": 10,
+   "no": 13,
+   "en": "A ball is thrown vertically upwards with a velocity of 49 m/s. Calculate\n(i) the maximum height to which it rises,\n(ii) the total time it takes to return to the surface of the earth.",
+   "as": "বল এটা উলম্বভাৱে ওপৰলৈ 49 m/s বেগেৰে দলিওৱা হ’ল।\n(i) ই আৰোহন কৰা সৰ্বোচ্চ উচ্চতা আৰু\n(ii) ভূপৃষ্ঠলৈ উভতিবলৈ প্রয়োজন হোৱা মুঠ সময় নিৰ্ণয় কৰা।",
+   "keyAnswer": "Maximum height is 122.5 m and total time is 5 s + 5 s = 10 s."
+  },
+  {
+   "id": "s9-10-14",
+   "source": "book",
+   "chapter": 10,
+   "no": 14,
+   "en": "A stone is released from the top of a tower of height 19.6 m. Calculate its final velocity just before touching the ground.",
+   "as": "19.6 m উচ্চতাৰ স্তম্ভ এটাৰ পৰা শিলগুটি এটা এৰি দিয়া হ’ল। মাটি স্পৰ্শ কৰাৰ আগমুহূৰ্তত ইয়াৰ অন্তিম বেগ কিমান হ’ব উলিওৱা।",
+   "keyAnswer": "19.6 m/s"
+  },
+  {
+   "id": "s9-10-15",
+   "source": "book",
+   "chapter": 10,
+   "no": 15,
+   "en": "A stone is thrown vertically upward with an initial velocity of 40 m/s. Taking g = 10 m/s2, find the maximum height reached by the stone. What is the net displacement and the total distance covered by the stone?",
+   "as": "40 1087 বেগেৰে শিলগুটি এটা উলম্বভাৱে ওপৰলৈ দলিওৱা হ’ল। ঠৰ মান 10 ms? ধৰি শিলগুটিটো সৰ্বোচ্চ কিমান উচ্চতালৈ উঠিব উলিওৱা। শিলগুটিটোৰ মুঠ সৰণ আৰু ই অতিক্ৰম কৰা মুঠ দূৰত্ব উলিওৱা।",
+   "keyAnswer": "Maximum height = 80 m, Net displacement = 0, Total distance covered = 160 m."
+  },
+  {
+   "id": "s9-10-16",
+   "source": "book",
+   "chapter": 10,
+   "no": 16,
+   "en": "Calculate the force of gravitation between the earth and the Sun, given that the mass of the earth = 6 × 10²⁴ kg and of the Sun = 2 × 10³⁰ kg. The average distance between the two is 1.5 × 10¹¹ m.",
+   "as": "পৃথিৱী আৰু সূৰ্যৰ মাজৰ মহাকৰ্ষণ বল নিৰ্ণয় কৰা। দিয়া আছে পৃথিৱীৰ ভৰ = 6 x 10% kg, সূৰ্যৰ ভৰ 2 x 10% kg, পৃথিৱী আৰু সূৰ্যৰ মাজৰ দূৰত্ব 1.5 x 1011 m]",
+   "keyAnswer": "Gravitational force = 3.56 × 10²² N."
+  },
+  {
+   "id": "s9-10-17",
+   "source": "book",
+   "chapter": 10,
+   "no": 17,
+   "en": "A stone is allowed to fall from the top of a tower 100 m high and at the same time another stone is projected vertically upwards from the ground with a velocity of 25 m/s. Calculate when and where the two stones will meet.",
+   "as": "100 m উচ্চতাৰ স্তম্ভ এটাৰ পৰা শিলগুটি এটা পৰিবলৈ দিয়া হ’ল আৰু একে সময়তে অন্য এটা শিলগুটি 25 m s⁻¹ বেগেৰে উলম্বভাৱে ওপৰলৈ দলিওৱা হ’ল। কেতিয়া আৰু ক’ত শিলগুটি দুটাৰ ভেটাভেটি হ’ব?",
+   "keyAnswer": "4 s, 80 m from the top."
+  },
+  {
+   "id": "s9-10-18",
+   "source": "book",
+   "chapter": 10,
+   "no": 18,
+   "en": "A ball thrown up vertically returns to the thrower after 6 s. Find\n(a) the velocity with which it was thrown up,\n(b) the maximum height it reaches, and\n(c) its position after 4 s.",
+   "as": "উলম্বভাৱে ওপৰলৈ প্ৰক্ষেপ কৰা শিলগুটি এটা 6 চেকেণ্ডৰ পিছত প্রক্ষেপকাৰীৰ ওচৰলৈ ঘূৰি আহিল। (কে) ইয়াৰ উৰ্ধমুখী প্ৰক্ষেপ বেগ (খ) ই আৰোহণ কৰা সৰ্বোচ্চ উচ্চতা (গ) 44 চেকেণ্ড পিছত ইয়াৰ অৱস্থান নিৰ্ণয় কৰা। বিভ্ঞান",
+   "keyAnswer": "Initial velocity = 29.4 m s–1, height = 44.1 m. After 4 s the ball will be at a distance of 4.9 m; from the top or 39.2 m from the bottom."
+  },
+  {
+   "id": "s9-10-19",
+   "source": "book",
+   "chapter": 10,
+   "no": 19,
+   "en": "In what direction does the buoyant force on an object immersed in a liquid act?",
+   "as": "তৰলত নিমজ্জিত বস্তুৰ ওপৰত প্লাবিতা বলে কোন দিশত ক্ৰিয়া কৰে?"
+  },
+  {
+   "id": "s9-10-20",
+   "source": "book",
+   "chapter": 10,
+   "no": 20,
+   "en": "Why does a block of plastic released under water come up to the surface of water?",
+   "as": "পানীৰ তলত এৰি দিয়া প্লাষ্টিকৰ টুকুৰা এটা পানীৰ পৃষ্ঠলৈ কিয় ঘূৰি আহে?"
+  },
+  {
+   "id": "s9-10-21",
+   "source": "book",
+   "chapter": 10,
+   "no": 21,
+   "en": "The volume of 50 g of a substance is 20 cm3. If the density of water is 1 g cm–3, will the substance float or sink?",
+   "as": "50 gm ভৰৰ বস্তু এটাৰ আয়তন 20 cm? | যদি পানীৰ ঘনত্ব 1 gm cm? হয় তেন্তে বস্তুটো পানীত উপঙিব নে ডুবিব?",
+   "keyAnswer": "The substance will sink."
+  },
+  {
+   "id": "s9-10-22",
+   "source": "book",
+   "chapter": 10,
+   "no": 22,
+   "en": "The volume of a 500 g sealed packet is 350 cm3. Will the packet float or sink in water if the density of water is 1 g cm–3? What will be the mass of the water displaced by this packet?",
+   "as": "500 g ভৰৰ বন্ধ পেকেট এটাৰ আয়তন 350 cm? | পানীৰ ঘনত্ব 1877} গে] হ’লে পেকেটটো পানীত উপঙিব নে ডুবিব? পেকেটটোৱে অপসাৰিত কৰা পানীৰ ভৰ কিমান হ'ব? মহাকবৰ্ণ",
+   "keyAnswer": "The packet will sink. The mass of water displaced is 350 g."
+  },
+  {
+   "id": "s9-11-1",
+   "source": "book",
+   "chapter": 11,
+   "no": 1,
+   "en": "Look at the activities listed below. Reason out whether or not work is done in the light of your understanding of the term ‘work’. • Suma is swimming in a pond. • A donkey is carrying a load on its back. • A wind-mill is lifting water from a well. • A green plant is carrying out photosynthesis. • An engine is pulling a train. • Food grains are getting dried in the sun. • A sailboat is moving due to wind energy.",
+   "as": "তলত দিয়া তালিকাৰ কাৰ্যকলাপ বোৰলৈ মন কৰা। কাৰ্য ৰাশিটোৰ ওপৰত তোমাৰ ব্যুৎপত্তিৰ টা আধাৰত কাৰ্য সম্পন্ন হোৱা বা নোহোৱা সন্দৰ্ভত যুক্তি প্ৰদৰ্শন কৰা। 74 ঞ সোমাই পুখুৰীত সাঁতুৰি আছে। ঞ গাধ এটাই বোজা কঢ়িয়াই আছে। বায়ুকল এটাই কুঁৱাৰ পৰা পানী তুলি আছে। ঞ্জ সেউজীয়া গছ এডালে সালোকসংশ্লেষণ প্রক্ৰিয়া চলাই আছে। ৪৬ ইঞ্জিন এটাই ট্ৰেইন এখন টানি আছে। সূৰ্য্যৰ তাপত শস্য শুকাই আছে। ঞ্জ বায়ু শক্তিৰে পালনাও এখন গৈ আছে।"
+  },
+  {
+   "id": "s9-11-2",
+   "source": "book",
+   "chapter": 11,
+   "no": 2,
+   "en": "An object thrown at a certain angle to the ground moves in a curved path and falls back to the ground. The initial and the final points of the path of the object lie on the same horizontal line. What is the work done by the force of gravity on the object?",
+   "as": "ভূমিৰ লগত কোনো কোণত প্রক্ষেপ কৰা বস্তু এটাই বক্ৰ পথেৰে গতি কৰি পুনৰায় ভূমিলৈ উভতি আহিল। বস্তুটোৰ যাত্ৰাপথৰ প্রাৰম্ভিক আৰু অন্তিম বিন্দু একেডাল অনুভূমিক ৰেখাত অৰৱস্থিত। মাধ্যাকৰ্ষণ বলে বস্তুটোৰ ওপৰত কিমান কাৰ্য কৰিলে?",
+   "keyAnswer": "Zero"
+  },
+  {
+   "id": "s9-11-3",
+   "source": "book",
+   "chapter": 11,
+   "no": 3,
+   "en": "A battery lights a bulb. Describe the energy changes involved in the process.",
+   "as": "বেটেৰী এটাই বাল্ব এটা জ্বলালে। প্রক্ৰিয়াটোৰ সৈতে জড়িত হৈ থকা শক্তিৰ ৰূপান্তৰবোৰৰ বৰ্ণনা দিয়া।"
+  },
+  {
+   "id": "s9-11-4",
+   "source": "book",
+   "chapter": 11,
+   "no": 4,
+   "en": "Certain force acting on a 20 kg mass changes its velocity from 5 m s⁻¹ to 2 m s⁻¹. Calculate the work done by the force.",
+   "as": "20 kg ভৰৰ ওপৰত প্ৰযুক্ত কোনো বলে তাৰ বেগ 5 m s⁻¹ ৰ পৰা 2 m s⁻¹ লৈ পৰিবৰ্তন কৰিলে। বলটোৱে সম্পাদন কৰা কাৰ্য নির্ণয় কৰা।",
+   "keyAnswer": "210 J"
+  },
+  {
+   "id": "s9-11-5",
+   "source": "book",
+   "chapter": 11,
+   "no": 5,
+   "en": "A mass of 10 kg is at a point A on a table. It is moved to a point B. If the line joining A and B is horizontal, what is the work done on the object by the gravitational force? Explain your answer.",
+   "as": "10 kg ভৰৰ বস্তু এটা টেবুল এখনৰ A বিন্দুত অৱস্থিত আছিল। ইয়াক B বিন্দুলৈ স্থানান্তৰিত কৰা হ’ল। যদি A আৰু BF সংযোগ কৰা ৰেখাডাল অনুভূমিক হয় তেন্তে মাধ্যাকৰ্ষণিক বলে বস্তুটোৰ ওপৰত কৰা কাৰ্য কিমান হ’ব? তোমাৰ উত্তৰ ব্যাখ্যা কৰা।",
+   "keyAnswer": "Zero"
+  },
+  {
+   "id": "s9-11-6",
+   "source": "book",
+   "chapter": 11,
+   "no": 6,
+   "en": "The potential energy of a freely falling object decreases progressively. Does this violate the law of conservation of energy? Why?",
+   "as": "মুক্তভাৱে অধোগামী বস্তুৰ স্থিতিশক্তি ক্ৰমান্বয়ে হাস পায়। ই শক্তিৰ সংৰক্ষণ সূত্ৰ ভঙ্গ কৰেনে? কিয়?"
+  },
+  {
+   "id": "s9-11-7",
+   "source": "book",
+   "chapter": 11,
+   "no": 7,
+   "en": "What are the various energy transformations that occur when you are riding a bicycle?",
+   "as": "তুমি চাইকেল চলোৱা অৱস্থাত সংঘটিত শক্তিৰ বিভিন্ন ৰূপান্তৰবোৰ কি কি?"
+  },
+  {
+   "id": "s9-11-8",
+   "source": "book",
+   "chapter": 11,
+   "no": 8,
+   "en": "Does the transfer of energy take place when you push a huge rock with all your might and fail to move it? Where is the energy you spend going?",
+   "as": "তুমি প্রকাণ্ড শিল এটা সৰ্বশক্তিৰে ঠেলাৰ প্রচেষ্টা চলাই বিফল হ’লে শক্তিৰ কিবা ৰূপান্তৰ ঘটিবনে? তুমি ব্যয় কৰা শক্তিখিনি ক’লৈ গ’ল?"
+  },
+  {
+   "id": "s9-11-9",
+   "source": "book",
+   "chapter": 11,
+   "no": 9,
+   "en": "A certain household has consumed 250 units of energy during a month. How much energy is this in joules?",
+   "as": "কোনো এটা ঘৰত এমাহত মুঠ 250 ‘ইউনিট’ শক্তি ব্যয় হয়। এই শক্তি জুল এককত কিমান হ’ব?",
+   "keyAnswer": "9 × 108 J"
+  },
+  {
+   "id": "s9-11-10",
+   "source": "book",
+   "chapter": 11,
+   "no": 10,
+   "en": "An object of mass 40 kg is raised to a height of 5 m above the ground. What is its potential energy? If the object is allowed to fall, find its kinetic energy when it is half-way down.",
+   "as": "40 kg ভৰৰ বস্তু এটা ভূমিৰ পৰা 5 m ওপৰলৈ উঠোৱা হ’ল। ইয়াৰ স্থিতিশক্তি কিমান হ’ব? যদি বস্তুটো পৰিবলৈ দিয়া হয় তেন্তে আধা দূৰত্ব অতিক্ৰম কৰাৰ মূহুৰ্তত তাৰ গতিশক্তি উলিওৱা।",
+   "keyAnswer": "2000 J, 1000 J"
+  },
+  {
+   "id": "s9-11-11",
+   "source": "book",
+   "chapter": 11,
+   "no": 11,
+   "en": "What is the work done by the force of gravity on a satellite moving round the earth? Justify your answer.",
+   "as": "পৃথিবীৰ চাৰিওফালে ঘূৰি থকা উপগ্ৰহ এটাত মাধ্যাকৰ্ষণিক বলে কিমান কাৰ্য সম্পন্ন কৰে? তোমাৰ উত্তৰ যুক্তিৰে প্রতিপন্ন কৰা। বিজ্ঞান",
+   "keyAnswer": "Zero"
+  },
+  {
+   "id": "s9-11-12",
+   "source": "book",
+   "chapter": 11,
+   "no": 12,
+   "en": "Can there be displacement of an object in the absence of any force acting on it? Think. Discuss this question with your friends and teacher.",
+   "as": "বস্তুৰ ওপৰত বল প্ৰয়োগ নোহোৱাকৈ তাৰ সৰণ হ’ব পাৰেনে? চিন্তা কৰা। তদুপৰি প্ৰশ্নটোৰ বিষয়ে বন্ধু-বান্ধৰ আৰু শিক্ষকৰ সৈতে আলোচনা কৰা।"
+  },
+  {
+   "id": "s9-11-13",
+   "source": "book",
+   "chapter": 11,
+   "no": 13,
+   "en": "A person holds a bundle of hay over his head for 30 minutes and gets tired. Has he done some work or not? Justify your answer.",
+   "as": "মানুহ এজনে মূৰত এমুঠা খেৰ লৈ আধাঘন্টা সময় ৰৈ থাকি ভাগৰ অনুভৱ কৰিলে। তেওঁ কিবা কাৰ্য কৰিলেনে? তোমাৰ উত্তৰ যুক্তিৰে প্রতিপন্ন কৰা।"
+  },
+  {
+   "id": "s9-11-14",
+   "source": "book",
+   "chapter": 11,
+   "no": 14,
+   "en": "An electric heater is rated 1500 W. How much energy does it use in 10 hours?",
+   "as": "এটা বৈদ্যুতিক ইস্ত্ৰিৰ ক্ষমতা 1500 ৱাট। 10 Tore ই কিমান শক্তি ব্যয় কৰিব?",
+   "keyAnswer": "15 kWh (Unit)"
+  },
+  {
+   "id": "s9-11-15",
+   "source": "book",
+   "chapter": 11,
+   "no": 15,
+   "en": "Illustrate the law of conservation of energy by discussing the energy changes which occur when we draw a pendulum bob to one side and allow it to oscillate. Why does the bob eventually come to rest? What happens to its energy eventually? Is it a violation of the law of conservation of energy?",
+   "as": "দোলক এটাৰ পিণ্ডটো এফাললৈ টানি তাক দুলিবলৈ এৰি দিলে সংঘটিত হোৱা শক্তিৰ ৰূপান্তৰবোৰ আলোচনাৰ যোগেদি শক্তিৰ সংৰক্ষণৰ সূত্ৰৰ ব্যাখ্যা কৰা। পিণ্ডটো অৱশেষত স্থিতিশীল অৱস্থাপ্ৰাপ্ত কিয় হয়? অবশেষত ইয়াৰ শক্তিখিনিৰ কি হয়? ই শক্তিৰ সংৰক্ষণ সূত্ৰ ভঙ্গ কৰে নেকি?"
+  },
+  {
+   "id": "s9-11-16",
+   "source": "book",
+   "chapter": 11,
+   "no": 16,
+   "en": "An object of mass, m is moving with a constant velocity, v. How much work should be done on the object in order to bring the object to rest?",
+   "as": "m ভৰৰ বস্তু এটাই স্থিৰ বেগ ৮ ৰে গতি কৰি আছে। বস্তুটোক স্থিতিশীল অৱস্থালৈ আনিবলৈ কিমান কাৰ্য কৰিব লাগিব?"
+  },
+  {
+   "id": "s9-11-17",
+   "source": "book",
+   "chapter": 11,
+   "no": 17,
+   "en": "Calculate the work required to be done to stop a car of 1500 kg moving at a velocity of 60 km/h?",
+   "as": "60 km h⁻¹ বেগেৰে গৈ থকা 1500 kg ভৰৰ গাড়ী এখন ৰখাবলৈ কিমান কাৰ্য কৰিব লাগিব উলিওৱা।",
+   "keyAnswer": "208333.3 J"
+  },
+  {
+   "id": "s9-11-18",
+   "source": "book",
+   "chapter": 11,
+   "no": 18,
+   "en": "In each of the following a force, F is acting on an object of mass, m. The direction of displacement is from west to east shown by the longer arrow. Observe the diagrams carefully and state whether the work done by the force is negative, positive or zero.",
+   "as": "তলত প্রতিটোতে m ভৰৰ বস্তু এটাত F বল প্রয়োগ কৰা হৈছে। দীঘল কাঁড়েৰে ইয়াৰ সৰণৰ দিশ পশ্চিমৰ পৰা পূৱলৈ বুলি দেখুওৱা হৈছে। চিত্ৰবোৰ ভালদৰে মন কৰা আৰু বলে সম্পাদন কৰা কাৰ্য ASF, ধনাত্মক নে শুন্য ঠাৱৰ কৰা। 1 F F CF TF (F—",
+   "keyAnswer": "(i) Zero; (ii) Positive; (iii) Negative",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-11-19",
+   "source": "book",
+   "chapter": 11,
+   "no": 19,
+   "en": "Soni says that the acceleration in an object could be zero even when several forces are acting on it. Do you agree with her? Why?",
+   "as": "চনীয়ে কৈছে যে বস্তু এটাত কেইবাটাও বল ক্ৰিয়াশীল হৈ থকা অৱস্থাতো তাৰ ত্বৰণ শুন্য হ’ব পাৰে। তাইৰ সৈতে তুমি সহমতনে? কিয়?"
+  },
+  {
+   "id": "s9-11-20",
+   "source": "book",
+   "chapter": 11,
+   "no": 20,
+   "en": "Find the energy in kW h consumed in 10 hours by four devices of power 500 W each.",
+   "as": "চাৰিটা সঁজুলিৰ প্ৰতিটোৰ ক্ষমতা 500 W হ’লে আৰু সঁজুলি কেইটা 10 ঘন্টা সময়ৰ বাবে চলি থাকিলে ব্যয় হোৱা শক্তি k Wh এককত উলিওৱা।",
+   "keyAnswer": "20 kWh"
+  },
+  {
+   "id": "s9-11-21",
+   "source": "book",
+   "chapter": 11,
+   "no": 21,
+   "en": "A freely falling object eventually stops on reaching the ground. What happenes to its kinetic energy?",
+   "as": "মুক্তভাৱে অধোগামী বস্তুবোৰ অৱশেষত ভূমিত উপনীত হৈ ৰৈ যায়। ইহঁতৰ গতি শক্তিৰ কি দশা হ’ব?"
+  },
+  {
+   "id": "s9-12-1",
+   "source": "book",
+   "chapter": 12,
+   "no": 1,
+   "en": "What is sound and how is it produced?"
+  },
+  {
+   "id": "s9-12-2",
+   "source": "book",
+   "chapter": 12,
+   "no": 2,
+   "en": "Describe with the help of a diagram, how compressions and rarefactions are produced in air near a source of sound.",
+   "needsFigure": true
+  },
+  {
+   "id": "s9-12-3",
+   "source": "book",
+   "chapter": 12,
+   "no": 3,
+   "en": "Cite an experiment to show that sound needs a material medium for its propagation.",
+   "as": "শব্দৰ সঞ্চালনৰ বাবে মাধ্যমৰ প্রয়োজনীয়তা প্ৰদৰ্শন কৰা পৰীক্ষা এটা উল্লেখ কৰা।"
+  },
+  {
+   "id": "s9-12-4",
+   "source": "book",
+   "chapter": 12,
+   "no": 4,
+   "en": "Why is sound wave called a longitudinal wave?",
+   "as": "শব্দ তৰংগক অনুদৈৰ্ঘ্য তৰংগ বুলি কিয় কোৱা হয়?"
+  },
+  {
+   "id": "s9-12-5",
+   "source": "book",
+   "chapter": 12,
+   "no": 5,
+   "en": "Which characteristic of the sound helps you to identify your friend by his voice while sitting with others in a dark room?",
+   "as": "অন্ধকাৰ কোঠা এটাত বহুতৰ লগত বহি থকা অৱস্থাত শব্দৰ কোনটো বৈশিষ্ট্যৰ বাবে তোমাৰ বন্ধুৰ মাত চিনাক্ত কৰিব পাৰা?"
+  },
+  {
+   "id": "s9-12-6",
+   "source": "book",
+   "chapter": 12,
+   "no": 6,
+   "en": "Flash and thunder are produced simultaneously. But thunder is heard a few seconds after the flash is seen, why?",
+   "as": "বিজুলী আৰু ঢেৰেকণি দুয়োটাৰ একেলগে সৃষ্টি হয়। কিন্তু বিজুলী দৃশ্যমান হোৱাৰ কেইচেকেণ্ডমানৰ পিছতহে ঢেৰেকণি শুনা যায়, কিয়?"
+  },
+  {
+   "id": "s9-12-7",
+   "source": "book",
+   "chapter": 12,
+   "no": 7,
+   "en": "A person has a hearing range from 20 Hz to 20 kHz. What are the typical wavelengths of sound waves in air corresponding to these two frequencies? Take the speed of sound in air as 344 m s⁻¹.",
+   "as": "ব্যক্তি এজনৰ শ্ৰাব্য সীমাৰ পৰিসৰ 20 Hz - 20 kHz ৰ ভিতৰত। এই দুটা তৰংগ কম্পনাংকৰ সাপেক্ষে শব্দ তৰংগৰ বায়ুত প্রাৰূপিক তৰংগ দৈৰ্ঘ্য কিমান? বায়ুত শব্দৰ দ্ৰুতি 344 m/s বুলি ধৰা।",
+   "keyAnswer": "17.2 m, 0.0172 m"
+  },
+  {
+   "id": "s9-12-8",
+   "source": "book",
+   "chapter": 12,
+   "no": 8,
+   "en": "Two children are at opposite ends of an aluminium rod. One strikes the end of the rod with a stone. Find the ratio of times taken by the sound wave in air and in aluminium to reach the second child.",
+   "as": "এলুমিনিয়ামৰ দণ্ড এডালৰ দুই মূৰত দুজন ছাত্ৰ আছে। এজনে শিলগুটিৰে দণ্ডডাল টুকৰিয়াই দিলে। শব্দ বায়ু আৰু এলুমিনিয়ামৰ মাজেৰে গৈ ইজন ছাত্ৰৰ ওচৰ পাওঁতে লগা সময়ৰ অনুপাত উলিওৱা।",
+   "keyAnswer": "18.55"
+  },
+  {
+   "id": "s9-12-9",
+   "source": "book",
+   "chapter": 12,
+   "no": 9,
+   "en": "The frequency of a source of sound is 100 Hz. How many times does it vibrate in a minute?",
+   "as": "শব্দৰ উৎস এটাৰ কম্পনাংক 100 Hz 12 এক মিনিটত কিমানটা কম্পন সম্পূৰ্ণ কৰিব?",
+   "keyAnswer": "6000"
+  },
+  {
+   "id": "s9-12-10",
+   "source": "book",
+   "chapter": 12,
+   "no": 10,
+   "en": "Does sound follow the same laws of reflection as light does? Explain.",
+   "as": "পোহৰে মানি চলা প্রতিফলনৰ সূত্ৰকেইটা শব্দই মানেনে? ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-12-11",
+   "source": "book",
+   "chapter": 12,
+   "no": 11,
+   "en": "When a sound is reflected from a distant object, an echo is produced. Let the distance between the reflecting surface and the source of sound production remains the same. Do you hear echo sound on a hotter day?",
+   "as": "দূৰৰ বস্তু এটাই শব্দ প্রতিফলিত কৰিলে প্রতিধ্বনিৰ সৃষ্টি হয়। ধৰা হওক, শব্দৰ উৎস আৰু প্রতিফলক পৃষ্ঠৰ মাজৰ দূৰত্ব একে আছে। তাতোকৈ গৰম দিন এটাত প্রতিধ্বনিৰ শব্দ শুনিবানে?"
+  },
+  {
+   "id": "s9-12-12",
+   "source": "book",
+   "chapter": 12,
+   "no": 12,
+   "en": "Give two practical applications of reflection of sound waves.",
+   "as": "শব্দ তৰংগৰ প্রতিফলনৰ দুটা ব্যৱহাৰিক প্রয়োগ লিখা।"
+  },
+  {
+   "id": "s9-12-13",
+   "source": "book",
+   "chapter": 12,
+   "no": 13,
+   "en": "A stone is dropped from the top of a tower 500 m high into a pond of water at the base of the tower. When is the splash heard at the top? Given, g = 10 m s⁻² and speed of sound = 340 m s⁻¹.",
+   "as": "500 m ওখ স্তম্ভ এটাৰ শীৰ্ষৰ পৰা শিল এটা স্তম্ভৰ পাদদেশত থকা পুখুৰীৰ পানীত পৰিবলৈ দিয়া হল। পানীত পৰাৰ শব্দটো স্তম্ভটোৰ শীৰ্ষত কেতিয়া শুনিবলৈ পোৱা যাব? দিয়া আছে £=10 m/s? আৰু শব্দৰ দ্ৰণতি =340 m/s.",
+   "keyAnswer": "11.47 s"
+  },
+  {
+   "id": "s9-12-14",
+   "source": "book",
+   "chapter": 12,
+   "no": 14,
+   "en": "A sound wave travels at a speed of 339 m s⁻¹ . If its wavelength is 1.5 cm, what is the frequency of the wave? Will it be audible?",
+   "as": "শব্দ তৰংগ এটা 339 m s⁻¹ দ্রৰণতিৰে সঞ্চালিত হৈছে। যদি ইয়াৰ তৰংগ দৈৰ্ঘ্য 1.5 Cm, তেন্তে তৰংগটোৰ কম্পনাংক কিমান? ই শ্ৰাব্য হ’বনে?",
+   "keyAnswer": "22,600 Hz"
+  },
+  {
+   "id": "s9-12-15",
+   "source": "book",
+   "chapter": 12,
+   "no": 15,
+   "en": "What is reverberation? How can it be reduced?",
+   "as": "অনুৰণন কাক বোলে? ইয়াক কেনেকৈ কমাব পাৰি?"
+  },
+  {
+   "id": "s9-12-16",
+   "source": "book",
+   "chapter": 12,
+   "no": 16,
+   "en": "What is loudness of sound? What factors does it depend on?",
+   "as": "শব্দৰ SHO কাক বোলে? কি কি কাৰকৰ ওপৰত ই নির্ভৰশীল? বিজ্ঞান"
+  },
+  {
+   "id": "s9-12-17",
+   "source": "book",
+   "chapter": 12,
+   "no": 17,
+   "en": "Explain how bats use ultrasound to catch a prey.",
+   "as": "চিকাৰ ধৰিবলৈ বাদুলিয়ে অতিশব্দৰ ব্যৱহাৰ কি দৰে কৰে?"
+  },
+  {
+   "id": "s9-12-18",
+   "source": "book",
+   "chapter": 12,
+   "no": 18,
+   "en": "How is ultrasound used for cleaning?",
+   "as": "পৰিষ্কাৰ (cleaning) কৰিবলৈ অতিশব্দৰ ব্যৱহাৰ কি দৰে হয়?"
+  },
+  {
+   "id": "s9-12-19",
+   "source": "book",
+   "chapter": 12,
+   "no": 19,
+   "en": "Explain the working and application of a sonar.",
+   "as": "চনাৰৰ FINS আৰু প্রয়োগ ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-12-20",
+   "source": "book",
+   "chapter": 12,
+   "no": 20,
+   "en": "A sonar device on a submarine sends out a signal and receives an echo 5 s later. Calculate the speed of sound in water if the distance of the object from the submarine is 3625 m.",
+   "as": "শিছুজাহাজত সংযুক্ত চনাৰ সঁজুলি এটাই সংকেত প্ৰেৰণ কৰাৰ 5 ৪ পিছত প্ৰতিধ্বনি ধৰা পেলালে। শিহুজাহাজৰ পৰা বস্তুটোৰ দুৰত্ব 3625 m হ’লে পানীত শব্দৰ দৰত নির্ণয় কৰা।",
+   "keyAnswer": "1450 ms-1"
+  },
+  {
+   "id": "s9-12-21",
+   "source": "book",
+   "chapter": 12,
+   "no": 21,
+   "en": "Explain how defects in a metal block can be detected using ultrasound.",
+   "as": "অতিশব্দ ব্যৱহাৰ কৰি ধাতুৰ কুণ্ডা এটাৰ বিসংগতি কেনেকৈ ধৰা পেলোৱা হয় ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-12-22",
+   "source": "book",
+   "chapter": 12,
+   "no": 22,
+   "en": "Explain how the human ear works.",
+   "as": "মানুহৰ কাণৰ কাৰ্য পদ্ধতি ব্যাখ্যা কৰা।"
+  },
+  {
+   "id": "s9-13-1",
+   "source": "book",
+   "chapter": 13,
+   "no": 1,
+   "en": "How many times did you fall ill in the last one year? What were the illnesses?\n(a) Think of one change you could make in your habits in order to avoid any of/most of the above illnesses.\n(b) Think of one change you would wish for in your surroundings in order to avoid any of/most of the above illnesses.",
+   "as": "কিমান মানুহে যোৱা তিনিমাহ ধৰি ‘একিউট’ ৰোগত আক্ৰান্ত হৈছিল?"
+  },
+  {
+   "id": "s9-13-2",
+   "source": "book",
+   "chapter": 13,
+   "no": 2,
+   "en": "A doctor/nurse/health-worker is exposed to more sick people than others in the community. Find out how she/he avoids getting sick herself/himself.",
+   "as": "কিমান মানুহে সেই সময়ত ‘ক্ৰ'নিক’ ৰোগত ভোগী আছে?"
+  },
+  {
+   "id": "s9-13-3",
+   "source": "book",
+   "chapter": 13,
+   "no": 3,
+   "en": "Conduct a survey in your neighbourhood to find out what the three most common diseases are. Suggest three steps that could be taken by your local authorities to bring down the incidence of these diseases.",
+   "as": "শেষত তোমাৰ চুবুৰীত ‘ক্ৰনিক’ ৰোগত ভোগী থকা মানুহৰ সংখ্যা নিৰ্ণয় কৰা। তোমাৰপ্রশ্ন (1) আৰু (2) ৰ উত্তৰ বেলেগ নেকি? তোমাৰপ্রশ্ন (1) আৰু (3) ৰ উত্তৰ বেলেগ নেকি? এনে পাৰ্থক্যৰ কাৰণ কি বুলি ভাবা? এনেধৰণৰ পাৰ্থক্যৰ প্রভাৱ জনসাধাৰণৰ স্বাস্থ্যৰ ওপৰত কেনেধৰণৰ বুলি ভাবা? 13.2.3 ক্ৰনিক ৰোগ আৰু অসুস্থ স্বাস্থ্য (CHRONIC DISEASES AND POOR HEALTH) শৰীৰত ‘একিউট’ আৰু ‘ক্ৰনিক’ ৰোগৰ প্রভাৱ বেলেগ বেলেগ হয়। যিকোনো ৰোগে দেহৰ যিকোনো অংগৰ কাৰ্যত ব্যাঘাট জন্মালে ই শৰীৰতো প্রভাৱ পেলায়। সেইকাৰণেই দেহৰ সকলো নিয়মীয়া কাৰ্য আমাৰ স্বাস্থ্যৰ কাৰণে প্রয়োজনীয়। কিন্তু একিউটৰোগসমূহ খুব কম সময়ত আৰোগ্য হয় কাৰণে আমাৰ শৰীৰত বেছি প্রভাৱ পেলাবলৈ সময় নাপায়। কিন্তু ‘ক্ৰুনিক’ ৰোগে দীৰ্ঘম্যাদী প্রভাৱ পেলায়। আমাৰ সকলোৰে কেতিয়াবা কেতিয়াবা কাহ আৰু পানী লগা হৈ থাকে। বেছি সংখ্যক লোকৰেই কিছুদিনৰ পাছত ভাল হৈ যায় আৰু ইয়াৰ কোনো কু-প্রভাৱ নপৰে। অতি কমদিনৰ বাবে হোৱা কাহ, পানীলগা আদিৰ বাবে আমাৰ শৰীৰত ওজন নকমে, উশাহ লোৱাত কষ্ট নহয় আৰু ভাগৰ অনুভৱ নকৰেো। যদি আমি ক্ৰনিক বিজ্ঞান ৰৌগ যেনে---হাওঁফাওঁৰ যক্ষ্মা ৰোগত আক্ৰান্ত হওঁ তেতিয়া বছৰ বছৰ ধৰি ইয়াৰ প্রভাৱ পৰিব পাৰে, যাৰ কাৰণে আমাৰ শৰীৰৰ ওজন হাস পাব পাৰে আৰু সকলো সময়তে ভাগৰুৱা অনুভৱ হ’ব পাৰে। যদি আমি ‘একিউট’ ৰোগত ভুগি থাকো তেতিয়া কিছুদিন ধৰি স্কুললৈ যাব নোৱাৰিব পাৰো। কিন্তু ক্ৰ'নিক ৰোগত ভুগি থাকিলে শ্ৰেণীত মনোযোগ দিব নোৱাৰি আৰু শিক্ষাগ্ৰহণৰ ধাউতি কমি যায়। মুঠৰ ওপৰত ‘ক্ৰনিক’ ৰোগত ভুগি থাকিলে আমাৰ স্বাস্থ্যৰ যথেষ্ট অৱনতি ঘটে। সেই কাৰণে তুলনামূলকভাৱে ‘একিউট’ ৰোগৰ প্রভাৱতকৈ ক্ৰনিক’ ৰোগৰ প্রভাৱ দীঘলীয়া হয়। 13.2.4 ৰোগৰ কাৰকসমূহ (CAUSES OF DISEASES) বিভিন্ন প্রকাৰৰ ৰোগৰ কাৰকসমূহ কেনেধৰণৰ হ’ব পাৰে? আমি যেতিয়া কোনো ৰোগৰ কাৰকৰ বিষয়ে ভাৱো তেতিয়া বিভিন্ন স্তৰৰ ৰোগৰ কাৰকৰ কথা মনলৈ আহে। এটা উদাহৰণৰ সহায়ত আলোচনা কৰি চাওঁ আহা৷ ধৰা হ’ল, এটা শিশুৱে ঘনাই ঘনাই শৌচ কৰে। এই ৰোগ ভাইৰাছ সংক্ৰমণৰদ্বাৰা হৈছে বুলি কওঁ। গতিকে এই ৰোগৰ কাৰক হ’ব ভাইৰাছ। আকৌ যদি প্রশ্ন কৰা যায় যে,এই ভাইৰাছসমূহ ক’ৰ পৰা আহিল ? ধৰা হ’ল, ভাইৰাছসমূহ অপৰিষ্কাৰ খোৱা পানীৰ যোগেদি আহিল। কিন্তু বহুত শিশুৱে সেই একে অপৰিষ্কাৰ পানী খায়েই জীয়াই থাকে। এতিয়া প্ৰশ্ন হয় যে একেই অপৰিষ্কাৰ পানী খালে এটা শিশুৰ একো নহয় অথচ আনটো শিশুৱে ঘনাই ঘনাই শৌচ কৰে কিয়? ইয়াৰ এটা কাৰণ হ’ব পাৰে যে সেই শিশুটো সুস্বাস্থ্যৰ নহয়। সেই কাৰণে সেই শিশুটো ৰোগাক্ৰান্ত হোৱাৰ সম্ভাৱনা বেছি কিন্তু সুস্বাস্থ্যৰি অধিকাৰী শিশুবোৰৰ নহয়। কিয় এই শিশুবোৰ সুস্বাস্থ্যৰ নহয়? সম্ভৱত, স্বাস্থ্যহীন শিশুটোৱে ভালদৰে পুষ্টি পোৱা নাই আৰু ই সুষম আহাৰ পোৱা নাই। সেইকাৰণে সুষম পুষ্টিৰ অভাৱত অৰ্থাৎ দ্বিতীয় স্তৰৰ কাৰকৰ বাবে শিশুটোৱে শৌচ হৈ থকা ৰোগত ভুগি আছে। শিশুটোৱে কি কাৰণে সুষম পুষ্টি পোৱা নাই? শিশুটো নিশ্চয় দৰিদ্ৰ পৰিয়ালৰ। শিশুটোৰ সঘনাই শৌচ হৈ থকাৰ কাৰণ ভাইৰাছ হ’লেও শিশুৰ আণুবংশিক কাৰক থাকিবও পাৰে। কিন্তু ভাইৰাছৰ অবিহনে সুষম পুষ্টি বা আণুবংশিক কাৰকৰ কাৰণে সঘনাই শৌচ নহয়। কিন্তু ই এনে ৰোগ হোৱাত অৰিহনা CN | শিশুটোৱে বিশুদ্ধ পানী পোৱা নাছিল কিয়? হয়তো শিশুটোৰ পৰিয়াল জনস্বাস্থ্য কল্যাণ সেৱাৰ পৰা বঞ্চিত হৈছে। সেইকাৰণে দৰিদ্ৰতা নাইবা চৰকাৰী জনকল্যাণ সেৱা শিশুটোৰ ৰোগ সৃষ্টিকাৰী তৃতীয় স্তৰৰ কাৰক। এনেদৰে দেখা যায় যে সকলো ৰোগৰে কিছুমান তাৎক্ষণিক কাৰক (Immediate Cause) আৰু বৰঙণিমূলক কাৰক (Contributory Causes) থাকে। অৱশ্যে বেছিভাগ ৰোগৰ এটা কাৰকৰ বিপৰীতে বহুত কাৰণ/কাৰক থাকিব পাৰে। 13.2.5 PINE আৰ অসংত্ৰশপমক কাৰকসমূহ (INFECTIOUS AND NON-INFECTIOUS CAUSES) যেতিয়া ৰোগৰ কাৰণ সম্পৰ্কে আলোচনা কৰা হয় তেতিয়া জনস্বাস্থ্যৰ লগত জড়িত কথা মনত ৰখাটো দৰকাৰ। এই ৰোগমসৃষ্টিকাৰী কাৰকসমূহ দুই ধৰণৰ। এবিধ হ'ল সংক্ৰামক অভিকৰ্তা, (Infectious Agent) | সংক্ৰামক অভিকৰ্তাৰ ভিতৰত বেছি সংখ্যক হ’ল অণুজীৱ (Microorganism) | যিবিলাক ৰোগ অণুজীৱৰদ্বাৰা ংক্ৰমণ হয় তাক সংক্ৰামক ৰোগ (Infectious Disease) বুলি কোৱা হয়। কম সময়ৰ ভিতৰত একোটা অঞ্চলৰ সমূহ ৰাইজলৈ বিয়পিব পাৰে। বিবেচনা কৰি চোৱা ৰোগাক্ৰান্ত ব্যক্তিক স্পৰ্শ কৰিলেই সকলো ৰোগ মানুহৰ গালৈ বিয়পি পৰে নেকি? কোনবিলাক ৰোগ বিয়পি নাযায়? ৰোগাক্ৰান্ত ব্যক্তিক স্পৰ্শ কৰিলে বিয়পি নোযোৱা ৰোগবোৰ মানুহৰ দেহত কেনেকৈ বিকাশ হয়? অন্য এক প্রকাৰৰ ৰোগ আছে যিবিলাক সংক্ৰামক অভিকৰ্তাৰ দ্বাৰা সংচাৰণ নহয়। এনেবিলাক ৰোগ ভিন্ন প্ৰকাৰে হ'ব পাৰে। যদি এইবিলাক ৰোগ বাহ্যিক অভিকৰ্তা যেনে--- সংচাৰিত অনুজীৱৰদ্বাৰা সংচাৰিত নহয়, কিছুমান আভ্যন্তৰিণ আৰু অসংক্ৰমক অভিকৰ্তা (Non Infectious Agent) ৰ দ্বাৰাহে হয়। উদাহৰণস্বৰূপে কিছুমান কৰ্কট ৰোগ (Cancers) আণুবংশিক বিসংগতি (Genetic Abnormality) ৰ কাৰণে হ’ব পাৰে। একেদৰে এজন ব্যক্তিৰ দেহৰ ওজন বৃদ্ধি আৰু শাৰীৰিক ব্যায়াম নকৰাৰ কাৰণে উচ্চ ৰক্তচাপত ভুগিব পাৰে। ভাবি চোৱাচোন এনে কিমান ৰোগ আছে যাৰ তাৎক্ষণিক কাৰকবোৰ সংক্ৰামক নহয়। পেপটিক আলচাৰ আৰু ন’বেল বঁটা বহু বছৰৰ আগৰ পৰা সকলো মানুহে ভাৱি আহিছে যে জীৱন ধাৰণ প্ৰণালীৰ ওপৰত ভিত্তি কৰি কিছুমান মানুহৰ পাকস্থলী আৰুঅন্ত্ৰত এছিড নিঃসৰণ হয়। ইয়াৰ ফলত বিষ আৰু কেতিয়াবা ৰক্তক্ষৰণ হোৱা দেখা যায়। কেতিয়াবা অত্যন্ত মানসিক চাপৰ বাবে পাকস্থলী বেৰে এছিড্‌ নিঃসৰণ কৰে, ফলত ইয়াৰ বেৰত ঘাঁৰ সৃষ্টি হয়। ইয়াকে পেপটিক আল্্‌চাৰ বুলি কোৱা হয়। অষ্ট্ৰেলিয়াৰ দুজন বিজ্ঞানী ৰবিন ACE (Robin Warren, জন্ম ১৯৩৭) আৰু বেৰী মাৰ্চেল (Barry Marshall, জন্ম ১৯৫১) য়ে আৱিষ্কাৰ কৰে যে হেলিক’বেক্্‌টাৰ পাইলৰি (Helicobaeter Pylori) নামৰ বেক্টেৰিয়াৰ দ্বাৰা পেপটিক EHR হয়। ৰোগবিজ্ঞানী ৰৱিন্‌ AEE কিছুমান ৰোগীৰ পাকস্থলীৰ তলৰ অংশত কিছুমান বেক্টেৰিয়া দেখা পায়। এই বেক্টেৰিয়াবোৰৰ কাৰণে ৰোগীয়ে পেটৰ পোৰণি অনুভৱ কৰিছিল। এই উৎসৰ পৰা নমুনা লৈ বেৰী মাৰ্চেলে কিছুমান বেক্টেৰিয়া কৰ্ষণ মাধ্যমত উৎপন্ন কৰিছিল। পাছলৈ তেওঁলোকে পৰীক্ষা কৰি দেখিলে যে যেতিয়া ৰোগীৰ পাকস্থলীৰ পৰা বেক্টেৰিয়াসমূহ ধ্বংস কৰিছিল তেতিয়া ৰোগী আৰোগ্য হৈছিল। এই ক্ষেত্ৰত তেওঁলোক দুয়োজন চিৰস্মৰণীয় হৈ ৰ’ব। এইৰোগ ‘ক্ৰনিক’ ৰোগ নহয়। এন্টিবায়টিকৰ সহায়ত কম সময়ৰ ভিতৰত এই ৰোগ আৰোগ্য কৰিব পাৰি। তেওঁলোকৰ এই অৱদানৰ বাবে চিকিৎসা বিজ্ঞানত ২০০৫ চনত ন’বেল পুৰষ্কাৰ লাভ কৰে। ৰোগ অনুসৰি সংক্ৰমণ, চিকিৎসা আৰু নিবাৰণ পদ্ধতি বেলেগ বেলেগ হয়। এইটো নিৰ্ভৰ কৰে ইয়াৰ তাৎক্ষণিক কাৰকবোৰ সংক্ৰামক নে PREF তাৰ ওপৰত। 13.3 সংক্ৰামক ৰোগসমূহ (Infectious Diseases) 13.3.1 সংত্ৰপমক অভিকৰ্ত। (INFECTIOUS AGENTS) বৈচিত্ৰপূৰ্ণ জীৱজগতৰ সকলোবিলাক জীৱক কেইটামান ভাগত শ্ৰেণীবিভাজন কৰা হৈছে। বিভিন্ন জীৱসমূহৰ কিছুমান সাধাৰণ চৰিত্ৰৰ ওপৰত ভিত্তি কৰি শ্ৰেণীবিভাজন কৰা হয়। এই জীৱনসমূহৰ কিছুমানে ৰোগ সৃষ্টি কৰে। ৰোগ সৃষ্টি কৰা জীৱসমূহে কেতিয়াবা ৰোগৰ বাহক আৰু কেতিয়াবা অভিকৰ্তা হিচাপে কাম কৰে। ৰোগ সৃষ্টিকাৰী জীৱগোষ্ঠীৰ পৰিসৰ যথেষ্ট বহল। এইবোৰৰ ভিতৰত বেক্টেৰিয়া, ভাইৰাছ, ভেঁকুৰ আৰু কিছুমান এককোষী প্রাণী যেনে--- প্রটয’ৰৱা বা আদ্যপ্ৰাণীসমূহ | কিছুমান ৰোগ বহুকোষী জীৱৰদ্বাৰাও আক্ৰান্ত হ’ব পাৰে। ইহঁতৰ ভিতৰত বিভিন্ন প্রকাৰৰ কৃমিসমূহ উল্লেখযোগ্য। ভাইৰাছজনিত ৰোগসমূহ যেনে-- পানীলগা (Common cold), ইনফ্লুয়েন্‌জা (Influenza), ডেংগো (Dengue) জ্বৰ আদি। বেক্টেৰিয়াজনিত ৰোগৰ ভিতৰত টাইফয়েড (Typhoid), কলেৰা (Cholera), I] (Tuberculosis), এনথাক্স (Anthrax) আদি। বিভিন্ন ধৰণৰ চৰ্মৰোগ (Skin diseases) হয় কিছুমান ভেঁকুৰ (Fungi) ৰদ্বাৰা। মেলেৰিয়া (Malaria), ক’লাজ্বৰ (Kala-azar) আদি আদ্যপ্ৰাণীৰদ্বাৰা হোৱা ৰোগ। আমি সকলোৱে অন্তৰত থকা কৃমিৰদ্বাৰা আক্রান্ত হওঁ। এনেধৰণৰ কৃমিৰদ্বাৰা হোৱা এবিধ ৰোগ হ’ল এলিফেনটিয়েচিছ (Elephantiatsis) বা গোধবেমাৰ। বিজ্ঞান চি্রিন3.1 (a) SARS ভাইৰাছৰ ছবি (কাৰ চিনেৰে দেখুওৱা হৈছে) স্কেলত-১০০ নেন’ মিটাৰৰ (Fee (1/1000 = 1 n.m) কৃতজ্ঞতাঃ FFF ৰোগৰ প্রকাশ (A Journel of CDC, US) o@-13.1 (d) ক’লাভবৰ সষ্টি কৰা আদাপ্রাণী লিচ্‌মেনিয়াৰ ছবি। ডিম্ব আকাৰৰ জীৱ আৰু প্ৰতিটোৰে চাবুকৰ দৰে গঠন | কাঁৰ চিনেৰে এটা প্রাণীক দেখুওৱা হৈছে। তলৰ সোঁ অংশৰদ্বাৰা অসংকণম্যণৰ কোষ দেখুওৱা হৈছে। এটা SPREE কোষৰ IAT 10 Mm. Ba13.1 (b) ষ্টেফাইল'ককাইৰ ছবি একিন (acne) ৰোগ বেক্টেৰিয়া (ওপৰৰ বাওঁহাতে ইয়াক স্কেল দেখুওৱা হৈছে দৈঘা = SMm চিত্ৰ 13.1 (c) টোপনি অহা ৰোগ সৃষ্টি কৰা আদ্যপ্রাণী ট্ৰাইপেন’'চ’মাৰ ছবি ইয়াৰ আকাৰ কাপ আকৃতিৰ চিত্ 13.1 (c) পৈণত ঘূৰণীয়া পেলুৰ ছবি (এচকেৰিচ লুহিক’ লোহিত ৰক্ত কণিকাৰ দৰে। উৎস ঃ Oregon ইডজিচি পাকতএ4 c. হৈছে Health and Science University, US 2) এটা পাকত 4 c.om বুলি ধৰা / আমি অসুস্থ হওঁ কিয় 181 ওপৰত উল্লেখ কৰি অহা ৰোগসংক্ৰমনৰ অভিকৰ্তা (Infectious Agents) সমূহ গুৰুত্বপূৰ্ণ কিয়? উত্তৰত ক’ব পাৰি যে এই কাৰকবোৰৰ বিষয়ে জানিব পাৰিলেহে ৰোগ চিকিৎসাত কিছু সুবিধা হয়। ভাইৰাছ, বেক্টেৰিয়া আদি সমূহৰ একেধৰণৰ জীৱীয় চাৰিত্ৰিক বৈশিষ্ট্য থাকে। কিছুমান চাৰিত্ৰিক বৈশিষ্ট্য তলত আলোচনা কৰা হ’ল। সকলোবিলাক ভাইৰাছ জীৱিত পোষক কোষতহে জীৱিত অৱস্থাত থাকে। কিন্তু অতি কম সংখ্যক বেক্টেৰিয়াহে পোষক জীৱ। ভাইৰাছ, বেক্টেৰিয়া আৰু ভেঁকুৰ জাতীয় জীৱবোৰে দ্ৰুতগতিত বংশবৃদ্ধি কৰিব পাৰে। তুলনামূলকভাৱে কৃমিবোৰে লাহে লাহে বংশবৃদ্ধি কৰে। বৰ্গীকৰণ নীতি অনুযায়ী সকলোবিলাক বেক্টেৰিয়াৰ মাজত ওতঃপ্ৰোত সম্পৰ্ক থকাৰ দৰে সকলোবিলাক ভাইৰাছৰ মাজতো আছে। ইয়াৰ অৰ্থ হ’ল এয়ে যে সকলোবোৰ বেক্টেৰিয়াৰ ক্ষেত্ৰত জীৱন প্রক্ৰিয়াবোৰ একে হয় কিন্তু ভাইৰাছ আৰু বেক্টেৰিয়াৰ একে নহয়। ইয়াৰ ফলত কোনো এবিধ ওষধে কোনো এবিধ বেক্টেৰিয়াৰ ওপৰত ক্ৰিয়া কৰিলে সকলো বেক্টেৰিয়াৰ ওপৰতেই ক্ৰিয়া কৰিব। একে কথাই প্রয়োজ্য হয় ভাইৰাছৰ CFA | কিন্তু ভাইৰাছসমূহৰ ওপৰত ক্ৰিয়া কৰা ওুষধসমূহে বেক্টেৰিয়াসমূহত ক্ৰিয়া কৰিব নোৱাৰে। এতিয়া আমি এটা উদাহৰণৰ সহায়ত আলোচনা কৰো আহা। বেক্টেৰিয়াই কোষবেৰৰ সহায়ত নিজক ৰক্ষা কৰে। পেনিচিলিন নামৰ এন্টিবায়টিকবিধে বেক্টেৰিয়া কোষৰ কোষবেৰ গঠন কৰা প্রক্ৰিয়া বন্ধ কৰি দিয়ে। ফলত বেক্টেৰিয়াই কোষবেৰ সৃষ্টি কৰিব নোৱাৰে। কিন্তু মানৱদেহৰ কোষে কোষবেৰ গঠন কৰিব নোৱাৰে কাৰণে ইয়াক এন্টিবায়টিকে ধ্বংস কৰিব নোৱাৰে। সেইদৰে পেনিচিলিনে যিকোনো বেক্টেৰিয়া কোষ ধ্বংস কৰিব পাৰে। এনেধৰণৰ বহুত এন্টিবায়টিক আছে যি এটা মাথোন বেক্টেৰিয়াৰ ওপৰত ক্ৰিয়া কৰাৰ বিপৰীতে বহুত প্রজাতিৰ বেক্টেৰিয়াক ধ্বংস কৰে। কিন্তু বেক্টেৰিয়াৰ দৰে ভাইৰাছৰ কোনোধৰণৰ জৈৱৰাসায়নিক জীৱন প্রক্ৰিয়া দেখা পোৱা নাযায়। সেইকাৰণে এন্টিবায়টিকে ভাইৰাছৰ ওপৰত ক্ৰিয়া কৰিব নোৱাৰে। যেতিয়া আমাৰ সাধাৰণ পানী লগা জ্বৰ হয়, তেতিয়া এন্টিবায়টিক ব্যৱহাৰ কৰিলে আৰোগ্য হোৱা নাযায়। কিন্তু পানীলগা জ্বৰৰ লগতে বেক্টেৰিয়াৰদ্বাৰা সংক্ৰমিত হ’লে এন্টিবায়টিকৰ ক্ৰিয়া ফলপ্ৰসূ হোৱা দেখা যায়। EEC A 13.5 তোমালোকৰ শ্ৰেণীত কেইজন ছাত্ৰৰ পানীলগা/ কাহ/জ্বৰ আদি হৈছিল বিচাৰ কৰা। তুমি কিমানদিন ধৰি ৰোগত ভুগি আছা? তোমালোকৰ কিমানজনে এন্টিবায়টিক ব্যৱহাৰ কৰিছা ? (যদি লৈছা অভিভাৱকৰ পৰা জানি লোৱা) এন্টিবায়টিক লোৱাৰ পাছত কিমানদিন ৰোগত ভুগি আছা? তোমালোকৰ কিমানজনে এন্টিবায়টিক লোৱা নাই? এন্টিবায়টিক লোৱা আৰু নোলোৱা দুয়োটা গ্ৰপৰ মাজত কিবা পাৰ্থক্য পালা নেকি? যদি আছে কিয়? আৰু যদি নাই কিয়? 13.3.2 ৰোগসমূহৰ সংচাৰণ (MEANS OF SPREAD) সংক্ৰামক ৰোগসমূহৰ সংচাৰণ কেনেকৈ হ'ব পাৰে? অসংখ্য বীজাণু বিভিন্ন প্ৰকাৰেৰে আক্ৰান্ত ব্যক্তিৰ পৰা সুস্থ ব্যক্তিৰ দেহলৈ সংচাৰণ হ’ব পাৰে। কেতিয়াবা কোনো মধ্যৱৰ্ততী পোষকৰ সহায় নোহোৱাকৈ আক্ৰান্তব্যক্তিৰ পৰ সুস্থ মানুহৰ দেহলৈ বিয়পে৷ বিভিন্ন অনুজীৱীয় অভিকৰ্তা (Microbial Agent) বোৰে সাধাৰণভাৱে এজনব্যক্তিৰ পৰা আন এজন ব্যক্তিলৈ সঞ্চাৰণ হয়। সেইকাৰণে এনেধৰণৰ ৰোগসমূহক সঞ্চাৰণক্ষম ৰোগ (Communicable Diseases) বুলি কোৱা হয়। এনেধৰণৰ ৰোগ বিয়পোৱা অণুজৈৱিক অভিকৰ্তসমূহ বায়ু মাধ্যমৰ যোগেদি সংচাৰণ হয়। কিছুমান ৰোগ যেনে সাধাৰণ ঠাণ্ডালগা/ পানীলগা (Common cold), নিউ'ম’নিয়া (Preumonia) আৰু T=! (Tuber culosis) আদি ৰোগৰদ্বাৰা আক্ৰান্ত ব্যক্তিৰ সান্নিধ্যত থাকিলে কাহৰ লগত নাইবা থুৰ লগত অহা বীজাণুযুক্ত বিন্দু বা কণিকা এটাই সুস্থ মানুহক সংক্ৰমিত কৰিব পাৰে। পানীলগা ৰোগৰদ্বাৰা আক্ৰান্ত ব্যক্তিৰ ওচৰত বহি আলাপ- আলোচনা কৰাৰ পিচত আক্ৰান্ত হোৱাৰ অভিজ্ঞতা আমাৰ সকলোৰে আছে। এইটো সাধাৰণ পৰিঘটনা যে ঘন বসতি অঞ্চলত বায়ুৰদ্ধাৰা সংচাৰণক্ষম ৰোগসমূহ অত্যধিক হাৰত সংচাৰণ হয়। বিজ্ঞান এই অংশত আতি সুক্ষ্ম A বায়ুৰ সৰবৰাহ = কণিকাবোৰ সিচঁৰতি হৈ থাকে > hb ভআৰভাাহ ৯==২ লই 7 বাঘ, TA A 27 NN? সুজ্ম কণিকাবোৰৰ বিজ্ঞাৰণ স্থূল কণিকাবোষ্‌ কে ৷; চেকেণৰ ।{ থিতাপি লয় । | Yom 4m ve চিত্ৰ 134.2 বায়ুৰদ্বাৰা সংচাৰন হোৱা ৰোগৰ বীজাণু সহজে ধৰিব পৰা যায়। থু-খেকাৰ পেলালে ই সহজে বায়ুত বিয়পি পৰে। মানুহ যেতিয়া জুমপাতি থকা যায় তেতিয়া ই সহজে বিয়পি পৰে। সেইকাৰণে জনবহুল ঠাইত এনে ঘটনা সহজলভ্য | কলেৰা আদি ৰোগৰ বীজাণু দূষিত পানী আৰু খাদ্যৰদ্বাৰা সংক্ৰমিত হয়। বিভিন্ন প্রকাৰেৰে পানী দূষিত হয়। এনে ৰোগৰদ্বাৰা EE ৰোগীৰ শৌচ-প্রআাৱ আদি পানীত মিহলি হ’লে পানী দূষিত হয়। কলেৰা ৰোগৰ বীজাণু থকা এই দূষিত পানী সুস্থ মানুহে ব্যৱহাৰ কৰিলে সেই ব্যক্তি কলেৰা ৰৌোগৰদ্বাৰা SFE হয়। এই ৰোগৰ বীজাণুৱে অন্তত আক্ৰমণ কৰাৰ ফলত ঘনে ঘনে শৌচ আৰু বমি হয়। প্রত্যক্ষ সংচাৰণৰদ্বাৰা SA কোনো মধ্যৱৰ্তী পোষকৰ সহায় নোহোৱাকৈ কিছুমান ৰোগৰ বীজাণু আক্ৰান্ত ব্যক্তিৰ পৰা সুস্থ মানুহৰ দেহলৈ বিয়পে | অণুজীৱীয় অভিকৰ্তৰিদ্বাৰা সঞ্চাৰিত ৰোগ যেনে-- চিফিলিছ, এইড্‌চ (AIDS) আদি ৰোগসমূহ আক্ৰান্ত ব্যক্তিৰ পৰা সুস্থ মানুহৰ দেহলৈ ভৌতিকভাৱে অৰ্থাৎ স্পৰ্শৰ দ্বাৰা বিয়পিব নোৱাৰে। কিন্তু এইবোৰ ৰোগৰ বীজাণু প্রধানকৈ যৌন ক্ৰিয়াৰদ্বাৰাহে বিয়পে। কিন্তু ভৌতিক স্পৰ্শ যেনে--- কৰমৰ্দন (Hand shakes), খেলা-ধূলা আদি একেলগে কৰিলে সঞ্চাৰিত নহয়। অসুৰক্ষিত যৌন সম্পৰ্ক, ৰক্তদান আদিৰদ্বাৰা এই ৰোগ সংক্ৰমণ হয়। সংক্ৰমিত মাতৃৰ পৰা (EDR জৰিয়তে নতুবা দুগ্ধ পান কৰিলে এই ৰোগৰ বীজাণু সন্তানৰ দেহলৈ বিয়পে। আমি বাসকৰা চাৰিওকাষৰ পৰিৱেশত বিভিন্ন জীৱ পোৱা যায়। ইয়াৰে কিছুমানে আমাৰ তেজ শুহি খায়। এইবোৰৰদ্বাৰাও বহুটো বেমাৰ সংচাৰণ হয়। এনে প্রাণীবোৰে সংক্ৰমণ অভিকৰ্তা (Infecting Agent) বোৰ সংক্ৰামক ব্যক্তিৰ পৰা সুস্থ মানুহৰ দেহলৈ বিয়পায়। এইবোৰক বাহক (Vector) বুলি কোৱা হয়। মহ এবিধ সহজলভ্য বাহক। বিভিন্ন প্রজাতিৰ মাইকী মহক কণী পাৰিবৰ বাবে পুষ্টিকৰ খাদ্যৰ ARGH | মহে উষ্ণৰক্তী প্রাণীৰ তেজ খায়। মানুহৰ তেজ মহৰ অতি পুষ্টিকৰ খাদ্য। এনেদৰে, ইহঁতে তেজৰদ্বাৰা এজন ব্যক্তিৰ পৰা আন এজনৰ দেহলৈ ৰোগ বিয়পায়। চ্ত্ৰি 13.3 ৰোগ সংচাৰণ পদ্ধতি 13.3.3 ৰোগৰদ্বাৰা SAFE SR আৰু কলাসমূহ (ORGAN-SPECIFIC AND TISSUE- SPECIFIC MANIFESTATIONS) ৰোগ সংচাৰণ কৰা অণুজীৱসমূহ বিভিন্ন প্রক্ৰিয়াৰদ্বাৰা দেহৰ ভিতৰলৈ সোমাব পাৰে। দেহৰ ভিতৰলৈ সোমাই অহাৰ পাছত ক’লৈ যায় বাৰু? অণুজীৱসমূহ পোষক প্রাণীৰ দেহৰ তুলনাত একেবাৰে নগণ্য। সেইকাৰণে দেহৰ ভিতৰত বিভিন্ন ঠাই যেনে বিশেষ কিছুমান কলা,অংগ আদিত আক্ৰমণ কৰিব পাৰে। এই সকলোবিলাক অণুজীৱ একেটা অংগ বা কলালৈকে যায় নে বেলেগ বেলেগলৈ যায়? বেলেগ বেলেগ প্রজাতিৰ অণুজীৱসমূহৰ আময়স্থল হ’ল দেহৰ বেলেগ বেলেগ অংগ। দেহৰ কোনপথে সোমাই আহে তাৰ ওপৰত নিৰ্ভৰ কৰি নিৰ্দিষ্ট অংগসমূহত থিতাপি লয়। যদি উশাহৰ সময়ত নাসাৰম্ধই সোমায় তেতিয়া পোনে পোনে হাওঁফাওঁত আশ্রয় লৈ আক্ৰমণ কৰে। কিছুমান বেক্টেৰিয়া জাতীয় অণুজীৱই যক্ষ্মা ৰোগ সৃষ্টি কৰে। মুখেৰে সোমাই অহা বেক্টেৰিয়াবোৰ খাদ্যনলীত আশয় লয়। যেনে টাইফয়েড (Typhoid) ৰোগ সৃষ্টিকাৰী বেক্টেৰিয়া। কেতিয়াবা দেহত কিছুমান সাধাৰণ প্রভাৱ পৰা দেখা যায়। যেনে HIV সংক্ৰমণৰ ফলত ভাইৰাছটোৱে দেহত SPREE] তন্ত্ৰৰ ক্ৰিয়া বিকল কৰি দিয়ে। সেইকাৰণে HIV-AIDS ৰ সংক্ৰমণৰ ফলত দেহে সাধাৰণ বীজাণুৰ প্ৰতিৰোধ ক্ষমতা হেৰুৱায়। ফলত পানীলগা হ’লেই নিউম’নিয়া, খাদ্যনলীত Sie হ’লেই ডায়েৰিয়া, ডিচেন্দ্ৰি আদি হ’বলৈ ধৰে। এনেকৈয়ে আনৰোগত খাদ্যনলীয়েদি গৈ যকৃতত আক্ৰমণ কৰে যেনে-- জন্দিছ (Jaundice) ৰোগৰ কাৰক ভাইৰাছ। কিন্তু সকলো ৰোগৰ আক্ৰান্ত হৈ ৰোগীজন মৃত্যুমুখত পৰে। এইটো উল্লেখযোগ্য যে ৰোগৰ WES নিৰ্ভৰ কৰে ক্ষেত্ৰত এনে নহয়। কেতিয়াবা এনে কিছুমান ভাইৰাছ যেনে HIV আদিয়ে যৌন সম্ভোগৰ সময়ত যৌনাংগই দি দেহত দেহত সংক্ৰমণ হোৱা অণুজীৱৰ সংখ্যাৰ ওপৰত। যদি এবিধ অণুজীৱৰ অতি কম সংখ্যকে সংক্ৰমণ কৰে তেতিয়া ৰোগৰ সোমাই লসিকা বা ore গ্ৰন্থিবোৰলৈকে বিয়পি পৰে। মেলেৰিয়া ৰোগ বহনকাৰী অণুজীৱবোৰ এন’ফিলিছ মহে জ্ৰিয়া সামান্যতম হয়। কিন্তু একে অণুজীৱৰে বেছি সংখ্যকে একে সময়তে সংক্ৰমণ কৰিলে ইয়াৰ প্রভাৱ যথেষ্ট হয়। দেহত কামোৰা ফলত যকৃত আৰু লোহিত ৰক্ত কণিকাবোৰলৈকে কিমান পৰিমাণৰ অণুজীৱ বৰ্তি থাকিব সেইটো নিৰ্ভৰ কৰিব বিয়পি পৰে। আন কিছুমান ভাইৰাছে মগজুক আক্ৰমণ কৰি দেহৰ অসংক্ৰাম্যতা (Immunity) ৰ ওপৰত। পাছলৈ এই জাপানীজ এনকেফেলাইটিছ (Japanese encephalitis) বা মগজুজ্বৰ সৃষ্টি কৰে। অণুজীৱৰদ্বাৰা সংচাৰণ হোৱা ৰোগবোৰৰ লক্ষণ (Disease syndrom) নিৰ্ভৰ কৰে কোনবিলাক কলা আৰু অংগ আক্ৰমণ কৰে তাৰ ওপৰত। যদি হাওঁফাওঁ আক্ৰান্ত হয় তেতিয়া ৰোগীৰ কাহ আৰু উশাহ লোৱাত কষ্ট হয়। যদি যকৃতত আক্ৰান্ত হয় তেতিয়া জন্দিছ হ’ব। মগজু আক্ৰান্ত হ’লে মূৰৰ বিষ, বমি, সংজ্ঞাহীন আদি লক্ষণে দেখা দিয়ে। ইয়াৰপৰা দেখা যায় যে কোনটো অংগ আৰু কলা আক্ৰান্ত হয় আৰু ইয়াৰ কাৰ্যৰ বিষয়ে জানিলে আমি ৰোগৰ ইংগিত আৰু লক্ষণ সম্পৰ্কে জানিব পাৰো। ওপৰত আলোচনা কৰা অংগ বা কলাকেন্দ্ৰীয় সংক্ৰমণৰ ওপৰিও আন কিছুমান সাধাৰণ প্রভাৱ দেখা যায়। বেছিভাগ সাধাৰণ প্রভাৱেই নিৰ্ভৰ কৰে দেহৰ SORE তন্ত্ৰ (Immune system) ৰ ওপৰত। কোনো ৰোগৰ বীজাণুৰদ্বাৰা আক্ৰান্ত হোৱাৰ লগে লগে দেহৰ অসংক্ৰাম্যতা সক্ৰিয় হৈ উঠে। সন্ধিয় অসংক্রপম্যতাৰ ফলত আক্ৰণন্ত কলাত কিছুমান বিশেষ কোষ সৃষ্টি হয় আৰু কোষবোৰে অণুজীৱসমূহক ধ্বংস কৰে। এই কোষ নিয়োজিত প্রক্ৰিয়াটোক ৰোগ প্রতিৰোধী বিক্ৰিয়া বিষয়ে বহলাই আলোচনা কৰিম। 13.3.4চিকিৎসা নীতি (PrincipLEs OF TREATMENT) যেতিয়া তুমি অসুস্থ হোৱা তোমাৰ পৰিয়ালৰ মানুহে কি ব্যৱস্থা লয়? কেতিয়াবা ভাগৰুৱা হ’লে শুই দিলে ভাল লগা অনুভৱ তুমি কৰিছা নেকি? কেতিয়া ওষধৰদ্বাৰা চিকিৎসাৰ প্ৰয়োজন হয়? আমি যি শিকিলো তাৰ ওপৰত ভিত্তি কৰি ক’ব পাৰি যে দুটা পদ্ধতিৰদ্বাৰা সংক্ৰামক ৰোগৰ চিকিৎসা কৰা হয়। এটা পদ্ধতি ৰোগৰ উৎপীড়নৰ প্রভাৱ কম কৰি আৰু আনটো পদ্ধতিৰে ৰোগৰ বীজাণু ধ্বংস কৰি দিয়া হয়। প্রথম পদ্ধতিৰে চিকিৎসা কৰি আমি ৰোগৰ লক্ষণসমূহ লাহে লাহে নাইকিয়া কৰিব পাৰো। ৰোগৰদ্বাৰা আক্ৰান্ত হ’লেহে বিশেষ লক্ষণসমূহে ধৰা দিয়ে। উদাহৰণস্বৰূপে, ওষধ ব্যৱহাৰ কৰি আমি জ্বৰ বিষ লাঘৱ কৰিব পাৰোঁ, সঘনাই হোৱা শৌচ বন্ধ কৰিব পাৰোঁ। কিছুদিন বিশ্ৰাম ল’লে দেহত শক্তি সংৰক্ষণ হয়। ফলত আৰোগ্যৰ পথত আগবাঢ়িব পাৰি। কিন্তু কেৱল এই প্রক্ৰিয়াৰে চিকিৎসা কৰিলে ৰোগৰ (Inflamation) বুলি কোৱা হয়। ইয়াৰ ফলত কিছুমান স্থানীয় প্রভাৱ (Local effect) যেনে-- উখহা, বিষ আদি আৰু সাধাৰণ প্রভাৱ যেনে-- জ্বৰ হ’ব পাৰে। কেতিয়াবা কেতিয়াবা কলাকেন্দ্ৰীক সংক্ৰমণৰ ফলত বীজাণু আঁতৰ নহ’ব আৰু সম্পূৰ্ণ নিৰাময় নহ’ব। সেইকাৰণে ৰোগৰ বীজাণু ধ্বংস কৰাৰ প্রয়োজন। বীজাণুসমূহ ধ্বংস কেনেকৈ কৰিব পাৰি? আমি আগতে পঢ়ি আহিছো যে অণুজীৱসমূহ বিভিন্ন প্রকাৰৰ যেনে বেক্টেৰিয়া, বিজ্ঞান ভাইৰাছ, ভেঁকুৰ আৰু আদ্যপ্রাণীসমূহ। ইয়াৰ প্রতিবিধ জীৱৰ ৰোগ নিবাৰণ কৰিব পাৰি। এটা সাধাৰণ প্রক্ৰিয়া আৰু আনটো নিজস্ব কিছুমান জৈৱ ৰাসায়নিক প্ৰক্ৰিয়া আছে। এবিধ জীৱৰ বিশেষ (specific) প্রক্ৰিয়া। সাধাৰণ প্রক্ৰিয়াৰদ্বাৰা ৰোগৰ জৈৱিক প্রক্ৰিয়া আনবিধ জীৱৰ জৈৱিক প্রক্ৰিয়াৰ লগত উণ্মুক্তকৰণ নিবাৰণ কৰিব লাগিব। ৰোগ সংক্ৰামক অণুজীৱসমূহ Tr কেনেকৈ নিবাৰণ কৰিব পাৰি? কৰে আৰু শ্বসন ক্ৰিয়া সমাধা কৰে। ওষধৰদ্বাৰা ইহঁতৰ এ ণুজীৱসমূহৰ সং প্রক্ৰিয়া বন্ধ কৰিলে অণুজীৱবোৰ ধ্বংস হৈ যায়। আমাৰ দেহত তেতিয়া সমূহৰ সংচাৰণ পদ্ধতি লক্ষ্য কৰো য়া ইঃ অনুধাৱণ কৰিব পৰা যাব। উদাহৰণস্বৰূপে কিছুমান জৈৱৰাসায়নিক প্রক্ৰিয়াৰদ্বাৰা নতুন পদাৰ্থ সংশ্লেষণ বায়বীয় অ a অতাধি হয়। কিন্তু এই প্ৰক্ৰিয়া বেক্টেৰিয়া কোষৰ জৈৱ ৰাসায়নিক বায়বীয় অণুজীৱসমূহ সংচাৰণ হ'ব নোৱাৰাকৈ মানুহৰ অত্যধিক প্রক্রিয়াতকৈ কিছু বেলেগ। সেইকাৰণে কিছুমান বিশেষ সৰবৰাহ থকা ঠাইৰ পৰা বিৰত থাকিব লাগে যাতে এটাৰ পৰা ওঁষধৰদ্বাৰা আমাৰ ক্ষতি নোহোৱাকৈ বেক্টেৰিয়া কোষৰ জৈৱ আমনজনলৈ সংচাৰণ হ’ব নোৱাৰে। বেমাৰ নহ’বৰ বাবে ৰাসায়নিক বিক্ৰিয়াৰ পথসমূহ বন্ধ কৰা হয়। বিভিন্ন প্রকাৰৰ সকলোৱে বিশুদ্ধ পানী খাব লাগে। কাৰণ দূষিত পানীত ৰোগৰ বীজাণু ধ্বংস কৰিব পৰা এন্টিবায়টিক সম্পৰ্কে আমাৰ অণুজীৱই থিতাপি লয়। যিবিলাক অণুজীৱ বাহক প্রাণীৰদ্বাৰা সকলোৰে জ্ঞাত। একেধৰণে মেলেৰিয়া ৰোগৰ বীজাণু (এবিধ _ সঞ্চাৰিত হয়, তেনে ক্ষেত্ৰত পৰিষ্কাৰ পৰিৰেশ (clean AF) ক ওষধে ধ্বংস কৰিব পাৰে। environment) গঢ়িব লাগে। এনে পৰিৱেশত মহবোৰে কণী বেক্টেৰিয়া প্রতিৰোধী Sayers ভাইৰাছ প্রতিৰোধী পাৰিব নোৱাৰে। এইদৰে দেখা যায় যে জনস্বাস্থাই সংক্ৰামক ওষধ তৈয়াৰ কিছু কঠিন। ভাইৰাছসমূহৰ কম পৰিমাণৰহে ৰোগ নিবাৰণৰ মূল নীতি। নিজস্ব জৈৱ ৰাসায়নিক প্রক্ৰিয়া আছে। যেতিয়া ইহঁতে আমাৰ এনেধৰণৰ পৰিৱেশ সম্বন্ধীয় সমস্যাৰ উপৰিও দেহলৈ সোমাই আহে তেতিয়া আমাৰ দেহৰ জৈৱ ৰাসায়নিক seas ৰোগ নিবাৰণৰ আন কিছুমান নীতি দেখা যায়। পদাৰ্থসমূহ ভাইৰাছৰ জীৱন প্রক্ৰিয়াত ব্যৱহাৰ কৰে। সেইকাৰণে ইয়াৰ লগত ৰজিতা খুৱাই সাধাৰণতে মনলৈ নহা প্রশ্ন কৰি ভাইৰাছ প্রতিৰোধী ও্ষধে ভাইৰাছৰ ওপৰত বিশেষভাৱে ক্ৰিয়া চাওঁ আহা। আমাৰ সকলোৱে প্রায়েই যিকোনো অণুজীৱৰদ্বাৰা কৰিব নোৱাৰে। orgs, এতিয়া কিছুমান প্রমাণী ভাইৰাছ _ সংক্ৰমণ হয়। তোমালোকৰ শ্ৰেণীত কোনোবা এজন ছাত্ৰই প্রতিৰোধী ওষধ পোৱা যায়; উদাহৰণ স্বৰূপে কিছুমান ভাইৰাছ পানীলগা আৰু কাহত ভুগি আছে কিন্তু সকলো বি কাহ প্রতিৰোধী ওঁষধৰ দ্বাৰা HIV সংক্ৰমমক ভাইৰাছৰ ক্ৰিয়া ৰ formers ৰাখিব পাৰি। আৰু পানী লগা নহয় কিয়? ইয়াৰ কাৰণ এইয়ে যে আমাৰ দেহত থকা SRG 13.3.5 ৰোগ নিবাৰণৰ নীতি (PRINCIPLES OF তন্তুই (Immune System) অণুজীৱসমূহৰ পৰা নিজকে PREVENTION) প্রতিৰোধ কৰি ৰাখে। এই অণুজীৱসমূহ ধ্বংস কৰিবৰ বাবে কিবা ৰোগত আক্ৰান্তহ’লে কেনেকৈ পৰিত্ৰাণ পাব পাৰিতাক আমাৰ দেহত কিছুমান বিশেষ কোষ থাকে। অণুজীৱসমূহ দেহত প্রায়েই আলোচনা কৰা দেখা যায়। সংক্ৰামক ৰোগৰ পৰা পৰিত্ৰাণ প্ৰবেশ কৰাৰ লগে লগে ইহঁতৰ ওপৰত বিশেষ কোষবোৰে পাবলৈ বা ইয়াক নিবাৰণ কৰিবলৈ কিছু সমস্যা হয়। সংক্ৰামক ৰোগ ক্ৰিয়া কৰে। এই কোষে যদি বীজাণুবোৰক ধ্বংস কৰিব পাৰে নিবাৰণৰ ক্ষেত্রত তিনি প্রকাৰৰ সীমাবদ্ধতা আছে। প্ৰথম কথা হ’ল তেতিয়া আমি কোনো ৰোগৰদ্বাৰা আত্ৰণম্ত নহওঁ। অসংক্ৰাম্য যদি কোনো ব্যক্তিৰ সংক্ৰামক ৰোগৰদ্বাৰা আক্ৰান্ত হৈ শৰীৰ ক্ৰিয়াৰ (FREE অণুজীৱবোৰ দেহত সোমোৱাৰ লগে লগে ধ্বংস যথেষ্ট ক্ষতি হয় তাক সোনকালে ঘূৰাই আনিব পৰা নাযায়। দ্বিতীয়তে কৰিবৰ বাবে সাজু হয়। এনেদৰে RENE অণুজীৱবোৰ A লি সভা নিয়ন্ত্ৰণ কৰিব পাৰিলে ৰোগ বিস্তাৰৰ পৰা হাত সাৰিব পৰা যাব। ৰোগী সহজে সুস্থ হৈ নুঠে বহুদিন ধৰি শয্যাগত অৱস্থাত থাকিব বে সবল শগুন বি ৰোগৰদ্বাৰা আক্ৰান্ত ব্যক্তিৰ পৰা সেইকাৰণে ৰৌগৰদ্বাৰা জটিল সংক্ৰমণ হ'লে জানিব আন ুস্থব্যক্তিলৈ সংচাৰণ হয়। এনেকৈ এজনৰ পৰা বছুজন ব্যক্তিলৈ লাগিব যে অসংক্ৰাম্য তন্ত্ৰ অতি দুৰ্বল। শক্তিশালী অসংক্ৰাম্য সঞ্চাৰিত হৈ ৰোগে ভয়াবহতা সৃষ্টি কৰে। ফলত চিকিৎসাত জটিলতা _ তন্ত্ৰ বাবে সু-স্বাস্থ্যৰ অতি প্রয়োজন | আমাৰ দেহত আন জীৱন আহে। সেইকাৰণে ৰোগ নিৰ্মূলতকৈ ৰোগ নিবাৰণহে বেছি ফলপ্রসূ। প্রক্ৰিয়াবোৰৰ দৰে শক্তিশালী অসংক্ৰাম্য তন্ত্ৰৰ বাবেও সুষম ৰোগ নিবাৰণ কেনেকৈ কৰিব পাৰি? দুটা প্রক্ৰিয়াৰে পুষ্টিৰ প্রয়োজন। সেইবাবে উপযুক্ত খাদ্যৰ প্ৰয়োজন। LET A [ঠি JX + অসমংত্ৰমম্যকৰণ ত তোমালোকৰ অঞ্চলত এটা জৰীপ চলোৱা। দহটা পৰস্পৰাগত ভাৰতীয় আৰু চীনা চিকিৎসা পদ্ধতিত বৰ অতি চহকী আৰুদহটা দুখীয়া পৰিয়ালৰ মানুহৰ লগত আইৰ আক্ৰান্ত ব্যক্তিৰ গাৰ ছালৰ দ্বাৰা সুস্থ মানুহৰ গাত ঘঁহি আলোচনা কৰা। তোমালোকৰ পৰিয়ালত থকা পাঁচ প্রতিৰোধ ক্ষমতা সৃষ্টি কৰা দেখা যায়। বছৰৰ তলৰ শিশুবিলাকৰ উচ্চতা নিৰ্ণয় কৰা। দুটা শতিকাৰ আগতে, এজন ইংৰাজ চিকিৎসক এডৱাৰ্ড দুয়োধৰণৰ পৰিয়ালৰ শিশুসমূহৰ উচ্চতা আৰু বয়সৰ জেনাৰ (Edward Jenner) য়ে ভেক্‌চিন (vaccine) শব্দটো একোটা ৰেখাচিত্ৰ অংকন কৰা। প্ৰৱৰ্ত্তন কৰিছিল। ভেকচিন লেটিন শব্দ ‘ভেকা’ (Vacca) ৰ দুয়োটা শ্রেণীৰ শিশুসমূহৰ উচ্চতাৰ কিছু তাৰতম্য পৰা আহিছে। লেটিন ভাষাত '৬৪০০৪' ৰ অৰ্থ ‘cow (গৰু)। আছে নেকি? যদি আছে, কিয়? ্‌ So er কৰিছিল যে যদি দুয়োটা শ্ৰেণীৰ শিশুসমূহৰ উচ্চতাৰ কোনো চি ৮; . বসন্ত(০ মা তাৰতম্য নাই তেন্তে তুমি ভাবা নেকি যে চহকী এ: - ৰ আক্ৰান্ত হো eos আৰু দৰিদ্ৰতাৰ লগত স্বাস্থ্যৰ কিবা সম্পৰ্ক নাই? RAY সত B12 (Chicken Pox) ৰ I Es \\Y প্রতি অসংকজ্ৰমম্যতা ওপৰত আলোচনা কৰা পদ্ধতিবোৰ ৰোগ নিবাৰণৰ সাধাৰণ ॥৷ [বব লা পদ্ধতি। তেন্তে কোনবিলাক বিশেষ পদ্ধতি? এই বিশেষ ৷ ওপৰত পৰীক্ষা চলাই পদ্ধতিবিলাক অণুজীৱৰ আক্ৰমণৰ লগত যুঁজ দিব পৰা দেহৰ ARE চা ৰ 23৮ সত্যতা কৰিছিল। SPIRES] তন্ত্ৰ লগত সম্পৰ্ক আছে। কথাটো বুজিবলৈ এটা উদাহৰণ {| তেওঁ প্রথমে গৰু বসন্ত লওঁ আহা। বিশ্বত বৰ আই (Small Pox) বীজাণু বিচাৰি পোৱা Hae মী হোৱা ব্যক্তি এজনৰ পৰা নাযায়। কিন্তু প্ৰায় এশ বছৰৰ আগতে এইবীজাণুৰদ্বাৰা হোৱা মহামাৰী নে হি তেখেতৰদিগাত বসন্ত সৃষ্টি কৰিছিল। কিছুদিনৰ পাছত ব্যক্তিজনৰ গাত ৰোগ অতি সাধাৰণ কথা আছিল। সেই সময়ত মানুহে মহামাৰীত একেই বীজাণু প্রতিস্থা কৰিছিল কিন্তু সেই ব্যক্তিজন মাজু আক্ৰান্তব্যক্তিক স্পৰ্শ কৰিবলৈ ভয় কৰিছিল। আইৰদ্বাৰা আক্ৰান্তনহ’ল।ইয়াৰ পৰা এডৱাৰ্ড জেনাৰে সিদ্ধান্তত তথাপি সেই সময়ত আন কিছুমান মানুহে আক্ৰান্ত | উপনীত হ’ল যে ব্যক্তিজনৰ দেহত মাজু আই (Chicken ৰ Pox) ৰ প্রতি অসংক্ৰণম্যতা (Immune) গঢ় লৈ উঠিছে। এই ব্যক্তিৰ লগত সংস্পৰ্শত আহিবলৈ ভয় নকৰিছিল। সেইবিলাক ৰিঘটনাৰ মূলতেই আজি আমাৰ সমাজত ছিটাকৰণ (Vac- মানুহে ইতিমধ্যে বৰ Rel আক্ৰান্ত হোৱা ব্যক্তি আৰু cination) চলি আছে। তেওঁলোক যুঁজত জয়ী হৈছিল। বৰ আইৰদ্বাৰা এবাৰ আক্ৰান্ত হোৱাৰ পাছত পুনৰ এনে বীজাণুৱে আক্ৰমণ কৰিব নোৱাৰে। কোনো অণুজীৱ নাইবা ছিটা (Vaccein) ৰদদ্বাৰা প্ৰাণীদেহ আক্ৰান্ত ন ORS একেধৰণৰ ৰোগৰ বীজাণুৰদবাৰা পুনৰ হ’লে দেহত অসংক্ৰণম্যতাৰ সৃষ্টি হয়। দেহত থকা ৰোগ প্ৰতিৰোধক ৰ AR কোষবোৰে ৰোগৰ বীজাণুসমূহ ধ্বংস কৰি দেহক প্রতিৰক্ষা দিয়ে এনে ক্ষেত্ৰত প্ৰথমবাৰৰ আক্ৰমণত দেহত FAG] আৰু ভৱিষ্যতে যাতে এই ধৰণৰ বীজাণুসমূহে ৰোগ সৃষ্টি কৰিব সৃষ্টি কৰে। দ্বিতীয়বাৰ যদি একেধৰণৰ নতুবা ওচৰ সম্পর্কীয় নোৱাৰে তাৰ বাবে কিছুমান কোষ সঞ্চিত হৈ ৰৈ যায়। পৰৱৰ্তী কিবা সংক্ৰামক বীজাণুৱে আক্ৰমণ কৰে তেতিয়া ইয়াৰ আক্ৰমণৰ সময়ত এই সঞ্চিত কোষবোৰে আক্ৰমণকাৰী বীজাণুসমূহ বিপৰীতে অসংক্ৰাম্য প্রক্ৰিয়াই ইয়াক ধ্বংস কৰিব। ইয়াক ধ্বংস কৰে। SPREE মূল নীতি বুলিব পাৰি। বিভিন্ন প্ৰকাৰৰ ৰোগ যেনে টিটেনাছ (Tetanus), ডিপথেৰিয়া, বৰ্ত্তমান সময়ত আমি এনেধৰণৰ বহুতো অসংক্ৰণম্যৰ (Diphtheria), হোপিংকাহ (Whooping cough), সৰু আই বিষয়ে জানিবলৈ পাওঁ। কোনো এজন ব্যক্তিয়ে তেওঁৰ জীৱন (Measles), পলিঅ’ (Polio) আদিৰ প্রতিৰোধৰ ছিটা পোৱা যায়। কালত অসংক্ৰাম্যতা লাভ কৰে। জনস্বাস্থ্য (00116 health) আঁচনিৰদ্বাৰা শিশু অৱস্থাত এনে বিজ্ঞান TREE ৰোগৰ প্রতিৰোধী ছিটা দিয়া হয়। কৰা। তোমালোকৰ এই আঁচনিখন ফলপ্ৰসূ হ’লনে? ছিটাকৰণ (Vaccination) আঁচনি অতি প্রয়োজনীয়। ছিটা যদি হোৱা নাই তুমি কিবা উন্নত পৰামৰ্শ দিবা নেকি? সকলো শিশুকেই দিয়াৰ ব্যৱস্থা আছে। তোমালোকে জানানে যে কিয় সকলোকে ছিটা দিয়া হয়? NEG কিছুমান হেপাটাইটিছ ভাইৰাছে পানীৰদ্বাৰা জন্দিছ (Jaundice) ৷ ৰোগৰ সৃষ্টি কৰে। এই ভাইৰাছ প্রতিৰোধী ছিটাসমূহৰ ভিতৰত হেপাটাইটিছ- A সাধাৰণতে পোৱা যায়। কিন্তু পাঁছ বছৰৰ বয়সত ভাৰতৰ বেছিভাগ ঠাইত শিশুসমূহক হেপাটাইটিছ- / ভাইৰাছৰ প্রতিৰোধী ছিটাকৰণৰদ্বাৰা অসংক্ৰসম্যতা প্রদান কৰা হয়। ইয়াৰ কাৰণ RE যে দুষিত পানীৰদ্বাৰা হেপাটাইছিছ- A ভাইৰাছ মানুহৰ দেহত প্রৱেশ কৰে। এনে অৱস্থাত তোমালোকে ছিটা লবানে? LCT I 1 4 বলিয়া কুকুৰ নাইবা আন প্রাণীয়ে কামূৰিলে ৰেবিছ SRA RE | মানুহ আৰু আন প্রাণীৰ কাৰণে ৰেবিছ ভাইৰাছপ্রতিৰোধী ছিটা পোৱা যায়। স্থানীয় কৰ্তৃপক্ষৰ লগত ৰেবিছ ভাইৰাছ নিয়ন্ত্ণৰ কাৰণে যোগাযোগ Imm 18401 তোমালো 7 কি ০ শাৰীৰিক, মানসিক আৰু সামাজিক উৎকৰ্ষৰ কাৰণে স্বাস্থ্য সম্পদ। এজন ব্যক্তিৰ সুস্বাস্থ্য নিৰ্ভৰ কৰে তেখেতৰ পাৰিপাৰ্শ্বিক আৰু অৰ্থনৈতিক অৱস্থাৰ ওপৰত। ০ ৰোগৰ ম্যাদৰ ওপৰত নিৰ্ভৰ কৰি ইয়াক একিউট্‌ (Acute) আৰু FFF (Chronic) ৰোগত শ্ৰেণীবিভাজন কৰা হৈছে। কেতিয়াবা ৰোগক RFE আৰু SPREE হিচাপে ভাগ কৰা হয়। ৰ সংত্ৰণমক অভিকৰ্তা (Infectious Agents) সমূহ বিভিন্ন প্রকাৰৰ এককোষী অণুজীৱ আৰু বহুকোষী জীৱ। ০ ৰোগ সৃষ্টি কৰা জীৱসমূহৰ ওপৰত নির্ভৰ কৰি চিকিৎসা ব্যৱস্থা কৰা হয়। TREE অভিকৰ্তাবোৰ বায়ু, পানী, ভৌতিক স্পৰ্শ নতুবা বাহক প্রাণীৰদ্বাৰা সংচাৰিত হয়। ০ ৰোগৰ নিৰ্মূলকৰণতকৈ নিবাৰণ বেছি প্রয়োজন। সংক্ৰামক অভিকৰ্তাবোৰ জনস্বাস্থ্যবিধিৰদ্বাৰা নাইকিয়া কৰি সংত্ৰমমক ৰোগ নিবাৰণ কৰিব পাৰি। EE ৰোগসমূহ ছিটাকৰণ (Vaccinations) ৰ দ্বাৰা নিৰ্মূল কৰিব পাৰি। সমাজৰ পৰা EEE ৰোগবোৰৰ নিবাৰণ সফল কৰিবলৈ হ’লে প্রতিজন ব্যক্তিৰ বাবে জনস্বাস্থ্যবিধি আৰু ছিটাকৰণ সুলভ হ’ব লাগিব। A মনুলীলগী টা 1. যোৰা এবছৰ ধৰি কিমানবাৰ তুমি অসুস্থ হৈছী ? সেই বেমাৰবোৰ কি কি আছিল?\n(a) বেমাৰত অসুস্থ হওঁতে ইয়াৰ পৰা পৰিহাৰ পাবলৈ তোমাৰ অভ্যাসৰ কি কি পৰিবৰ্তন হৈছিল? তৰ (b) বেমাৰৰ পৰিহাৰৰ কাৰণে তোমাৰ পাৰিপাৰ্শ্বিকতাৰ কি সলনি হোৱাটো বিচাৰা ? 2. এজন চিকিৎসক/নাৰ্চ/স্বাস্থ্যকৰ্মীয়ে আন মানুহৰ তুলনাত অসুস্থ মানুহৰ লগত বেছিকৈ মিলামিছা কৰি থাকে। নিজকে তেওঁ কেনেকৈ ৰোগৰ পৰা পৰিহাৰ পাইছে? 3. তোমাৰ অঞ্চলত সঘনাই হোৱা ৰোগসমূহৰ ওপৰত জৰীপ চলোৰা। ৰোগসমূহ নিবাৰণৰ কাৰণে কৰ্তৃপক্ষলৈ তিনিটা পৰামৰ্শ আগবঢ়োৰৱা।"
+  },
+  {
+   "id": "s9-13-4",
+   "source": "book",
+   "chapter": 13,
+   "no": 4,
+   "en": "A baby is not able to tell her/his caretakers that she/he is sick. What would help us to find out\n(a) that the baby is sick?\n(b) what is the sickness?",
+   "as": "এটা শিশুৱে তাৰ পৰিচিৰ্য্যাক অসুস্থতাৰ বিষয়ে একো ক’ব নোৱাৰে। এনে ক্ষেত্ৰত তুমি কি সহায় কৰিবা যে--\n(a) শিশুটো অসুস্থ হৈছে? (c) কি কাৰণে অসুস্থ হৈছে?"
+  },
+  {
+   "id": "s9-13-5",
+   "source": "book",
+   "chapter": 13,
+   "no": 5,
+   "en": "Under which of the following conditions is a person most likely to fall sick?\n(a) when she is recovering from malaria.\n(b) when she has recovered from malaria and is taking care of someone suffering from chicken-pox.\n(c) when she is on a four-day fast after recovering from malaria and is taking care of someone suffering from chicken-pox. Why?",
+   "as": "তলৰ কোনটো কাৰণত এজন ব্যক্তি বেছিকৈ বেমাৰত পৰিব--_ (৪) যেতিয়া ব্যক্তিজন মেলেৰিয়া ৰোগৰ পৰা আৰোগ্য হৈছে।\n(b) যেতিয়া ব্যক্তিজন মেলেৰিয়া ৰোগৰ পৰা আৰোগ্য হৈ মাজু আই (Chicken Pox) ত ভোগা ৰোগীক পৰিচৰ্য্যা কৰে। (c) মেলেৰিয়া ৰোগত আক্ৰান্ত ব্যক্তিয়ে আৰোগ্য হোৱাৰ পাছত চাৰিদিনৰ বাবে লঘোনে থকা অৱস্থাত মাজু আইত আক্ৰান্ত ৰোগীক পৰিচৰ্য্যা কৰে।"
+  },
+  {
+   "id": "s9-13-6",
+   "source": "book",
+   "chapter": 13,
+   "no": 6,
+   "en": "Under which of the following conditions are you most likely to fall sick?\n(a) when you are taking examinations.\n(b) when you have travelled by bus and train for two days.\n(c) when your friend is suffering from measles. Why?",
+   "as": "তলৰ কোনটো কাৰণত তুমি বেমাৰত পৰিব পাৰা---\n(a) যেতিয়া তুমি পৰীক্ষাৰ কাৰণে বেছিকৈ অধ্যয়ন কৰা।\n(b) যেতিয়া তুমি বাছ আৰু ৰেলেৰে দুদিন একেৰাহে যাত্ৰা কৰা। (c) যেতিয়া তোমাৰ সহপাঠী বন্ধু সৰু আই ৰোগত আক্ৰান্ত হয়। কিয়? বিজ্ঞান"
+  },
+  {
+   "id": "s9-14-1",
+   "source": "book",
+   "chapter": 14,
+   "no": 1,
+   "en": "Why is the atmosphere essential for life?"
+  },
+  {
+   "id": "s9-14-2",
+   "source": "book",
+   "chapter": 14,
+   "no": 2,
+   "en": "Why is water essential for life?"
+  },
+  {
+   "id": "s9-14-3",
+   "source": "book",
+   "chapter": 14,
+   "no": 3,
+   "en": "How are living organisms dependent on the soil? Are organisms that live in water totally independent of soil as a resource?"
+  },
+  {
+   "id": "s9-14-4",
+   "source": "book",
+   "chapter": 14,
+   "no": 4,
+   "en": "You have seen weather reports on television and in newspapers. How do you think we are able to predict the weather?",
+   "as": "তোমালোকে নিশ্চয় দূৰদৰ্শন আৰু বাতৰি কাকতত বতৰৰ আগলি বতৰাৰ প্ৰতিবেদন দেখিছা। বতৰৰ আগলি বতৰা কেনেকৈ পাওঁ বুলি ধাৰণা কৰা?"
+  },
+  {
+   "id": "s9-14-5",
+   "source": "book",
+   "chapter": 14,
+   "no": 5,
+   "en": "We know that many human activities lead to increasing levels of pollution of the air, water-bodies and soil. Do you think that isolating these activities to specific and limited areas would help in reducing pollution?",
+   "as": "মানুহৰ বিভিন্ন কাৰ্যকলাপৰ দ্বাৰা বায়ু, পানী আৰু মাটিভাগত প্ৰদূষণ সৃষ্টি হয়। তোমালোকে ভাবা নেকি যে কোনো নিৰ্দিষ্ট অঞ্চলত এই কাৰ্যকলাপৰ চিনাক্ত কৰিব পাৰিলে প্ৰদূষণৰ মাত্ৰা কমিব বুলি?"
+  },
+  {
+   "id": "s9-14-6",
+   "source": "book",
+   "chapter": 14,
+   "no": 6,
+   "en": "Write a note on how forests influence the quality of our air, soil and water resources.",
+   "as": "বনাঞ্চল সমূহে বায়ু, মাটি আৰু পানীৰ গুণাগুণৰ ওপৰত কেনেকৈ প্রভাৱ পেলায় এটা টোকা লিখা। বিজ্ঞান"
+  },
+  {
+   "id": "s9-15-1",
+   "source": "book",
+   "chapter": 15,
+   "no": 1,
+   "en": "Explain any one method of crop production which ensures high yield."
+  },
+  {
+   "id": "s9-15-2",
+   "source": "book",
+   "chapter": 15,
+   "no": 2,
+   "en": "Why are manure and fertilizers used in fields?"
+  },
+  {
+   "id": "s9-15-3",
+   "source": "book",
+   "chapter": 15,
+   "no": 3,
+   "en": "What are the advantages of inter-cropping and crop rotation?"
+  },
+  {
+   "id": "s9-15-4",
+   "source": "book",
+   "chapter": 15,
+   "no": 4,
+   "en": "What is genetic manipulation? How is it useful in agricultural practices?",
+   "as": "জিনীয় সালসলনি কৌশল কি? ই কৃষি পদ্ধতিত কিয় উপযোগী? বিজ্ঞান"
+  },
+  {
+   "id": "s9-15-5",
+   "source": "book",
+   "chapter": 15,
+   "no": 5,
+   "en": "How do storage grain losses occur?",
+   "as": "ভঁৰালত মজুত কৰি ৰখা শস্যৰ কেনেদৰে ক্ষতি সাধন হয়?"
+  },
+  {
+   "id": "s9-15-6",
+   "source": "book",
+   "chapter": 15,
+   "no": 6,
+   "en": "How do good animal husbandry practices benefit farmers?",
+   "as": "পশুপালন (Animal ]]098681)01'))ৰ দ্বাৰা কৃষকসমূহে কেনেকৈ লাভান্বিত হয়?"
+  },
+  {
+   "id": "s9-15-7",
+   "source": "book",
+   "chapter": 15,
+   "no": 7,
+   "en": "What are the benefits of cattle farming?"
+  },
+  {
+   "id": "s9-15-8",
+   "source": "book",
+   "chapter": 15,
+   "no": 8,
+   "en": "For increasing production, what is common in poultry, fisheries and bee-keeping?"
+  },
+  {
+   "id": "s9-15-9",
+   "source": "book",
+   "chapter": 15,
+   "no": 9,
+   "en": "How do you differentiate between capture fishing, mariculture and aquaculture?",
+   "as": "আহৰণ মীনক্ষেত্র,’মেৰীকালচাৰ’,‘একুৱাকালচাৰ’ আদিৰ মাজত কেনেকৈ পাৰ্থক্য বাছি উলিয়াবা ?"
+  }
+ ]
+}
