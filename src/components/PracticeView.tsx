@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
-import { canAsk, recordAsk, checkTesterLink, LIMIT_MSG } from '@/lib/usage'
+import { checkTesterLink } from '@/lib/usage'
 import {
   loadStudy,
   saveStudy,
@@ -34,26 +34,33 @@ type Question = {
   as?: string
   options?: Option[]
   keyAnswer?: string
-  // 'nudge' = answer key prepared by Nudge (being checked by teachers), not printed in the book
+  // 'nudge' = answer key prepared by Naidge (being checked by teachers), not printed in the book
   answerSource?: 'book' | 'nudge'
   context?: string
   figure?: string
   // the instruction printed above a group of questions (e.g. 'Answer in 30-40 words')
   instr?: string
   needsFigure?: boolean
+  // where the answer is in the textbook (found once with the built-in search and stored)
+  ref?: { as?: string; en?: string; pages?: string }
   // Stored model answers (checked in advance) — shown instantly, free, no AI call
   explain?: { as?: string; en?: string; hi?: string }
 }
 
 const T = {
   title: { as: 'অনুশীলন', en: 'Practice' },
-  ask: { as: '💬 Nudge ক সোধা', en: '💬 Ask Nudge' },
+  ask: { as: '💬 Naidge ক সোধা', en: '💬 Ask Naidge' },
   pastPapers: { as: '📝 পুৰণি প্ৰশ্নকাকত', en: '📝 Past Papers' },
   bookQs: { as: '📘 কিতাপৰ প্ৰশ্ন', en: '📘 Book Questions' },
   correct: { as: '✅ শুদ্ধ!', en: '✅ Correct!' },
   wrong: { as: '❌ শুদ্ধ নহয়। শুদ্ধ উত্তৰ', en: '❌ Not quite. The correct answer is' },
   fromBook: { as: '(কিতাপৰ উত্তৰমালা অনুসৰি)', en: '(from the textbook answer key)' },
-  fromNudge: { as: '(Nudge-ৰ উত্তৰ-চাবি অনুসৰি)', en: "(from Nudge's answer key)" },
+  fromNaidge: { as: '(Naidge-ৰ উত্তৰ-চাবি অনুসৰি)', en: "(from Naidge's answer key)" },
+  fromText: { as: '📖 কিতাপত:', en: '📖 In the textbook:' },
+  showAnswer: { as: 'উত্তৰ চোৱা', en: 'Show answer' },
+  keyLabel: { as: 'কিতাপৰ উত্তৰ:', en: 'Textbook answer:' },
+  answerSoon: { as: 'এই প্ৰশ্নৰ উত্তৰ সোনকালে যোগ কৰা হ’ব। তেতিয়ালৈকে “Naidge ক সোধা” ত সুধিব পাৰা।', en: 'The answer to this question is coming soon. Meanwhile you can ask in “Ask Naidge”.' },
+  keySoon: { as: 'এই প্ৰশ্নৰ উত্তৰ-চাবি সোনকালে যোগ কৰা হ’ব।', en: 'The answer key for this question is coming soon.' },
   question: { as: 'প্ৰশ্ন', en: 'Q' },
   or: { as: 'অথবা', en: 'Or' },
   page: { as: 'পৃষ্ঠা', en: 'p.' },
@@ -67,19 +74,19 @@ const T = {
   explain: { as: 'বুজাই দিয়া', en: 'Explain' },
   writeHere: { as: 'তোমাৰ উত্তৰ ইয়াত লিখা...', en: 'Write your answer here...' },
   pickFirst: { as: 'প্ৰথমে এটা বিকল্প বাছি লোৱা', en: 'Pick an option first' },
-  thinking: { as: 'Nudge এ ভাবি আছে...', en: 'Nudge is thinking...' },
+  thinking: { as: 'Naidge এ ভাবি আছে...', en: 'Naidge is thinking...' },
   loading: { as: 'ল’ড হৈ আছে...', en: 'Loading...' },
   none: { as: 'এই বাছনিত কোনো প্ৰশ্ন নাই', en: 'No questions for this selection' },
   passage: { as: '📖 পাঠ্যাংশ / নিৰ্দেশনা', en: '📖 Passage / instructions' },
   sample: { as: 'নমুনা: এতিয়ালৈ কেইটামান প্ৰশ্নহে যোগ কৰা হৈছে', en: 'Sample: only a few questions added so far' },
   error: { as: 'কিবা ভুল হ’ল। আকৌ চেষ্টা কৰা।', en: 'Something went wrong. Please try again.' },
   bookSoon: {
-    as: 'এই কিতাপৰ অনুশীলনীৰ প্ৰশ্নবোৰ সোনকালে যোগ কৰা হ’ব। তেতিয়ালৈকে “Nudge ক সোধা” ত যিকোনো প্ৰশ্ন সুধিব পাৰা — Nudge এ এই কিতাপখনৰ পৰাই উত্তৰ দিব।',
-    en: 'Exercise questions for this book are coming soon. Meanwhile, ask anything in “Ask Nudge” — it answers from this book.',
+    as: 'এই কিতাপৰ অনুশীলনীৰ প্ৰশ্নবোৰ সোনকালে যোগ কৰা হ’ব। তেতিয়ালৈকে “Naidge ক সোধা” ত যিকোনো প্ৰশ্ন সুধিব পাৰা — Naidge এ এই কিতাপখনৰ পৰাই উত্তৰ দিব।',
+    en: 'Exercise questions for this book are coming soon. Meanwhile, ask anything in “Ask Naidge” — it answers from this book.',
   },
   noPapers9: {
-    as: 'নৱম শ্ৰেণীৰ বৰ্ড পৰীক্ষা নাই, সেয়েহে পুৰণি প্ৰশ্নকাকত নাই। “কিতাপৰ প্ৰশ্ন” বা “Nudge ক সোধা” ব্যৱহাৰ কৰা।',
-    en: 'Class 9 has no board exam, so there are no past papers. Use “Book Questions” or “Ask Nudge”.',
+    as: 'নৱম শ্ৰেণীৰ বৰ্ড পৰীক্ষা নাই, সেয়েহে পুৰণি প্ৰশ্নকাকত নাই। “কিতাপৰ প্ৰশ্ন” বা “Naidge ক সোধা” ব্যৱহাৰ কৰা।',
+    en: 'Class 9 has no board exam, so there are no past papers. Use “Book Questions” or “Ask Naidge”.',
   },
 }
 
@@ -89,19 +96,8 @@ function Rich({ text }: { text: string }) {
   return <>{parts.map((t, i) => (i % 2 ? <u key={i}>{t}</u> : t))}</>
 }
 
-async function askNudge(prompt: string, lang: string, cls: ClassNo, subject: Subject): Promise<string> {
-  const formData = new FormData()
-  formData.append('question', prompt)
-  formData.append('language', lang)
-  formData.append('cls', String(cls))
-  formData.append('subject', subject)
-  formData.append('history', '[]')
-  const res = await fetch('/api/ask', { method: 'POST', body: formData })
-  const json = await res.json()
-  if (!json.answer) throw new Error(json.error || 'No answer')
-  return json.answer as string
-}
-
+// Book Questions and Past Papers never call AI: answers and MCQ keys are stored with the questions,
+// so these tabs stay free for students and cost nothing to run.
 function QuestionCard({
   q,
   lang,
@@ -116,84 +112,32 @@ function QuestionCard({
   subject: Subject
 }) {
   const [picked, setPicked] = useState<string | null>(null)
-  const [written, setWritten] = useState('')
   const [reply, setReply] = useState('')
-  const [busy, setBusy] = useState(false)
   const [showContext, setShowContext] = useState(false)
 
   const isMcq = !!q.options?.length
   const isBook = q.source === 'book'
-  const subjectEn = SUBJECT_LABEL[subject].en
-  const header = isBook
-    ? `Class ${cls} ${subjectEn} textbook, ${subject === 'english' ? `lesson "${chapterLabel(cls, subject, q.chapter, 'en')}"` : `Chapter ${q.chapter}`}, exercise question ${q.no}`
-    : `HSLC ${subjectEn} ${q.year}, Question ${q.no}${q.alt ? ' (the "Or" alternative)' : ''}${q.marks ? ` (${q.marks} ${q.marks === 1 ? 'mark' : 'marks'})` : ''}`
-  const marksText = q.marks ? ` ${q.marks} ${q.marks === 1 ? 'mark' : 'marks'}` : ' marks'
-  const fullQuestion =
-    (q.context ? `Passage / instructions:\n${q.context}\n\n` : '') +
-    (q.figure ? '[The question refers to a picture or chart printed in the paper.]\n' : '') +
-    (q.needsFigure ? '[The question refers to a figure or table printed in the textbook.]\n' : '') +
-    (q.instr ? `${q.instr}\n` : '') +
-    (q.en || q.as || '') +
-    (isMcq ? '\n' + q.options!.map((o) => `(${o.label}) ${o.en || o.as}`).join('\n') : '') +
-    (q.keyAnswer ? `\n\n[Textbook answer key: ${q.keyAnswer}]` : '')
-
-  const run = async (prompt: string) => {
-    if (!canAsk()) return setReply(LIMIT_MSG[lang])
-    setBusy(true)
-    setReply('')
-    try {
-      setReply(await askNudge(prompt, replyLang, cls, subject))
-      recordAsk()
-    } catch {
-      setReply(T.error[lang])
-    }
-    setBusy(false)
-  }
-
   const optText = (o: Option) => o[lang] || o.en || o.as || ''
+  // stored explanation in the reader's language, else whichever language we have
+  const stored = q.explain?.[replyLang] || q.explain?.[lang] || q.explain?.en || q.explain?.as
+  const refHeading = (lang === 'as' ? q.ref?.as : q.ref?.en) || q.ref?.en || q.ref?.as
+  const refLine =
+    q.chapter && (isBook || q.chapter < 90)
+      ? `${T.fromText[lang]} ${chapterLabel(cls, subject, q.chapter, lang)}${refHeading ? ` · ${refHeading}` : ''}${q.ref?.pages ? ` · ${T.page[lang]} ${q.ref.pages}` : ''}`
+      : ''
 
   const check = () => {
-    if (isMcq) {
-      if (!picked) return setReply(T.pickFirst[lang])
-      const o = q.options!.find((x) => x.label === picked)!
-      if (q.answer) {
-        const right = q.options!.find((x) => x.label === q.answer)
-        const src = q.answerSource === 'nudge' ? T.fromNudge[lang] : T.fromBook[lang]
-        const why = q.explain?.[replyLang] || (subject === 'english' ? q.explain?.en : undefined)
-        return setReply(
-          (picked === q.answer
-            ? `${T.correct[lang]} ${src}`
-            : `${T.wrong[lang]} (${q.answer}) ${right ? optText(right) : ''} ${src}`) + (why ? `\n\n${why}` : '')
-        )
-      }
-      run(
-        `${header}\n${fullQuestion}\n\nThe student chose option (${picked}) ${o.en || o.as}. ` +
-          `Say clearly whether this is correct. If it is wrong, give the correct option. ` +
-          `Then explain why in 2 to 4 short sentences, based on the textbook.`
-      )
-    } else {
-      if (!written.trim()) return
-      run(
-        `${header}\n${fullQuestion}\n\nThe student's answer:\n"""${written.trim()}"""\n\n` +
-          `Check this answer like a fair HSLC examiner. If a textbook answer key is given above, treat it as correct unless it is clearly a misprint.${q.marks ? ` Give a score out of ${q.marks}.` : ''} ` +
-          `Say what is correct, what is missing or wrong, and what to add to get full marks. Be encouraging. ` +
-          `Do not just give the whole model answer unless the student's answer is mostly wrong.`
-      )
-    }
-  }
-
-  const explain = () => {
-    // English is taught in English, so the stored English explanation serves every reply language
-    const stored = q.explain?.[replyLang] || (subject === 'english' ? q.explain?.en : undefined)
-    if (stored) {
-      setReply(stored)
-      return
-    }
-    run(
-      `${header}\n${fullQuestion}\n\nExplain how to answer this question to score full${marksText}. ` +
-        `Give the correct answer${isMcq ? ' option' : ''}${q.answer ? ` (the textbook answer key says (${q.answer}))` : ''} and a short explanation based on the textbook.`
+    if (!picked) return setReply(T.pickFirst[lang])
+    if (!q.answer) return setReply(T.keySoon[lang])
+    const right = q.options!.find((x) => x.label === q.answer)
+    const src = q.answerSource === 'nudge' ? T.fromNaidge[lang] : T.fromBook[lang]
+    setReply(
+      (picked === q.answer ? `${T.correct[lang]} ${src}` : `${T.wrong[lang]} (${q.answer}) ${right ? optText(right) : ''} ${src}`) +
+        (stored ? `\n\n${stored}` : '')
     )
   }
+
+  const explain = () => setReply(stored || (q.keyAnswer ? `${T.keyLabel[lang]} ${q.keyAnswer}` : T.answerSoon[lang]))
 
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
@@ -228,7 +172,7 @@ function QuestionCard({
         <p className="mt-1 text-xs text-gray-400 leading-relaxed whitespace-pre-wrap">English: {q.en}</p>
       )}
 
-      {isMcq ? (
+      {isMcq && (
         <div className="mt-3 space-y-2">
           {q.options!.map((o) => (
             <button
@@ -243,36 +187,28 @@ function QuestionCard({
             </button>
           ))}
         </div>
-      ) : (
-        <textarea
-          value={written}
-          onChange={(e) => setWritten(e.target.value)}
-          placeholder={T.writeHere[lang]}
-          rows={4}
-          className="mt-3 w-full resize-y rounded-xl border border-gray-200 px-3 py-2 text-sm focus:outline-none focus:border-green-400"
-        />
       )}
 
       <div className="mt-3 flex gap-2">
-        <button
-          onClick={check}
-          disabled={busy}
-          className="flex-1 bg-green-600 text-white text-sm rounded-xl py-2 hover:bg-green-700 disabled:opacity-40"
-        >
-          {T.check[lang]}
-        </button>
+        {isMcq && (
+          <button onClick={check} className="flex-1 bg-green-600 text-white text-sm rounded-xl py-2 hover:bg-green-700">
+            {T.check[lang]}
+          </button>
+        )}
         <button
           onClick={explain}
-          disabled={busy}
-          className="flex-1 border border-green-600 text-green-700 text-sm rounded-xl py-2 hover:bg-green-50 disabled:opacity-40"
+          className={`flex-1 text-sm rounded-xl py-2 ${
+            isMcq ? 'border border-green-600 text-green-700 hover:bg-green-50' : 'bg-green-600 text-white hover:bg-green-700'
+          }`}
         >
-          {T.explain[lang]}
+          {isMcq ? T.explain[lang] : T.showAnswer[lang]}
         </button>
       </div>
 
-      {(busy || reply) && (
+      {reply && (
         <div className="mt-3 rounded-xl bg-green-50 border border-green-100 px-3 py-2 text-sm text-gray-800 whitespace-pre-wrap leading-relaxed">
-          {busy ? T.thinking[lang] : reply}
+          {reply}
+          {refLine && <p className="mt-2 pt-2 border-t border-green-100 text-[11px] text-gray-500">{refLine}</p>}
         </div>
       )}
     </div>
@@ -282,7 +218,7 @@ function QuestionCard({
 export default function PracticeView({ mode }: { mode: 'book' | 'papers' }) {
   const isBook = mode === 'book'
   const [lang, setLangState] = useState<Lang>('as')
-  // Hindi users see the English questions, but Nudge's explanations come in Hindi
+  // Hindi users see the English questions, but Naidge's explanations come in Hindi
   const [replyLang, setReplyLang] = useState<'as' | 'en' | 'hi'>('as')
   const [cls, setCls] = useState<ClassNo>(10)
   const [subject, setSubject] = useState<Subject>('science')
@@ -395,7 +331,7 @@ export default function PracticeView({ mode }: { mode: 'book' | 'papers' }) {
       <div className="bg-green-700 text-white p-4 shadow-md">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-xl font-bold">Nudge 📚</h1>
+            <h1 className="text-xl font-bold">Naidge 📚</h1>
             <p className="text-green-200 text-xs">
               {T.title[lang]} · {CLASS_LABEL[cls][lang]} {SUBJECT_LABEL[subject][lang]}
             </p>
