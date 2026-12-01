@@ -2,10 +2,10 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Nudge — Class 10 Study Buddy',
-  description: 'Your Class 10 ASSEB (SEBA) study buddy. Ask doubts in Assamese or English, practise textbook questions and past papers.',
-  applicationName: 'Nudge',
-  appleWebApp: { capable: true, title: 'Nudge', statusBarStyle: 'default' },
+  title: 'Naidge — Class 9 & 10 Study Buddy',
+  description: 'Your Class 9 & 10 ASSEB (SEBA) study buddy. Ask doubts in Assamese or English, practise textbook questions and past papers.',
+  applicationName: 'Naidge',
+  appleWebApp: { capable: true, title: 'Naidge', statusBarStyle: 'default' },
 }
 
 export const viewport: Viewport = {

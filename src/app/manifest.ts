@@ -1,10 +1,10 @@
 import type { MetadataRoute } from 'next'
 
-// Lets students install Nudge on their home screen like an app
+// Lets students install Naidge on their home screen like an app
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Nudge — Class 10 Study Buddy',
-    short_name: 'Nudge',
+    name: 'Naidge — Class 9 & 10 Study Buddy',
+    short_name: 'Naidge',
     description: 'Class 10 ASSEB (SEBA) study buddy: ask doubts in Assamese or English, practise book questions and past papers.',
     start_url: '/',
     display: 'standalone',

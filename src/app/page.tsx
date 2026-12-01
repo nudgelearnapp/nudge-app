@@ -21,13 +21,13 @@ function greeting(language: Language, cls: ClassNo, subject: Subject): string {
   const c = CLASS_LABEL[cls][language]
   const sub = SUBJECT_LABEL[subject][language]
   if (language === 'as')
-    return `নমস্কাৰ! মই Nudge, তোমাৰ পঢ়া-শুনাৰ সংগী। ${c}ৰ ${sub}ৰ যিকোনো প্ৰশ্ন সোধা — অসমীয়াত বা English আখৰত লিখিব পাৰা।`
-  if (language === 'hi') return `नमस्ते! मैं Nudge हूँ, तुम्हारा पढ़ाई का साथी। ${c} ${sub} से कोई भी सवाल पूछो।`
-  return `Hello! I'm Nudge, your study buddy. Ask me any question from your ${c} ${sub} book.`
+    return `নমস্কাৰ! মই Naidge, তোমাৰ পঢ়া-শুনাৰ সংগী। ${c}ৰ ${sub}ৰ যিকোনো প্ৰশ্ন সোধা — অসমীয়াত বা English আখৰত লিখিব পাৰা।`
+  if (language === 'hi') return `नमस्ते! मैं Naidge हूँ, तुम्हारा पढ़ाई का साथी। ${c} ${sub} से कोई भी सवाल पूछो।`
+  return `Hello! I'm Naidge, your study buddy. Ask me any question from your ${c} ${sub} book.`
 }
 
 const T = {
-  ask: { as: '💬 Nudge ক সোধা', hi: '💬 Nudge से पूछो', en: '💬 Ask Nudge' },
+  ask: { as: '💬 Naidge ক সোধা', hi: '💬 Naidge से पूछो', en: '💬 Ask Naidge' },
   book: { as: '📘 কিতাপৰ প্ৰশ্ন', hi: '📘 Book Questions', en: '📘 Book Questions' },
   papers: { as: '📝 পুৰণি প্ৰশ্নকাকত', hi: '📝 Past Papers', en: '📝 Past Papers' },
   left: { as: 'আজি বাকী থকা প্ৰশ্ন', hi: 'आज बचे सवाल', en: 'Questions left today' },
@@ -233,7 +233,7 @@ export default function Home() {
       <div className="bg-green-700 text-white p-4 shadow-md">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-xl font-bold">Nudge 📚</h1>
+            <h1 className="text-xl font-bold">Naidge 📚</h1>
             <p className="text-green-200 text-xs">ASSEB (SEBA) · Class 9 & 10</p>
           </div>
           <div className="flex gap-1">
