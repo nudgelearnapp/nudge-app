@@ -24,6 +24,9 @@ type Question = {
   source: string
   year?: number
   no: number
+  // sub-question label inside a grouped question, e.g. '1(a)' or '3(iv)'
+  part?: string
+  sub?: number
   alt?: number
   section?: string
   marks?: number
@@ -143,7 +146,7 @@ function QuestionCard({
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
       <div className="flex items-center justify-between text-xs text-gray-500 mb-2">
         <span className="font-semibold text-green-700">
-          {isBook ? `${T.question[lang]} ${q.no}` : `${q.year} · Q${q.no}${q.alt ? ` · ${T.or[lang]}` : ''}`}
+          {isBook ? `${T.question[lang]} ${q.no}` : `${q.year} · Q${q.no}${q.part ? `(${q.part})` : ''}${q.alt ? ` · ${T.or[lang]}` : ''}`}
         </span>
         {isBook ? q.page && <span>{T.page[lang]} {q.page}</span> : q.marks ? <span>{q.marks} {T.marks[lang]}</span> : null}
       </div>
@@ -161,7 +164,7 @@ function QuestionCard({
           )}
         </div>
       )}
-      {q.figure && <img src={`/${q.figure}`} alt="" className="mb-2 w-full rounded-lg border border-gray-100" />}
+      {q.figure && <img src={`/${q.figure}`} alt="" className="mb-2 w-full max-h-72 object-contain rounded-lg border border-gray-100 bg-white" />}
 
       {q.instr && <p className="text-[11px] text-gray-500 italic mb-1">{q.instr}</p>}
       <p className="text-sm text-gray-800 leading-relaxed whitespace-pre-wrap">
@@ -311,7 +314,7 @@ export default function PracticeView({ mode }: { mode: 'book' | 'papers' }) {
       (chapter === 'all' || q.chapter === chapter)
   ).sort(
     (a, b) =>
-      (b.year ?? 0) - (a.year ?? 0) || (isBook ? (a.chapter ?? 0) - (b.chapter ?? 0) : 0) || a.no - b.no || (a.alt ?? 0) - (b.alt ?? 0)
+      (b.year ?? 0) - (a.year ?? 0) || (isBook ? (a.chapter ?? 0) - (b.chapter ?? 0) : 0) || a.no - b.no || (a.sub ?? 0) - (b.sub ?? 0) || (a.alt ?? 0) - (b.alt ?? 0)
   )
 
   const tab = (href: string, label: string, active: boolean) =>
@@ -324,7 +327,7 @@ export default function PracticeView({ mode }: { mode: 'book' | 'papers' }) {
     )
 
   const emptyMsg = !isBook && cls === 9 ? T.noPapers9[lang] : T.bookSoon[lang]
-  const isSample = !isBook && cls === 10 && subject === 'science'
+  const isSample = false // all Science papers 2018–2025 are now loaded
 
   return (
     <div className="flex flex-col h-screen bg-gray-50 max-w-md mx-auto">
