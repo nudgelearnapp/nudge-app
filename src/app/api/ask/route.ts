@@ -14,6 +14,9 @@ const MODELS: { name: string; thinkingLevel?: string }[] = [
 ]
 // If a model hasn't answered in this time, give up on it and try the next one.
 const MODEL_TIMEOUT_MS = 15000
+// Cost savers: how much textbook text and past chat we send with each question
+const EXTRACT_CHARS = 2000
+const OLD_REPLY_CHARS = 600
 export const maxDuration = 60
 
 // ---- Naidge's rules ----
@@ -209,7 +212,15 @@ export async function POST(req: NextRequest) {
 
     const studentLine = `\nTHIS STUDENT: Class ${cls}, studying ${subject === 'english' ? 'English' : 'Science'} right now. Pitch your answer at Class ${cls} level.\n`
     const systemText = CORE_RULES + studentLine + (LANGUAGE_RULES[language] || LANGUAGE_RULES.en)
-    const contents = buildContents(history.slice(-10), question)
+    // Only the latest Naidge reply is sent in full; older replies are shortened to save cost.
+    const recent = history.slice(-6)
+    const lastModel = recent.map((h) => h.role).lastIndexOf('model')
+    const trimmed = recent.map((h, i) =>
+      h.role !== 'user' && i !== lastModel && h.text && h.text.length > OLD_REPLY_CHARS
+        ? { ...h, text: h.text.slice(0, OLD_REPLY_CHARS) + ' …' }
+        : h
+    )
+    const contents = buildContents(trimmed, question)
     if (hasImage) {
       if (image!.size > 4_000_000) {
         return NextResponse.json({ error: 'Photo is too large. Please try again.' }, { status: 413 })
@@ -224,12 +235,23 @@ export async function POST(req: NextRequest) {
     const t0 = Date.now()
     const recentUser = history.filter((h) => h.role === 'user').slice(-2).map((h) => h.text).join(' | ')
     let picked: Section[] = []
+    let lookup = 'none'
     if (rawQuestion) {
-      const { terms, relevant } = await searchTerms(apiKey, rawQuestion, recentUser, book.title, book.medium)
-      if (relevant) picked = searchBook(book, terms, k)
+      // Cost saver: for an English-language book and a question typed in English letters, the
+      // built-in search already finds the right section, so skip the extra AI lookup call.
+      // Assamese books (or Assamese-script questions) still use the AI lookup for good matches.
+      const latinOnly = !/[^\x00-\x7F\u2018-\u201D]/.test(rawQuestion + ' ' + recentUser)
+      if (book.medium === 'en' && latinOnly) {
+        lookup = 'local'
+        picked = searchBook(book, [...tokenize(rawQuestion), ...tokenize(recentUser)], k)
+      } else {
+        lookup = 'ai'
+        const { terms, relevant } = await searchTerms(apiKey, rawQuestion, recentUser, book.title, book.medium)
+        if (relevant) picked = searchBook(book, terms, k)
+      }
     }
     const extracts = picked
-      .map((s) => `--- ${subject === 'english' ? 'Lesson' : 'Chapter'} ${s.chapter} (${s.chapterEn}), ${s.heading}${s.pages ? `, pages ${s.pages}` : ''} ---\n${s.text.slice(0, 2800)}`)
+      .map((s) => `--- ${subject === 'english' ? 'Lesson' : 'Chapter'} ${s.chapter} (${s.chapterEn}), ${s.heading}${s.pages ? `, pages ${s.pages}` : ''} ---\n${s.text.slice(0, EXTRACT_CHARS)}`)
       .join('\n\n')
     const REMINDER: Record<string, string> = {
       as: 'Reply in Assamese (অসমীয়া) script.',
@@ -249,7 +271,7 @@ export async function POST(req: NextRequest) {
     })
     if (result.ok) {
       const ms = Date.now() - started
-      console.log(`Gemini ok -> ${result.model} in ${ms} ms (pick ${pickMs} ms, ${book.key} sections [${picked.map((p) => p.id).join(',')}], finish: ${result.finish}, lang: ${language})`)
+      console.log(`Gemini ok -> ${result.model} in ${ms} ms (pick ${pickMs} ms, ${book.key} sections [${picked.map((p) => p.id).join(',')}], finish: ${result.finish}, lang: ${language}, lookup: ${lookup})`)
       const sources = picked.map((s) => ({ book: book.key, chapter: s.chapter, heading: s.heading, pages: s.pages }))
       return NextResponse.json({ answer: toPlainText(result.text), model: result.model, ms, sources })
     }
