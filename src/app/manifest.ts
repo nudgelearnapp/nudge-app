@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Naidge — Class 9 & 10 Study Buddy',
     short_name: 'Naidge',
-    description: 'Class 10 ASSEB (SEBA) study buddy: ask doubts in Assamese or English, practise book questions and past papers.',
+    description: 'Class 9 & 10 ASSEB (SEBA) study buddy: ask doubts in Assamese or English, practise book questions and past papers.',
     start_url: '/',
     display: 'standalone',
     orientation: 'portrait',

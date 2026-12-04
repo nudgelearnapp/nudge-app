@@ -372,6 +372,9 @@ export default function Home() {
             </span>
           )}
         </p>
+        <p className="text-center text-[10px] text-gray-400">
+          <a href="/privacy" className="hover:underline">Privacy</a> · <a href="/terms" className="hover:underline">Terms</a>
+        </p>
       </div>
     </div>
   )
